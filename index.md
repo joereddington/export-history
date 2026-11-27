@@ -72,14 +72,14 @@ With number of accesses/minutes in parentheses
 <li>mail.google.com (5106)</li>
 <li>www.google.com (4366)</li>
 <li>duckduckgo.com (4226)</li>
-<li>outlook.office365.com (3675)</li>
-<li>outlook.office.com (3657)</li>
+<li>outlook.office365.com (3666)</li>
+<li>outlook.office.com (3656)</li>
 <li>docs.google.com (3232)</li>
 <li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2499)</li>
-<li>moodle.royalholloway.ac.uk (2111)</li>
+<li>moodle.royalholloway.ac.uk (2110)</li>
 <li>login.microsoftonline.com (1762)</li>
-<li>www.facebook.com (1565)</li>
+<li>www.facebook.com (1570)</li>
 <li>calendar.google.com (1538)</li>
 <li>chat.openai.com (1407)</li>
 <li>bsky.app (1390)</li>
@@ -87,10 +87,10 @@ With number of accesses/minutes in parentheses
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1067)</li>
 <li>web.whatsapp.com (1045)</li>
-<li>feedly.com (895)</li>
+<li>feedly.com (896)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (839)</li>
-<li>rhul-my.sharepoint.com (807)</li>
+<li>mail.rhul.ac.uk (838)</li>
+<li>rhul-my.sharepoint.com (806)</li>
 <li>forms.office.com (726)</li>
 <li>rhul.sharepoint.com (725)</li>
 <li>fritz.box (597)</li>
@@ -108,7 +108,14 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 17:54 www.linkedin.com</li>
+<ul><li> 18:08 www.facebook.com</li>
+<li class='same'> 18:07 www.facebook.com</li>
+<li class='same'> 18:05 www.facebook.com</li>
+<li class='same'> 18:04 www.facebook.com</li>
+<li class='same'> 18:03 www.facebook.com</li>
+<li> 18:03 facebook.com</li>
+<li> 18:03 feedly.com</li>
+<li> 17:54 www.linkedin.com</li>
 <li> 17:50 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 17:50 login.microsoftonline.com</li>
 <li> 17:50 generalssb-prod.ec.royalholloway.ac.uk</li>
@@ -124288,28 +124295,4 @@ With number of accesses/minutes in parentheses
 <li> 17:04 outlook.office365.com</li>
 <li class='same'> 16:59 outlook.office365.com</li>
 <li> 16:57 moodle.royalholloway.ac.uk</li>
-<li> 16:57 outlook.office365.com</li>
-<li class='same'> 16:56 outlook.office365.com</li>
-<li> 16:56 outlook.office.com</li>
-<li> 16:55 outlook.office365.com</li>
-<li class='same'> 16:52 outlook.office365.com</li>
-<li class='same'> 16:51 outlook.office365.com</li>
-<li> 16:48 rhul-my.sharepoint.com</li>
-<li> 16:48 outlook.office365.com</li>
-<li class='same'> 16:46 outlook.office365.com</li>
-<li> 16:46 mail.rhul.ac.uk</li>
-<li> 16:45 projects.cs.rhul.ac.uk</li>
-<li> 16:45 outlook.office365.com</li>
-<li> 16:38 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 16:38 eis-prod.ec.royalholloway.ac.uk</li>
-<li> 16:38 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 16:37 experience.elluciancloud.ie</li>
-<li> 16:37 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 16:37 <a href="https://joereddington.com/2024/06/10/attendence.html">Joe Reddington | Things I make.</a></li>
-<li> 16:32 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 16:32 eis-prod.ec.royalholloway.ac.uk</li>
-<li> 16:32 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 16:32 eis-prod.ec.royalholloway.ac.uk</li>
-<li> 16:24 moodle.royalholloway.ac.uk</li>
-<li> 16:16 outlook.office365.com</li>
 </ul>
