@@ -73,7 +73,7 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4361)</li>
 <li>duckduckgo.com (4226)</li>
 <li>outlook.office.com (3656)</li>
-<li>outlook.office365.com (3637)</li>
+<li>outlook.office365.com (3634)</li>
 <li>docs.google.com (3232)</li>
 <li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2494)</li>
@@ -82,7 +82,7 @@ With number of accesses/minutes in parentheses
 <li>www.facebook.com (1564)</li>
 <li>calendar.google.com (1537)</li>
 <li>chat.openai.com (1407)</li>
-<li>bsky.app (1365)</li>
+<li>bsky.app (1364)</li>
 <li>www.amazon.co.uk (1335)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1066)</li>
@@ -108,7 +108,16 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:35 github.com</li>
+<ul><li> 16:47 assets.greggs.com</li>
+<li> 16:47 www.addleshawgoddard.com</li>
+<li> 16:46 www.infosecurity-magazine.com</li>
+<li> 16:43 www.itpro.com</li>
+</ul>
+
+<br>
+
+<ul><li> 15:43 github.com</li>
+<li class='same'> 15:35 github.com</li>
 <li class='same'> 15:34 github.com</li>
 <li> 15:12 chatgpt.com</li>
 <li> 15:12 chat.openai.com</li>
@@ -124141,10 +124150,4 @@ With number of accesses/minutes in parentheses
 <li> 11:45 chatgpt.com</li>
 <li class='same'> 11:43 chatgpt.com</li>
 <li> 11:43 chat.openai.com</li>
-<li> 11:43 0.0.0.0:8000</li>
-<li> 11:42 adblockplus.org</li>
-<li> 11:39 outlook.office365.com</li>
-<li class='same'> 11:38 outlook.office365.com</li>
-<li class='same'> 11:35 outlook.office365.com</li>
-<li> 11:35 bsky.app</li>
 </ul>
