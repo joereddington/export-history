@@ -73,15 +73,15 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4361)</li>
 <li>duckduckgo.com (4226)</li>
 <li>outlook.office.com (3656)</li>
-<li>outlook.office365.com (3641)</li>
+<li>outlook.office365.com (3639)</li>
 <li>docs.google.com (3232)</li>
-<li>chatgpt.com (3060)</li>
+<li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2495)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1762)</li>
-<li>www.facebook.com (1565)</li>
+<li>www.facebook.com (1564)</li>
 <li>calendar.google.com (1537)</li>
-<li>chat.openai.com (1406)</li>
+<li>chat.openai.com (1407)</li>
 <li>bsky.app (1368)</li>
 <li>www.amazon.co.uk (1335)</li>
 <li>herts.instructure.com (1230)</li>
@@ -104,11 +104,24 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Saturday, 28/11/26</H3>
+
+<br>
+
+<ul><li> 15:12 chatgpt.com</li>
+<li> 15:12 chat.openai.com</li>
+<li> 15:06 kdpreports.amazon.com</li>
+</ul>
+
 <H3>Friday, 27/11/26</H3>
 
 <br>
 
-<ul><li> 20:09 kdpreports.amazon.com</li>
+<ul></ul>
+
+<br>
+
+<ul><li class='same'> 20:09 kdpreports.amazon.com</li>
 </ul>
 
 <br>
@@ -124147,13 +124160,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 10:39 bsky.app</li>
 <li> 10:39 <a href="https://www.youtube.com/">(159) YouTube</a></li>
 <li> 10:39 outlook.office365.com</li>
-<li> 10:36 <a href="https://www.youtube.com/watch?v=EElzlIMjk_c&amp;pp=ygUSc3dpbW0gYnJlYXN0c3Ryb2tl">(80) swimm breaststroke - YouTube</a></li>
-<li> 10:36 <a href="https://www.youtube.com/watch?v=EElzlIMjk_c">(80) How To Swim Breaststroke | Technique For Breaststroke Swimming - YouTube</a></li>
-<li> 10:35 outlook.office365.com</li>
-<li class='same'> 10:34 outlook.office365.com</li>
-<li> 10:34 <a href="https://www.youtube.com/results?search_query=swimm+breaststroke">(80) swimm breaststroke - YouTube</a></li>
-<li> 10:34 <a href="https://www.youtube.com/watch?v=EElzlIMjk_c">(80) How To Swim Breaststroke | Technique For Breaststroke Swimming - YouTube</a></li>
-<li> 10:34 <a href="https://www.youtube.com/results?search_query=swimm+breaststroke">(80) swimm breaststroke - YouTube</a></li>
-<li> 10:34 <a href="https://www.youtube.com/">(159) YouTube</a></li>
-<li> 10:31 www.facebook.com</li>
 </ul>
