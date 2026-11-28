@@ -69,27 +69,27 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
-<li>mail.google.com (5104)</li>
+<li>mail.google.com (5103)</li>
 <li>www.google.com (4361)</li>
 <li>duckduckgo.com (4226)</li>
 <li>outlook.office.com (3656)</li>
-<li>outlook.office365.com (3639)</li>
+<li>outlook.office365.com (3637)</li>
 <li>docs.google.com (3232)</li>
 <li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2495)</li>
+<li>www.linkedin.com (2494)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1762)</li>
 <li>www.facebook.com (1564)</li>
 <li>calendar.google.com (1537)</li>
 <li>chat.openai.com (1407)</li>
-<li>bsky.app (1368)</li>
+<li>bsky.app (1365)</li>
 <li>www.amazon.co.uk (1335)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1066)</li>
 <li>web.whatsapp.com (1043)</li>
-<li>feedly.com (894)</li>
+<li>feedly.com (892)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (836)</li>
+<li>mail.rhul.ac.uk (835)</li>
 <li>rhul-my.sharepoint.com (802)</li>
 <li>forms.office.com (726)</li>
 <li>rhul.sharepoint.com (725)</li>
@@ -108,7 +108,9 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:12 chatgpt.com</li>
+<ul><li> 15:35 github.com</li>
+<li class='same'> 15:34 github.com</li>
+<li> 15:12 chatgpt.com</li>
 <li> 15:12 chat.openai.com</li>
 <li> 15:06 kdpreports.amazon.com</li>
 </ul>
@@ -124145,19 +124147,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 11:38 outlook.office365.com</li>
 <li class='same'> 11:35 outlook.office365.com</li>
 <li> 11:35 bsky.app</li>
-<li class='same'> 11:34 bsky.app</li>
-<li> 11:34 outlook.office365.com</li>
-<li> 11:34 mail.rhul.ac.uk</li>
-</ul>
-
-<br>
-
-<ul><li> 10:41 www.linkedin.com</li>
-<li> 10:41 feedly.com</li>
-<li class='same'> 10:40 feedly.com</li>
-<li> 10:40 mail.google.com</li>
-<li> 10:40 bsky.app</li>
-<li class='same'> 10:39 bsky.app</li>
-<li> 10:39 <a href="https://www.youtube.com/">(159) YouTube</a></li>
-<li> 10:39 outlook.office365.com</li>
 </ul>
