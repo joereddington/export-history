@@ -70,19 +70,19 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
 <li>mail.google.com (5101)</li>
-<li>www.google.com (4361)</li>
-<li>duckduckgo.com (4227)</li>
-<li>outlook.office.com (3655)</li>
+<li>www.google.com (4360)</li>
+<li>duckduckgo.com (4228)</li>
+<li>outlook.office.com (3653)</li>
 <li>outlook.office365.com (3633)</li>
 <li>docs.google.com (3232)</li>
-<li>chatgpt.com (3060)</li>
+<li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2496)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1762)</li>
-<li>www.facebook.com (1555)</li>
+<li>www.facebook.com (1554)</li>
 <li>calendar.google.com (1537)</li>
-<li>chat.openai.com (1406)</li>
-<li>bsky.app (1359)</li>
+<li>chat.openai.com (1407)</li>
+<li>bsky.app (1358)</li>
 <li>www.amazon.co.uk (1339)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1066)</li>
@@ -96,7 +96,7 @@ With number of accesses/minutes in parentheses
 <li>fritz.box (597)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
-<li>www.theguardian.com (453)</li>
+<li>www.theguardian.com (452)</li>
 <li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (434)</li>
 
 
@@ -108,7 +108,31 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:15 dashboards.rhul.ac.uk</li>
+<ul><li> 11:57 chatgpt.com</li>
+<li> 11:57 chat.openai.com</li>
+<li> 11:52 www.greggs.com</li>
+<li> 11:52 www.greggs.co.uk</li>
+<li> 11:52 greggs.co.uk</li>
+<li> 11:51 jerseyeveningpost.com</li>
+<li> 11:51 www.itv.com</li>
+<li> 11:51 itv.com</li>
+<li> 11:49 www.greggs.com</li>
+<li> 11:49 www.greggs.co.uk</li>
+<li> 11:49 greggs.co.uk</li>
+<li> 11:47 dashboards.rhul.ac.uk</li>
+<li> 11:47 duckduckgo.com</li>
+<li> 11:45 jerseyeveningpost.com</li>
+<li> 11:45 www.itv.com</li>
+<li> 11:45 itv.com</li>
+<li> 11:44 www.food.gov.uk</li>
+<li> 11:44 www.greggs.com</li>
+<li> 11:44 www.greggs.co.uk</li>
+<li> 11:44 greggs.co.uk</li>
+<li> 11:44 www.greggs.com</li>
+<li> 11:44 www.greggs.co.uk</li>
+<li> 11:44 greggs.co.uk</li>
+<li> 11:44 <a href="https://www.theguardian.com/business/2025/may/20/greggs-sales-mac-and-cheese-iced-tea-prices">Greggs sales pick up as its mac and cheese goes viral | Greggs | The Guardian</a></li>
+<li> 11:15 dashboards.rhul.ac.uk</li>
 <li> 11:14 www.ft.com</li>
 <li> 11:14 dashboards.rhul.ac.uk</li>
 <li> 11:05 ieeexplore.ieee.org</li>
@@ -124129,24 +124153,4 @@ With number of accesses/minutes in parentheses
 <li> 15:55 outlook.office.com</li>
 <li> 15:53 0.0.0.0:8000</li>
 <li> 15:52 wallpapers.com</li>
-<li class='same'> 15:51 wallpapers.com</li>
-<li> 15:51 mfiles.alphacoders.com</li>
-<li> 15:51 mobile.alphacoders.com</li>
-<li> 15:51 alphacoders.com</li>
-<li class='same'> 15:50 alphacoders.com</li>
-<li> 15:50 www.google.com</li>
-<li> 15:50 bsky.app</li>
-<li> 15:50 outlook.office.com</li>
-<li class='same'> 15:49 outlook.office.com</li>
-<li> 15:49 0.0.0.0:8000</li>
-</ul>
-
-<br>
-
-<ul><li> 15:02 www.theguardian.com</li>
-</ul>
-
-<br>
-
-<ul><li> 13:06 www.facebook.com</li>
 </ul>
