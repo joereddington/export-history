@@ -79,11 +79,11 @@ With number of accesses/minutes in parentheses
 <li>www.linkedin.com (2496)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1762)</li>
-<li>www.facebook.com (1562)</li>
+<li>www.facebook.com (1555)</li>
 <li>calendar.google.com (1537)</li>
 <li>chat.openai.com (1406)</li>
 <li>bsky.app (1359)</li>
-<li>www.amazon.co.uk (1337)</li>
+<li>www.amazon.co.uk (1339)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1066)</li>
 <li>web.whatsapp.com (1043)</li>
@@ -108,7 +108,16 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:41 support.irobot.co.uk</li>
+<ul><li> 11:15 dashboards.rhul.ac.uk</li>
+<li> 11:14 www.ft.com</li>
+<li> 11:14 dashboards.rhul.ac.uk</li>
+<li> 11:05 ieeexplore.ieee.org</li>
+<li> 11:05 doi.org</li>
+<li> 10:53 www.amazon.co.uk</li>
+<li class='same'> 10:52 www.amazon.co.uk</li>
+<li> 10:52 kdpreports.amazon.com</li>
+<li class='same'> 10:51 kdpreports.amazon.com</li>
+<li> 10:41 support.irobot.co.uk</li>
 <li> 10:41 duckduckgo.com</li>
 <li> 10:41 www.amazon.co.uk</li>
 <li class='same'> 10:40 www.amazon.co.uk</li>
@@ -124140,11 +124149,4 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 13:06 www.facebook.com</li>
-<li class='same'> 13:05 www.facebook.com</li>
-<li class='same'> 13:04 www.facebook.com</li>
-<li class='same'> 13:03 www.facebook.com</li>
-<li class='same'> 13:02 www.facebook.com</li>
-<li class='same'> 13:01 www.facebook.com</li>
-<li class='same'> 13:00 www.facebook.com</li>
-<li class='same'> 12:59 www.facebook.com</li>
 </ul>
