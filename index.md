@@ -69,10 +69,10 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
-<li>mail.google.com (5100)</li>
+<li>mail.google.com (5102)</li>
 <li>www.google.com (4359)</li>
 <li>duckduckgo.com (4232)</li>
-<li>outlook.office.com (3645)</li>
+<li>outlook.office.com (3644)</li>
 <li>outlook.office365.com (3633)</li>
 <li>docs.google.com (3231)</li>
 <li>chatgpt.com (3062)</li>
@@ -85,7 +85,7 @@ With number of accesses/minutes in parentheses
 <li>bsky.app (1356)</li>
 <li>www.amazon.co.uk (1339)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1066)</li>
+<li>gmail.com (1067)</li>
 <li>web.whatsapp.com (1040)</li>
 <li>feedly.com (892)</li>
 <li>tvtropes.org (857)</li>
@@ -108,7 +108,10 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:21 www.inter.ikea.com</li>
+<ul><li> 16:34 mail.google.com</li>
+<li class='same'> 16:33 mail.google.com</li>
+<li> 16:33 gmail.com</li>
+<li> 16:21 www.inter.ikea.com</li>
 <li> 16:21 duckduckgo.com</li>
 <li> 16:21 www.ikea.com</li>
 <li> 16:21 duckduckgo.com</li>
@@ -124154,6 +124157,4 @@ With number of accesses/minutes in parentheses
 
 <ul><li> 17:03 bsky.app</li>
 <li> 16:59 outlook.office.com</li>
-<li> 16:59 download.moodle.org</li>
-<li> 16:58 outlook.office.com</li>
 </ul>
