@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:57 chatgpt.com</li>
+<ul><li> 11:59 news.sky.com</li>
+<li> 11:57 chatgpt.com</li>
 <li> 11:57 chat.openai.com</li>
 <li> 11:52 www.greggs.com</li>
 <li> 11:52 www.greggs.co.uk</li>
