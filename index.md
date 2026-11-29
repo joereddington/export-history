@@ -69,24 +69,24 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
-<li>mail.google.com (5101)</li>
-<li>www.google.com (4360)</li>
-<li>duckduckgo.com (4229)</li>
-<li>outlook.office.com (3647)</li>
+<li>mail.google.com (5100)</li>
+<li>www.google.com (4359)</li>
+<li>duckduckgo.com (4230)</li>
+<li>outlook.office.com (3645)</li>
 <li>outlook.office365.com (3633)</li>
-<li>docs.google.com (3232)</li>
-<li>chatgpt.com (3060)</li>
+<li>docs.google.com (3231)</li>
+<li>chatgpt.com (3062)</li>
 <li>www.linkedin.com (2498)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1762)</li>
 <li>www.facebook.com (1554)</li>
 <li>calendar.google.com (1536)</li>
 <li>chat.openai.com (1406)</li>
-<li>bsky.app (1357)</li>
+<li>bsky.app (1356)</li>
 <li>www.amazon.co.uk (1339)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1066)</li>
-<li>web.whatsapp.com (1043)</li>
+<li>web.whatsapp.com (1040)</li>
 <li>feedly.com (892)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (835)</li>
@@ -97,7 +97,7 @@ With number of accesses/minutes in parentheses
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (452)</li>
-<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (434)</li>
+<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (433)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -108,7 +108,12 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 14:58 www.linkedin.com</li>
+<ul><li> 15:01 chatgpt.com</li>
+<li class='same'> 15:00 chatgpt.com</li>
+<li> 15:00 www.linkedin.com</li>
+<li> 15:00 <a href="https://en.wikipedia.org/wiki/Argenx">Argenx - Wikipedia</a></li>
+<li> 15:00 duckduckgo.com</li>
+<li> 14:58 www.linkedin.com</li>
 <li> 14:54 s3.eu-west-1.amazonaws.com</li>
 <li> 14:43 stocklight.com</li>
 <li> 14:43 duckduckgo.com</li>
@@ -124141,23 +124146,4 @@ With number of accesses/minutes in parentheses
 <li> 16:59 outlook.office.com</li>
 <li> 16:59 download.moodle.org</li>
 <li> 16:58 outlook.office.com</li>
-<li class='same'> 16:57 outlook.office.com</li>
-<li> 16:55 web.whatsapp.com</li>
-<li> 16:53 www.google.com</li>
-<li> 16:48 web.whatsapp.com</li>
-<li> 16:48 docs.google.com</li>
-<li> 16:43 web.whatsapp.com</li>
-<li> 16:39 <a href="https://en.wikipedia.org/wiki/Wikipedia:Good_article_nominations#Computing_and_engineering">Wikipedia:Good article nominations - Wikipedia</a></li>
-<li> 16:39 <a href="https://en.wikipedia.org/wiki/Talk:British_Airways_data_breach">Talk:British Airways data breach - Wikipedia</a></li>
-<li> 16:39 <a href="https://en.wikipedia.org/wiki/British_Airways_data_breach">British Airways data breach - Wikipedia</a></li>
-<li> 16:39 <a href="https://en.wikipedia.org/wiki/User:Joereddington">User:Joereddington - Wikipedia</a></li>
-<li> 16:39 <a href="https://en.wikipedia.org/w/index.php?watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;limit=250&amp;days=30&amp;enhanced=1&amp;title=Special:Watchlist&amp;urlversion=2">Watchlist - Wikipedia</a></li>
-<li> 16:39 <a href="https://en.wikipedia.org/w/index.php?title=Special:Watchlist&amp;watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;urlversion=2">Watchlist - Wikipedia</a></li>
-<li> 16:39 <a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a></li>
-<li> 16:39 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
-<li> 16:38 theunitysoft.com</li>
-<li> 16:38 mail.google.com</li>
-<li> 16:37 www.linkedin.com</li>
-<li> 16:37 outlook.office.com</li>
-<li> 16:21 bsky.app</li>
 </ul>
