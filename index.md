@@ -69,21 +69,21 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
-<li>mail.google.com (5103)</li>
+<li>mail.google.com (5101)</li>
 <li>www.google.com (4361)</li>
-<li>duckduckgo.com (4226)</li>
-<li>outlook.office.com (3656)</li>
-<li>outlook.office365.com (3634)</li>
+<li>duckduckgo.com (4227)</li>
+<li>outlook.office.com (3655)</li>
+<li>outlook.office365.com (3633)</li>
 <li>docs.google.com (3232)</li>
-<li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2494)</li>
+<li>chatgpt.com (3060)</li>
+<li>www.linkedin.com (2496)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1762)</li>
-<li>www.facebook.com (1564)</li>
+<li>www.facebook.com (1562)</li>
 <li>calendar.google.com (1537)</li>
-<li>chat.openai.com (1407)</li>
-<li>bsky.app (1364)</li>
-<li>www.amazon.co.uk (1335)</li>
+<li>chat.openai.com (1406)</li>
+<li>bsky.app (1359)</li>
+<li>www.amazon.co.uk (1337)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1066)</li>
 <li>web.whatsapp.com (1043)</li>
@@ -104,7 +104,24 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Sunday, 29/11/26</H3>
+
+<br>
+
+<ul><li> 10:41 support.irobot.co.uk</li>
+<li> 10:41 duckduckgo.com</li>
+<li> 10:41 www.amazon.co.uk</li>
+<li class='same'> 10:40 www.amazon.co.uk</li>
+<li> 10:38 www.linkedin.com</li>
+<li class='same'> 10:37 www.linkedin.com</li>
+<li> 10:37 chatgpt.com</li>
+</ul>
+
 <H3>Saturday, 28/11/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -14046,7 +14063,6 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 12:15 <a href="https://www.theguardian.com/culture/2026/aug/30/stewart-lee-comedian-interview-divorce-adoption-retelling-owl-and-the-pussycat">‘I was miserable for a lot of this century’: Stewart Lee on divorce, his adoption and the twisted children’s poem that explains his life | Stewart Lee | The Guardian</a></li>
-<li> 12:14 support.theguardian.com</li>
 <li> 12:14 <a href="https://www.theguardian.com/world/2026/aug/30/iceland-eu-accession-talks-referendum-result">Latest news, sport and opinion from the Guardian</a></li>
 <li> 12:14 <a href="https://www.theguardian.com/uk">Latest news, sport and opinion from the Guardian</a></li>
 <li> 12:12 newsthump.com</li>
@@ -124131,23 +124147,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 13:01 www.facebook.com</li>
 <li class='same'> 13:00 www.facebook.com</li>
 <li class='same'> 12:59 www.facebook.com</li>
-<li class='same'> 12:58 www.facebook.com</li>
-<li> 12:57 mail.google.com</li>
-<li> 12:57 www.facebook.com</li>
-<li> 12:56 outlook.office365.com</li>
-<li> 12:56 bsky.app</li>
-<li> 12:56 mail.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 12:08 bsky.app</li>
-<li class='same'> 12:07 bsky.app</li>
-<li class='same'> 12:06 bsky.app</li>
-<li class='same'> 12:05 bsky.app</li>
-<li> 11:58 outlook.office.com</li>
-<li> 11:46 0.0.0.0:8000</li>
-<li> 11:45 chatgpt.com</li>
-<li class='same'> 11:43 chatgpt.com</li>
-<li> 11:43 chat.openai.com</li>
 </ul>
