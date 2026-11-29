@@ -71,18 +71,18 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5943)</li>
 <li>mail.google.com (5101)</li>
 <li>www.google.com (4360)</li>
-<li>duckduckgo.com (4228)</li>
-<li>outlook.office.com (3653)</li>
+<li>duckduckgo.com (4229)</li>
+<li>outlook.office.com (3647)</li>
 <li>outlook.office365.com (3633)</li>
 <li>docs.google.com (3232)</li>
-<li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2497)</li>
+<li>chatgpt.com (3060)</li>
+<li>www.linkedin.com (2498)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1762)</li>
 <li>www.facebook.com (1554)</li>
-<li>calendar.google.com (1537)</li>
-<li>chat.openai.com (1407)</li>
-<li>bsky.app (1358)</li>
+<li>calendar.google.com (1536)</li>
+<li>chat.openai.com (1406)</li>
+<li>bsky.app (1357)</li>
 <li>www.amazon.co.uk (1339)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1066)</li>
@@ -90,7 +90,7 @@ With number of accesses/minutes in parentheses
 <li>feedly.com (892)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (835)</li>
-<li>rhul-my.sharepoint.com (802)</li>
+<li>rhul-my.sharepoint.com (801)</li>
 <li>forms.office.com (726)</li>
 <li>rhul.sharepoint.com (725)</li>
 <li>fritz.box (597)</li>
@@ -105,6 +105,15 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Sunday, 29/11/26</H3>
+
+<br>
+
+<ul><li> 14:58 www.linkedin.com</li>
+<li> 14:54 s3.eu-west-1.amazonaws.com</li>
+<li> 14:43 stocklight.com</li>
+<li> 14:43 duckduckgo.com</li>
+<li> 14:28 dashboards.rhul.ac.uk</li>
+</ul>
 
 <br>
 
@@ -124151,17 +124160,4 @@ With number of accesses/minutes in parentheses
 <li> 16:37 www.linkedin.com</li>
 <li> 16:37 outlook.office.com</li>
 <li> 16:21 bsky.app</li>
-<li class='same'> 16:20 bsky.app</li>
-<li> 16:20 outlook.office.com</li>
-<li class='same'> 16:19 outlook.office.com</li>
-<li class='same'> 16:17 outlook.office.com</li>
-<li class='same'> 16:16 outlook.office.com</li>
-<li class='same'> 16:02 outlook.office.com</li>
-<li> 15:58 chatgpt.com</li>
-<li> 15:58 chat.openai.com</li>
-<li> 15:57 rhul-my.sharepoint.com</li>
-<li> 15:57 calendar.google.com</li>
-<li> 15:55 outlook.office.com</li>
-<li> 15:53 0.0.0.0:8000</li>
-<li> 15:52 wallpapers.com</li>
 </ul>
