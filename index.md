@@ -71,7 +71,7 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5943)</li>
 <li>mail.google.com (5100)</li>
 <li>www.google.com (4359)</li>
-<li>duckduckgo.com (4230)</li>
+<li>duckduckgo.com (4232)</li>
 <li>outlook.office.com (3645)</li>
 <li>outlook.office365.com (3633)</li>
 <li>docs.google.com (3231)</li>
@@ -108,7 +108,17 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:01 chatgpt.com</li>
+<ul><li> 16:21 www.inter.ikea.com</li>
+<li> 16:21 duckduckgo.com</li>
+<li> 16:21 www.ikea.com</li>
+<li> 16:21 duckduckgo.com</li>
+</ul>
+
+<br>
+
+<ul><li> 15:50 dashboards.rhul.ac.uk</li>
+<li class='same'> 15:20 dashboards.rhul.ac.uk</li>
+<li> 15:01 chatgpt.com</li>
 <li class='same'> 15:00 chatgpt.com</li>
 <li> 15:00 www.linkedin.com</li>
 <li> 15:00 <a href="https://en.wikipedia.org/wiki/Argenx">Argenx - Wikipedia</a></li>
