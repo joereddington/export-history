@@ -73,15 +73,15 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4341)</li>
 <li>duckduckgo.com (4234)</li>
 <li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3623)</li>
+<li>outlook.office365.com (3622)</li>
 <li>docs.google.com (3229)</li>
-<li>chatgpt.com (3047)</li>
+<li>chatgpt.com (3044)</li>
 <li>www.linkedin.com (2498)</li>
-<li>moodle.royalholloway.ac.uk (2106)</li>
+<li>moodle.royalholloway.ac.uk (2107)</li>
 <li>login.microsoftonline.com (1768)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
-<li>chat.openai.com (1391)</li>
+<li>chat.openai.com (1389)</li>
 <li>bsky.app (1347)</li>
 <li>www.amazon.co.uk (1337)</li>
 <li>herts.instructure.com (1230)</li>
@@ -90,9 +90,9 @@ With number of accesses/minutes in parentheses
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (832)</li>
-<li>rhul-my.sharepoint.com (802)</li>
-<li>forms.office.com (726)</li>
-<li>rhul.sharepoint.com (725)</li>
+<li>rhul-my.sharepoint.com (800)</li>
+<li>forms.office.com (725)</li>
+<li>rhul.sharepoint.com (723)</li>
 <li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
@@ -108,7 +108,14 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:59 rhul-my.sharepoint.com</li>
+<ul><li> 12:29 moodle.royalholloway.ac.uk</li>
+<li class='same'> 12:28 moodle.royalholloway.ac.uk</li>
+<li> 12:25 www.bleepingcomputer.com</li>
+<li class='same'> 12:23 www.bleepingcomputer.com</li>
+<li> 12:20 dashboards.rhul.ac.uk</li>
+<li> 12:00 cybersecuritynews.com</li>
+<li> 12:00 mainichi.jp</li>
+<li> 11:59 rhul-my.sharepoint.com</li>
 <li> 11:59 login.microsoftonline.com</li>
 <li> 11:59 rhul-my.sharepoint.com</li>
 <li> 11:59 device.login.microsoftonline.com</li>
@@ -124035,23 +124042,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 11:19 outlook.office365.com</li>
 <li class='same'> 11:18 outlook.office365.com</li>
 <li> 11:18 mail.rhul.ac.uk</li>
-<li> 11:13 rhul-my.sharepoint.com</li>
-<li> 11:12 rhul.sharepoint.com</li>
-<li> 11:01 chatgpt.com</li>
-<li> 11:01 chat.openai.com</li>
-<li> 10:57 rhul-my.sharepoint.com</li>
-<li> 10:57 forms.office.com</li>
-<li> 10:48 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 10:47 chatgpt.com</li>
-<li class='same'> 10:46 chatgpt.com</li>
-<li> 10:46 chat.openai.com</li>
-<li> 10:40 rhul.sharepoint.com</li>
-<li> 10:39 rhul.hosted.panopto.com</li>
-<li> 10:39 moodle.royalholloway.ac.uk</li>
-<li> 10:39 rhul.hosted.panopto.com</li>
-<li> 10:37 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 10:37 eis-prod.ec.royalholloway.ac.uk</li>
-<li> 10:37 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 10:37 extensions.royalholloway.ac.uk</li>
-<li> 10:36 outlook.office365.com</li>
 </ul>
