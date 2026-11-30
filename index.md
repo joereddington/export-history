@@ -73,11 +73,11 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4341)</li>
 <li>duckduckgo.com (4234)</li>
 <li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3622)</li>
+<li>outlook.office365.com (3619)</li>
 <li>docs.google.com (3229)</li>
 <li>chatgpt.com (3044)</li>
 <li>www.linkedin.com (2498)</li>
-<li>moodle.royalholloway.ac.uk (2107)</li>
+<li>moodle.royalholloway.ac.uk (2108)</li>
 <li>login.microsoftonline.com (1768)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
@@ -89,15 +89,15 @@ With number of accesses/minutes in parentheses
 <li>web.whatsapp.com (1034)</li>
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (832)</li>
-<li>rhul-my.sharepoint.com (800)</li>
+<li>mail.rhul.ac.uk (831)</li>
+<li>rhul-my.sharepoint.com (798)</li>
 <li>forms.office.com (725)</li>
 <li>rhul.sharepoint.com (723)</li>
 <li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (451)</li>
-<li>ev.turnitinuk.com (433)</li>
+<li>ev.turnitinuk.com (432)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -108,7 +108,11 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 12:29 moodle.royalholloway.ac.uk</li>
+<ul><li> 12:40 moodle.royalholloway.ac.uk</li>
+<li class='same'> 12:39 moodle.royalholloway.ac.uk</li>
+<li class='same'> 12:34 moodle.royalholloway.ac.uk</li>
+<li class='same'> 12:30 moodle.royalholloway.ac.uk</li>
+<li class='same'> 12:29 moodle.royalholloway.ac.uk</li>
 <li class='same'> 12:28 moodle.royalholloway.ac.uk</li>
 <li> 12:25 www.bleepingcomputer.com</li>
 <li class='same'> 12:23 www.bleepingcomputer.com</li>
@@ -124021,25 +124025,4 @@ With number of accesses/minutes in parentheses
 <li> 11:49 Local file</li>
 <li> 11:46 www.google.com</li>
 <li> 11:45 ev.turnitinuk.com</li>
-<li> 11:45 moodle.royalholloway.ac.uk</li>
-<li> 11:44 rhul-my.sharepoint.com</li>
-<li> 11:44 moodle.royalholloway.ac.uk</li>
-<li> 11:42 ev.turnitinuk.com</li>
-<li> 11:42 api.turnitinuk.com</li>
-<li> 11:42 51.148.131.133:8000</li>
-<li> 11:41 moodle.royalholloway.ac.uk</li>
-<li> 11:38 rhul-my.sharepoint.com</li>
-<li> 11:36 experience.elluciancloud.ie</li>
-<li> 11:36 eee-api-eu-west-1.10005.elluciancloud.ie</li>
-<li> 11:35 experience.elluciancloud.ie</li>
-<li> 11:32 github.com</li>
-<li> 11:22 rhul.hosted.panopto.com</li>
-<li> 11:21 analyze.buffer.com</li>
-<li> 11:21 publish.buffer.com</li>
-<li> 11:21 login.buffer.com</li>
-<li> 11:21 buffer.com</li>
-<li> 11:21 outlook.office365.com</li>
-<li class='same'> 11:19 outlook.office365.com</li>
-<li class='same'> 11:18 outlook.office365.com</li>
-<li> 11:18 mail.rhul.ac.uk</li>
 </ul>
