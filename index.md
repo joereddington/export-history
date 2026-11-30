@@ -104,7 +104,18 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Monday, 30/11/26</H3>
+
+<br>
+
+<ul><li> 07:21 <a href="http://xkcd.com/simplewriter/"></a></li>
+</ul>
+
 <H3>Sunday, 29/11/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
