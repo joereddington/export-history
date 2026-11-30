@@ -70,34 +70,34 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
 <li>mail.google.com (5100)</li>
-<li>www.google.com (4355)</li>
-<li>duckduckgo.com (4232)</li>
+<li>www.google.com (4353)</li>
+<li>duckduckgo.com (4233)</li>
 <li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3629)</li>
-<li>docs.google.com (3231)</li>
+<li>outlook.office365.com (3625)</li>
+<li>docs.google.com (3230)</li>
 <li>chatgpt.com (3062)</li>
 <li>www.linkedin.com (2496)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
-<li>login.microsoftonline.com (1761)</li>
-<li>www.facebook.com (1553)</li>
-<li>calendar.google.com (1536)</li>
+<li>login.microsoftonline.com (1765)</li>
+<li>www.facebook.com (1552)</li>
+<li>calendar.google.com (1534)</li>
 <li>chat.openai.com (1406)</li>
-<li>bsky.app (1350)</li>
-<li>www.amazon.co.uk (1339)</li>
+<li>bsky.app (1347)</li>
+<li>www.amazon.co.uk (1337)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1067)</li>
 <li>web.whatsapp.com (1040)</li>
-<li>feedly.com (892)</li>
+<li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (834)</li>
-<li>rhul-my.sharepoint.com (801)</li>
+<li>rhul-my.sharepoint.com (800)</li>
 <li>forms.office.com (726)</li>
 <li>rhul.sharepoint.com (725)</li>
 <li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (451)</li>
-<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (433)</li>
+<li>drive.google.com (433)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -105,6 +105,43 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Monday, 30/11/26</H3>
+
+<br>
+
+<ul><li> 09:29 www.hl.co.uk</li>
+<li> 09:29 www.food.gov.uk</li>
+<li> 09:27 outlook.cloud.microsoft</li>
+<li class='same'> 09:26 outlook.cloud.microsoft</li>
+<li class='same'> 09:23 outlook.cloud.microsoft</li>
+<li> 09:23 login.microsoftonline.com</li>
+<li> 09:23 device.login.microsoftonline.com</li>
+<li> 09:23 outlook.office365.com</li>
+<li> 09:23 outlook.cloud.microsoft</li>
+<li> 09:23 mail.rhul.ac.uk</li>
+<li> 09:23 login.microsoftonline.com</li>
+<li> 09:23 device.login.microsoftonline.com</li>
+<li> 09:23 login.windows.net</li>
+<li> 09:23 eur03.safelinks.protection.outlook.com</li>
+<li> 09:23 ask.royalholloway.ac.uk</li>
+<li> 09:23 login.microsoftonline.com</li>
+<li> 09:23 login.windows.net</li>
+<li> 09:23 login.microsoftonline.com</li>
+<li> 09:23 device.login.microsoftonline.com</li>
+<li> 09:23 ask.royalholloway.ac.uk</li>
+<li> 09:23 eur03.safelinks.protection.outlook.com</li>
+<li> 09:22 intranet.royalholloway.ac.uk</li>
+<li> 09:21 <a href="https://joereddington.com/2024/06/10/attendance.html">CASPER: Improvements to Attendance Tracking | Joe Reddington</a></li>
+<li> 09:21 casper.cs.rhul.ac.uk</li>
+<li> 09:11 data.fca.org.uk</li>
+<li> 09:10 web.archive.org</li>
+<li> 09:09 cdn.prod.website-files.com</li>
+<li> 09:09 www.ocadogroup.com</li>
+<li> 09:08 duckduckgo.com</li>
+<li> 09:08 www.retail-insight-network.com</li>
+<li> 09:08 www.ocadogroup.com</li>
+<li> 09:08 192.168.178.1</li>
+<li class='same'> 09:07 192.168.178.1</li>
+</ul>
 
 <br>
 
@@ -123845,7 +123882,6 @@ With number of accesses/minutes in parentheses
 <li> 13:33 moodle.royalholloway.ac.uk</li>
 <li> 13:33 moodle2324.royalholloway.ac.uk</li>
 <li class='same'> 13:27 moodle2324.royalholloway.ac.uk</li>
-<li> 13:27 eur03.safelinks.protection.outlook.com</li>
 <li> 13:27 outlook.office365.com</li>
 <li> 13:27 intranet.royalholloway.ac.uk</li>
 <li> 13:27 www.google.com</li>
@@ -124083,52 +124119,4 @@ With number of accesses/minutes in parentheses
 <li> 07:20 chat.openai.com</li>
 <li> 07:19 <a href="https://en.wikipedia.org/wiki/Talk:British_Airways_data_breach">Talk:British Airways data breach - Wikipedia</a></li>
 <li> 07:18 <a href="https://en.wikipedia.org/wiki/British_Airways_data_breach">British Airways data breach - Wikipedia</a></li>
-<li> 07:09 www.google.com</li>
-<li> 07:09 www.facebook.com</li>
-<li> 07:05 bsky.app</li>
-<li> 07:05 51.148.131.133:8000</li>
-<li> 07:05 bsky.app</li>
-<li> 06:56 www.amazon.co.uk</li>
-<li class='same'> 06:55 www.amazon.co.uk</li>
-<li> 06:55 www.google.com</li>
-<li> 06:54 docs.google.com</li>
-<li> 06:54 51.148.131.133:8000</li>
-<li> 06:53 outlook.office365.com</li>
-<li> 06:53 moodle2324.royalholloway.ac.uk</li>
-<li> 06:53 eur03.safelinks.protection.outlook.com</li>
-<li> 06:53 outlook.office365.com</li>
-<li> 06:52 rhul-my.sharepoint.com</li>
-<li> 06:52 outlook.office365.com</li>
-<li class='same'> 06:51 outlook.office365.com</li>
-<li class='same'> 06:50 outlook.office365.com</li>
-<li> 06:50 mail.rhul.ac.uk</li>
-<li> 06:49 51.148.131.133:8000</li>
-<li> 06:43 bluesky-thread-composer.pages.dev</li>
-<li> 06:39 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li> 04:56 calendar.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 00:00 calendar.google.com</li>
-</ul>
-
-<H3>Tuesday, 10/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 21:55 <a href="https://en.wikipedia.org/w/index.php?watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;limit=250&amp;days=30&amp;enhanced=1&amp;title=Special:Watchlist&amp;urlversion=2">Watchlist - Wikipedia</a></li>
-<li> 21:55 <a href="https://en.wikipedia.org/w/index.php?title=Special:Watchlist&amp;watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;urlversion=2">Watchlist - Wikipedia</a></li>
-<li> 21:55 <a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a></li>
-<li> 21:55 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
-<li> 21:55 <a href="https://en.wikipedia.org/"></a></li>
-<li> 21:55 feedly.com</li>
 </ul>
