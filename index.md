@@ -70,18 +70,18 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
 <li>mail.google.com (5102)</li>
-<li>www.google.com (4348)</li>
-<li>duckduckgo.com (4233)</li>
+<li>www.google.com (4345)</li>
+<li>duckduckgo.com (4234)</li>
 <li>outlook.office.com (3643)</li>
 <li>outlook.office365.com (3624)</li>
 <li>docs.google.com (3230)</li>
-<li>chatgpt.com (3061)</li>
+<li>chatgpt.com (3059)</li>
 <li>www.linkedin.com (2496)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1765)</li>
-<li>www.facebook.com (1551)</li>
-<li>calendar.google.com (1534)</li>
-<li>chat.openai.com (1405)</li>
+<li>www.facebook.com (1550)</li>
+<li>calendar.google.com (1533)</li>
+<li>chat.openai.com (1403)</li>
 <li>bsky.app (1347)</li>
 <li>www.amazon.co.uk (1337)</li>
 <li>herts.instructure.com (1230)</li>
@@ -108,7 +108,27 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:52 www.legislation.gov.uk</li>
+<ul><li> 10:28 www.ic3.gov</li>
+<li> 10:25 dashboards.rhul.ac.uk</li>
+<li> 10:24 www.retailbankerinternational.com</li>
+<li> 10:24 www.hsfkramer.com</li>
+<li> 10:22 www.sophos.com</li>
+<li> 10:21 duckduckgo.com</li>
+<li> 10:20 www.emerald.com</li>
+<li> 10:20 doi.org</li>
+<li> 10:20 www.emerald.com</li>
+<li> 10:20 wiley.scienceconnect.io</li>
+<li> 10:20 onlinelibrary.wiley.com</li>
+<li> 10:20 doi.org</li>
+<li> 10:20 www.greggs.com</li>
+<li> 10:20 www.greggs.co.uk</li>
+<li> 10:20 greggs.co.uk</li>
+<li> 10:20 www.itv.com</li>
+<li> 10:20 itv.com</li>
+<li> 10:01 www.macrotrends.net</li>
+<li> 10:01 www.forbes.com</li>
+<li> 10:00 www.jet2.com</li>
+<li> 09:52 www.legislation.gov.uk</li>
 <li> 09:50 www.theregister.com</li>
 <li> 09:46 careers.dyson.com</li>
 <li> 09:34 dashboards.rhul.ac.uk</li>
@@ -124076,19 +124096,4 @@ With number of accesses/minutes in parentheses
 <li> 09:02 51.148.131.133:8000</li>
 <li> 09:02 experience.elluciancloud.ie</li>
 <li> 09:02 51.148.131.133:8000</li>
-<li> 09:01 calendar.google.com</li>
-<li> 09:01 www.google.com</li>
-<li> 09:01 51.148.131.133:8000</li>
-<li> 08:58 www.google.com</li>
-<li> 08:58 51.148.131.133:8000</li>
-<li> 08:57 chatgpt.com</li>
-<li> 08:57 chat.openai.com</li>
-<li> 08:51 chatgpt.com</li>
-<li> 08:51 chat.openai.com</li>
-<li> 08:49 www.facebook.com</li>
-</ul>
-
-<br>
-
-<ul><li> 07:52 www.google.com</li>
 </ul>
