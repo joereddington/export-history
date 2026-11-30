@@ -68,20 +68,20 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5966)</li>
+<ol><li>www.reddit.com (5970)</li>
 <li>mail.google.com (5102)</li>
 <li>www.google.com (4338)</li>
-<li>duckduckgo.com (4235)</li>
+<li>duckduckgo.com (4236)</li>
 <li>outlook.office.com (3643)</li>
 <li>outlook.office365.com (3619)</li>
 <li>docs.google.com (3229)</li>
-<li>chatgpt.com (3044)</li>
+<li>chatgpt.com (3045)</li>
 <li>www.linkedin.com (2499)</li>
 <li>moodle.royalholloway.ac.uk (2108)</li>
 <li>login.microsoftonline.com (1768)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
-<li>chat.openai.com (1389)</li>
+<li>chat.openai.com (1390)</li>
 <li>bsky.app (1347)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
@@ -108,7 +108,17 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 13:25 www.reddit.com</li>
+<ul><li> 13:55 dashboards.rhul.ac.uk</li>
+<li> 13:45 chatgpt.com</li>
+<li> 13:45 chat.openai.com</li>
+<li> 13:41 monzo.com</li>
+<li> 13:40 dashboards.rhul.ac.uk</li>
+<li> 13:39 www.reddit.com</li>
+<li class='same'> 13:32 www.reddit.com</li>
+<li class='same'> 13:31 www.reddit.com</li>
+<li class='same'> 13:30 www.reddit.com</li>
+<li> 13:30 duckduckgo.com</li>
+<li> 13:25 www.reddit.com</li>
 <li class='same'> 13:24 www.reddit.com</li>
 <li class='same'> 13:22 www.reddit.com</li>
 <li> 13:21 www.linkedin.com</li>
@@ -123999,17 +124009,8 @@ With number of accesses/minutes in parentheses
 <li> 12:08 ev.turnitinuk.com</li>
 <li class='same'> 12:07 ev.turnitinuk.com</li>
 <li class='same'> 12:06 ev.turnitinuk.com</li>
-<li> 12:06 api.turnitinuk.com</li>
 <li> 12:03 outlook.office365.com</li>
 <li> 12:03 mail.rhul.ac.uk</li>
 <li> 12:03 ev.turnitinuk.com</li>
-<li> 12:03 api.turnitinuk.com</li>
-<li> 12:02 ev.turnitinuk.com</li>
-<li class='same'> 12:01 ev.turnitinuk.com</li>
-<li> 12:01 api.turnitinuk.com</li>
-<li> 12:01 ev.turnitinuk.com</li>
-<li> 12:01 api.turnitinuk.com</li>
-<li> 12:00 infosecurity-magazine.com</li>
-<li> 12:00 Local file</li>
-<li> 12:00 ev.turnitinuk.com</li>
+<li class='same'> 12:02 ev.turnitinuk.com</li>
 </ul>
