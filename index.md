@@ -108,6 +108,13 @@ With number of accesses/minutes in parentheses
 
 <br>
 
+<ul><li> 15:27 webtimetables.royalholloway.ac.uk</li>
+<li> 15:26 dashboards.rhul.ac.uk</li>
+<li> 15:13 <a href="https://joereddington.com/2024/06/10/attendance.html">CASPER: Improvements to Attendance Tracking | Joe Reddington</a></li>
+</ul>
+
+<br>
+
 <ul><li> 13:55 dashboards.rhul.ac.uk</li>
 <li> 13:45 chatgpt.com</li>
 <li> 13:45 chat.openai.com</li>
