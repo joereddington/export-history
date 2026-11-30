@@ -68,36 +68,36 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5963)</li>
+<ol><li>www.reddit.com (5966)</li>
 <li>mail.google.com (5102)</li>
-<li>www.google.com (4341)</li>
-<li>duckduckgo.com (4234)</li>
+<li>www.google.com (4338)</li>
+<li>duckduckgo.com (4235)</li>
 <li>outlook.office.com (3643)</li>
 <li>outlook.office365.com (3619)</li>
 <li>docs.google.com (3229)</li>
 <li>chatgpt.com (3044)</li>
-<li>www.linkedin.com (2498)</li>
+<li>www.linkedin.com (2499)</li>
 <li>moodle.royalholloway.ac.uk (2108)</li>
 <li>login.microsoftonline.com (1768)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1389)</li>
 <li>bsky.app (1347)</li>
-<li>www.amazon.co.uk (1337)</li>
+<li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1067)</li>
 <li>web.whatsapp.com (1034)</li>
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (831)</li>
-<li>rhul-my.sharepoint.com (798)</li>
+<li>rhul-my.sharepoint.com (796)</li>
 <li>forms.office.com (725)</li>
 <li>rhul.sharepoint.com (723)</li>
 <li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (451)</li>
-<li>ev.turnitinuk.com (432)</li>
+<li>drive.google.com (432)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -108,7 +108,14 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 12:40 moodle.royalholloway.ac.uk</li>
+<ul><li> 13:25 www.reddit.com</li>
+<li class='same'> 13:24 www.reddit.com</li>
+<li class='same'> 13:22 www.reddit.com</li>
+<li> 13:21 www.linkedin.com</li>
+<li> 13:18 dashboards.rhul.ac.uk</li>
+<li class='same'> 13:17 dashboards.rhul.ac.uk</li>
+<li> 13:06 duckduckgo.com</li>
+<li> 12:40 moodle.royalholloway.ac.uk</li>
 <li class='same'> 12:39 moodle.royalholloway.ac.uk</li>
 <li class='same'> 12:34 moodle.royalholloway.ac.uk</li>
 <li class='same'> 12:30 moodle.royalholloway.ac.uk</li>
@@ -124005,24 +124012,4 @@ With number of accesses/minutes in parentheses
 <li> 12:00 infosecurity-magazine.com</li>
 <li> 12:00 Local file</li>
 <li> 12:00 ev.turnitinuk.com</li>
-<li class='same'> 11:59 ev.turnitinuk.com</li>
-<li> 11:59 api.turnitinuk.com</li>
-<li> 11:58 ev.turnitinuk.com</li>
-<li> 11:57 rhul-my.sharepoint.com</li>
-<li> 11:57 ev.turnitinuk.com</li>
-<li> 11:56 api.turnitinuk.com</li>
-<li> 11:56 rhul-my.sharepoint.com</li>
-<li> 11:54 Local file</li>
-<li> 11:54 www.amazon.co.uk</li>
-<li> 11:54 www.meritalk.com</li>
-<li> 11:53 www.google.com</li>
-<li> 11:52 icdt.osu.edu</li>
-<li> 11:52 er.educause.edu</li>
-<li> 11:52 www.google.com</li>
-<li> 11:51 ev.turnitinuk.com</li>
-<li> 11:51 api.turnitinuk.com</li>
-<li> 11:50 ev.turnitinuk.com</li>
-<li> 11:49 Local file</li>
-<li> 11:46 www.google.com</li>
-<li> 11:45 ev.turnitinuk.com</li>
 </ul>
