@@ -69,27 +69,27 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
-<li>mail.google.com (5100)</li>
-<li>www.google.com (4353)</li>
+<li>mail.google.com (5102)</li>
+<li>www.google.com (4348)</li>
 <li>duckduckgo.com (4233)</li>
 <li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3625)</li>
+<li>outlook.office365.com (3624)</li>
 <li>docs.google.com (3230)</li>
-<li>chatgpt.com (3062)</li>
+<li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2496)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1765)</li>
-<li>www.facebook.com (1552)</li>
+<li>www.facebook.com (1551)</li>
 <li>calendar.google.com (1534)</li>
-<li>chat.openai.com (1406)</li>
+<li>chat.openai.com (1405)</li>
 <li>bsky.app (1347)</li>
 <li>www.amazon.co.uk (1337)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1067)</li>
-<li>web.whatsapp.com (1040)</li>
+<li>web.whatsapp.com (1039)</li>
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (834)</li>
+<li>mail.rhul.ac.uk (833)</li>
 <li>rhul-my.sharepoint.com (800)</li>
 <li>forms.office.com (726)</li>
 <li>rhul.sharepoint.com (725)</li>
@@ -108,7 +108,13 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:29 www.hl.co.uk</li>
+<ul><li> 09:52 www.legislation.gov.uk</li>
+<li> 09:50 www.theregister.com</li>
+<li> 09:46 careers.dyson.com</li>
+<li> 09:34 dashboards.rhul.ac.uk</li>
+<li> 09:33 mail.google.com</li>
+<li class='same'> 09:32 mail.google.com</li>
+<li> 09:29 www.hl.co.uk</li>
 <li> 09:29 www.food.gov.uk</li>
 <li> 09:27 outlook.cloud.microsoft</li>
 <li class='same'> 09:26 outlook.cloud.microsoft</li>
@@ -124085,38 +124091,4 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 07:52 www.google.com</li>
-<li> 07:52 en.m.wikipedia.org</li>
-<li> 07:38 outlook.office365.com</li>
-<li> 07:38 mail.rhul.ac.uk</li>
-<li> 07:37 addons.mozilla.org</li>
-<li class='same'> 07:36 addons.mozilla.org</li>
-<li> 07:36 www.homebase.co.uk</li>
-<li> 07:36 www.google.com</li>
-<li> 07:35 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
-<li> 07:35 <a href="https://en.wikipedia.org/"></a></li>
-<li> 07:35 www.google.com</li>
-<li> 07:35 www.facebook.com</li>
-<li> 07:35 google.com</li>
-<li> 07:35 www.google.com</li>
-<li class='same'> 07:34 www.google.com</li>
-<li> 07:34 addons.mozilla.org</li>
-<li> 07:34 www.google.com</li>
-<li> 07:34 x.com</li>
-<li> 07:33 einaregilsson.com</li>
-<li> 07:29 web.whatsapp.com</li>
-<li> 07:28 <a href="https://joereddington.com/export-history/">Joe’s Public Internet history | Joe’s Public Internet History</a></li>
-<li> 07:24 <a href="https://en.wikipedia.org/wiki/T-Mobile_data_breach">T-Mobile data breach - Wikipedia</a></li>
-<li> 07:24 <a href="https://en.wikipedia.org/w/index.php?title=T-Mobile_data_breach&amp;action=history">T-Mobile data breach: Revision history - Wikipedia</a></li>
-<li> 07:24 <a href="https://en.wikipedia.org/wiki/T-Mobile_data_breach">T-Mobile data breach - Wikipedia</a></li>
-<li> 07:23 <a href="https://en.wikipedia.org/wiki/Talk:T-Mobile_data_breach#Potential_future_source-DoesNotExist-DiscussionToolsHack">Talk:T-Mobile data breach - Wikipedia</a></li>
-<li> 07:23 <a href="https://en.wikipedia.org/wiki/Talk:T-Mobile_data_breach#Potential_future_source">Talk:T-Mobile data breach - Wikipedia</a></li>
-<li> 07:22 <a href="https://en.wikipedia.org/wiki/Talk:T-Mobile_data_breach">Talk:T-Mobile data breach - Wikipedia</a></li>
-<li> 07:22 s3.amazonaws.com</li>
-<li> 07:21 <a href="https://en.wikipedia.org/wiki/T-Mobile_data_breach">T-Mobile data breach - Wikipedia</a></li>
-<li> 07:21 <a href="https://en.wikipedia.org/wiki/Talk:British_Airways_data_breach#Some_Sources_that_are_potentially_useful.-DoesNotExist-DiscussionToolsHack">Talk:British Airways data breach - Wikipedia</a></li>
-<li> 07:21 <a href="https://en.wikipedia.org/wiki/Talk:British_Airways_data_breach#Some_Sources_that_are_potentially_useful.">Talk:British Airways data breach - Wikipedia</a></li>
-<li> 07:20 chatgpt.com</li>
-<li> 07:20 chat.openai.com</li>
-<li> 07:19 <a href="https://en.wikipedia.org/wiki/Talk:British_Airways_data_breach">Talk:British Airways data breach - Wikipedia</a></li>
-<li> 07:18 <a href="https://en.wikipedia.org/wiki/British_Airways_data_breach">British Airways data breach - Wikipedia</a></li>
 </ul>
