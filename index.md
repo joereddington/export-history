@@ -69,34 +69,34 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
-<li>mail.google.com (5102)</li>
-<li>www.google.com (4359)</li>
+<li>mail.google.com (5100)</li>
+<li>www.google.com (4355)</li>
 <li>duckduckgo.com (4232)</li>
-<li>outlook.office.com (3644)</li>
-<li>outlook.office365.com (3633)</li>
+<li>outlook.office.com (3643)</li>
+<li>outlook.office365.com (3629)</li>
 <li>docs.google.com (3231)</li>
 <li>chatgpt.com (3062)</li>
-<li>www.linkedin.com (2498)</li>
+<li>www.linkedin.com (2496)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
-<li>login.microsoftonline.com (1762)</li>
-<li>www.facebook.com (1554)</li>
+<li>login.microsoftonline.com (1761)</li>
+<li>www.facebook.com (1553)</li>
 <li>calendar.google.com (1536)</li>
 <li>chat.openai.com (1406)</li>
-<li>bsky.app (1356)</li>
+<li>bsky.app (1350)</li>
 <li>www.amazon.co.uk (1339)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1067)</li>
 <li>web.whatsapp.com (1040)</li>
 <li>feedly.com (892)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (835)</li>
+<li>mail.rhul.ac.uk (834)</li>
 <li>rhul-my.sharepoint.com (801)</li>
 <li>forms.office.com (726)</li>
 <li>rhul.sharepoint.com (725)</li>
 <li>fritz.box (597)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
-<li>www.theguardian.com (452)</li>
+<li>www.theguardian.com (451)</li>
 <li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (433)</li>
 
 
@@ -14085,8 +14085,7 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:28 www.halfords.com</li>
-<li> 10:28 www.google.com</li>
+<ul><li> 10:28 www.google.com</li>
 <li> 10:17 outlook.office365.com</li>
 <li class='same'> 10:15 outlook.office365.com</li>
 </ul>
@@ -14094,9 +14093,7 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li class='same'> 08:55 outlook.office365.com</li>
-<li class='same'> 08:54 outlook.office365.com</li>
 <li class='same'> 08:53 outlook.office365.com</li>
-<li> 08:53 login.microsoftonline.com</li>
 <li> 08:53 device.login.microsoftonline.com</li>
 <li> 08:53 outlook.office365.com</li>
 </ul>
@@ -124116,45 +124113,4 @@ With number of accesses/minutes in parentheses
 <li> 21:55 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
 <li> 21:55 <a href="https://en.wikipedia.org/"></a></li>
 <li> 21:55 feedly.com</li>
-<li> 21:55 outlook.office365.com</li>
-<li> 21:52 bsky.app</li>
-<li> 21:49 open.spotify.com</li>
-<li> 21:49 accounts.spotify.com</li>
-<li> 21:49 open.spotify.com</li>
-<li> 21:49 www.spotify.com</li>
-<li> 21:49 www.google.com</li>
-<li> 21:48 bsky.app</li>
-<li> 21:48 www.linkedin.com</li>
-<li class='same'> 21:47 www.linkedin.com</li>
-<li> 21:38 www.facebook.com</li>
-<li> 21:36 bsky.app</li>
-<li class='same'> 21:33 bsky.app</li>
-<li> 21:33 outlook.office365.com</li>
-<li class='same'> 21:32 outlook.office365.com</li>
-<li> 21:32 mail.rhul.ac.uk</li>
-<li> 21:32 bsky.app</li>
-<li> 21:32 mail.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 19:31 us06web.zoom.us</li>
-<li class='same'> 19:26 us06web.zoom.us</li>
-<li> 19:26 www.google.com</li>
-<li> 19:26 us06web.zoom.us</li>
-<li> 19:26 mail.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 18:38 en.m.wikipedia.org</li>
-<li> 18:37 www.google.com</li>
-<li class='same'> 18:26 www.google.com</li>
-<li> 18:25 www.theguardian.com</li>
-</ul>
-
-<br>
-
-<ul><li> 17:03 bsky.app</li>
-<li> 16:59 outlook.office.com</li>
 </ul>
