@@ -93,7 +93,7 @@ With number of accesses/minutes in parentheses
 <li>rhul-my.sharepoint.com (801)</li>
 <li>forms.office.com (726)</li>
 <li>rhul.sharepoint.com (725)</li>
-<li>fritz.box (597)</li>
+<li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (451)</li>
@@ -108,7 +108,14 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 07:21 <a href="http://xkcd.com/simplewriter/"></a></li>
+<ul><li> 07:59 localhost:8443</li>
+</ul>
+
+<br>
+
+<ul><li> 07:21 fritz.box</li>
+<li> 07:21 <a href="http://xkcd.com/simplewriter/"></a></li>
+<li> 07:21 fritz.box</li>
 </ul>
 
 <H3>Sunday, 29/11/26</H3>
