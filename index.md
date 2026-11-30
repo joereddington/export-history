@@ -70,18 +70,18 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5943)</li>
 <li>mail.google.com (5102)</li>
-<li>www.google.com (4345)</li>
+<li>www.google.com (4343)</li>
 <li>duckduckgo.com (4234)</li>
 <li>outlook.office.com (3643)</li>
 <li>outlook.office365.com (3624)</li>
 <li>docs.google.com (3230)</li>
-<li>chatgpt.com (3059)</li>
-<li>www.linkedin.com (2496)</li>
+<li>chatgpt.com (3056)</li>
+<li>www.linkedin.com (2498)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1765)</li>
 <li>www.facebook.com (1550)</li>
 <li>calendar.google.com (1533)</li>
-<li>chat.openai.com (1403)</li>
+<li>chat.openai.com (1400)</li>
 <li>bsky.app (1347)</li>
 <li>www.amazon.co.uk (1337)</li>
 <li>herts.instructure.com (1230)</li>
@@ -97,7 +97,7 @@ With number of accesses/minutes in parentheses
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (451)</li>
-<li>drive.google.com (433)</li>
+<li>ev.turnitinuk.com (433)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -108,7 +108,14 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:28 www.ic3.gov</li>
+<ul><li> 10:59 www.linkedin.com</li>
+<li> 10:58 kdpreports.amazon.com</li>
+<li> 10:57 www.linkedin.com</li>
+<li> 10:34 img.konami.com</li>
+<li> 10:34 www.konami.com</li>
+<li> 10:30 www.ncsc.gov.uk</li>
+<li> 10:30 www.npsa.gov.uk</li>
+<li> 10:28 www.ic3.gov</li>
 <li> 10:25 dashboards.rhul.ac.uk</li>
 <li> 10:24 www.retailbankerinternational.com</li>
 <li> 10:24 www.hsfkramer.com</li>
@@ -124080,20 +124087,4 @@ With number of accesses/minutes in parentheses
 <li> 09:03 openai.com</li>
 <li> 09:03 github.com</li>
 <li> 09:03 docs.google.com</li>
-<li> 09:03 drive.google.com</li>
-<li> 09:03 www.google.com</li>
-<li> 09:03 51.148.131.133:8000</li>
-<li> 09:03 www.google.com</li>
-<li> 09:03 51.148.131.133:8000</li>
-<li> 09:02 chatgpt.com</li>
-<li> 09:02 chat.openai.com</li>
-<li> 09:02 51.148.131.133:8000</li>
-<li> 09:02 chatgpt.com</li>
-<li> 09:02 chat.openai.com</li>
-<li> 09:02 51.148.131.133:8000</li>
-<li> 09:02 chatgpt.com</li>
-<li> 09:02 chat.openai.com</li>
-<li> 09:02 51.148.131.133:8000</li>
-<li> 09:02 experience.elluciancloud.ie</li>
-<li> 09:02 51.148.131.133:8000</li>
 </ul>
