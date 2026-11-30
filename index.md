@@ -69,28 +69,28 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5970)</li>
-<li>mail.google.com (5102)</li>
+<li>mail.google.com (5107)</li>
 <li>www.google.com (4338)</li>
-<li>duckduckgo.com (4236)</li>
+<li>duckduckgo.com (4238)</li>
 <li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3619)</li>
-<li>docs.google.com (3229)</li>
-<li>chatgpt.com (3045)</li>
+<li>outlook.office365.com (3616)</li>
+<li>docs.google.com (3230)</li>
+<li>chatgpt.com (3048)</li>
 <li>www.linkedin.com (2499)</li>
 <li>moodle.royalholloway.ac.uk (2108)</li>
 <li>login.microsoftonline.com (1768)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
-<li>chat.openai.com (1390)</li>
+<li>chat.openai.com (1391)</li>
 <li>bsky.app (1347)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1067)</li>
+<li>gmail.com (1068)</li>
 <li>web.whatsapp.com (1034)</li>
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (831)</li>
-<li>rhul-my.sharepoint.com (796)</li>
+<li>mail.rhul.ac.uk (830)</li>
+<li>rhul-my.sharepoint.com (795)</li>
 <li>forms.office.com (725)</li>
 <li>rhul.sharepoint.com (723)</li>
 <li>fritz.box (599)</li>
@@ -108,7 +108,23 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:27 webtimetables.royalholloway.ac.uk</li>
+<ul><li> 15:59 chatgpt.com</li>
+<li> 15:56 www.goodreads.com</li>
+<li class='same'> 15:55 www.goodreads.com</li>
+<li> 15:55 docs.google.com</li>
+<li> 15:51 chatgpt.com</li>
+<li class='same'> 15:50 chatgpt.com</li>
+<li> 15:50 chat.openai.com</li>
+<li> 15:50 mail.google.com</li>
+<li class='same'> 15:47 mail.google.com</li>
+<li> 15:43 <a href="https://en.wikipedia.org/wiki/Brad_Bird">Brad Bird - Wikipedia</a></li>
+<li> 15:43 duckduckgo.com</li>
+<li class='same'> 15:42 duckduckgo.com</li>
+<li> 15:42 mail.google.com</li>
+<li class='same'> 15:41 mail.google.com</li>
+<li class='same'> 15:40 mail.google.com</li>
+<li> 15:40 gmail.com</li>
+<li> 15:27 webtimetables.royalholloway.ac.uk</li>
 <li> 15:26 dashboards.rhul.ac.uk</li>
 <li> 15:13 <a href="https://joereddington.com/2024/06/10/attendance.html">CASPER: Improvements to Attendance Tracking | Joe Reddington</a></li>
 </ul>
@@ -124009,15 +124025,4 @@ With number of accesses/minutes in parentheses
 <li> 12:29 ev.turnitinuk.com</li>
 <li> 12:29 api.turnitinuk.com</li>
 <li> 12:19 rhul-my.sharepoint.com</li>
-<li class='same'> 12:18 rhul-my.sharepoint.com</li>
-<li> 12:11 outlook.office365.com</li>
-<li class='same'> 12:10 outlook.office365.com</li>
-<li> 12:09 www.breaches.cloud</li>
-<li> 12:08 ev.turnitinuk.com</li>
-<li class='same'> 12:07 ev.turnitinuk.com</li>
-<li class='same'> 12:06 ev.turnitinuk.com</li>
-<li> 12:03 outlook.office365.com</li>
-<li> 12:03 mail.rhul.ac.uk</li>
-<li> 12:03 ev.turnitinuk.com</li>
-<li class='same'> 12:02 ev.turnitinuk.com</li>
 </ul>
