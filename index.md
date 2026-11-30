@@ -68,25 +68,25 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5943)</li>
+<ol><li>www.reddit.com (5960)</li>
 <li>mail.google.com (5102)</li>
-<li>www.google.com (4343)</li>
+<li>www.google.com (4341)</li>
 <li>duckduckgo.com (4234)</li>
 <li>outlook.office.com (3643)</li>
 <li>outlook.office365.com (3624)</li>
-<li>docs.google.com (3230)</li>
-<li>chatgpt.com (3056)</li>
+<li>docs.google.com (3229)</li>
+<li>chatgpt.com (3047)</li>
 <li>www.linkedin.com (2498)</li>
 <li>moodle.royalholloway.ac.uk (2103)</li>
 <li>login.microsoftonline.com (1765)</li>
-<li>www.facebook.com (1550)</li>
-<li>calendar.google.com (1533)</li>
-<li>chat.openai.com (1400)</li>
+<li>www.facebook.com (1549)</li>
+<li>calendar.google.com (1532)</li>
+<li>chat.openai.com (1391)</li>
 <li>bsky.app (1347)</li>
 <li>www.amazon.co.uk (1337)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1067)</li>
-<li>web.whatsapp.com (1039)</li>
+<li>web.whatsapp.com (1034)</li>
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (833)</li>
@@ -108,7 +108,24 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:59 www.linkedin.com</li>
+<ul><li> 11:29 www.reddit.com</li>
+<li class='same'> 11:28 www.reddit.com</li>
+<li class='same'> 11:27 www.reddit.com</li>
+<li class='same'> 11:26 www.reddit.com</li>
+<li class='same'> 11:24 www.reddit.com</li>
+<li class='same'> 11:23 www.reddit.com</li>
+<li class='same'> 11:22 www.reddit.com</li>
+<li class='same'> 11:19 www.reddit.com</li>
+<li class='same'> 11:18 www.reddit.com</li>
+<li class='same'> 11:17 www.reddit.com</li>
+<li class='same'> 11:16 www.reddit.com</li>
+<li class='same'> 11:15 www.reddit.com</li>
+<li class='same'> 11:13 www.reddit.com</li>
+<li class='same'> 11:12 www.reddit.com</li>
+<li class='same'> 11:10 www.reddit.com</li>
+<li class='same'> 11:08 www.reddit.com</li>
+<li class='same'> 11:06 www.reddit.com</li>
+<li> 10:59 www.linkedin.com</li>
 <li> 10:58 kdpreports.amazon.com</li>
 <li> 10:57 www.linkedin.com</li>
 <li> 10:34 img.konami.com</li>
@@ -124027,64 +124044,4 @@ With number of accesses/minutes in parentheses
 <li> 10:36 outlook.office365.com</li>
 <li> 10:36 mail.rhul.ac.uk</li>
 <li> 10:36 eee-api-eu-west-1.10005.elluciancloud.ie</li>
-<li> 10:36 experience.elluciancloud.ie</li>
-<li> 10:36 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 10:36 51.148.131.133:8000</li>
-<li> 10:06 calendar.google.com</li>
-<li> 10:05 <a href="https://joereddington.com/2024/12/11/audio.html">HDMI audio | Joe Reddington</a></li>
-<li> 10:03 publish.buffer.com</li>
-<li> 10:03 login.buffer.com</li>
-<li> 10:03 buffer.com</li>
-<li class='same'> 10:02 buffer.com</li>
-<li> 10:02 51.148.131.133:8000</li>
-<li> 10:02 www.google.com</li>
-<li> 10:02 51.148.131.133:8000</li>
-<li> 10:02 web.whatsapp.com</li>
-<li> 09:58 <a href="https://joereddington.com/2024/12/11/audio.html">HDMI audio | Joe Reddington</a></li>
-<li> 09:55 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 09:51 www.google.com</li>
-<li> 09:51 51.148.131.133:8000</li>
-<li> 09:46 chatgpt.com</li>
-<li> 09:46 chat.openai.com</li>
-<li> 09:38 <a href="https://joereddington.com/2023/07/05/pc.html">My new PC | Joe Reddington</a></li>
-<li> 09:38 <a href="https://joereddington.com/2024/11/13/gratitude.html">Gratitude | Joe Reddington</a></li>
-<li class='same'> 09:37 <a href="https://joereddington.com/2024/11/13/gratitude.html">Gratitude | Joe Reddington</a></li>
-<li> 09:37 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 09:37 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 09:35 0.0.0.0:8000</li>
-<li> 09:31 chatgpt.com</li>
-<li> 09:31 chat.openai.com</li>
-<li> 09:20 chatgpt.com</li>
-<li class='same'> 09:19 chatgpt.com</li>
-<li> 09:19 chat.openai.com</li>
-<li> 09:16 www.facebook.com</li>
-<li> 09:16 51.148.131.133:8000</li>
-<li> 09:11 web.whatsapp.com</li>
-<li class='same'> 09:09 web.whatsapp.com</li>
-<li> 09:08 buffer.com</li>
-<li> 09:08 51.148.131.133:8000</li>
-<li> 09:08 web.whatsapp.com</li>
-<li> 09:07 chatgpt.com</li>
-<li> 09:07 chat.openai.com</li>
-<li> 09:07 chatgpt.com</li>
-<li> 09:07 chat.openai.com</li>
-<li> 09:07 51.148.131.133:8000</li>
-<li> 09:06 chat.openai.com</li>
-<li> 09:06 51.148.131.133:8000</li>
-<li> 09:06 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 09:06 Local file</li>
-<li> 09:06 web.whatsapp.com</li>
-<li> 09:05 claude.ai</li>
-<li> 09:05 chatgpt.com</li>
-<li> 09:05 chat.openai.com</li>
-<li> 09:05 51.148.131.133:8000</li>
-<li> 09:05 chatgpt.com</li>
-<li> 09:05 chat.openai.com</li>
-<li> 09:05 51.148.131.133:8000</li>
-<li> 09:04 chatgpt.com</li>
-<li> 09:04 chat.openai.com</li>
-<li> 09:04 51.148.131.133:8000</li>
-<li> 09:03 openai.com</li>
-<li> 09:03 github.com</li>
-<li> 09:03 docs.google.com</li>
 </ul>
