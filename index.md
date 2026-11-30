@@ -68,17 +68,17 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5960)</li>
+<ol><li>www.reddit.com (5963)</li>
 <li>mail.google.com (5102)</li>
 <li>www.google.com (4341)</li>
 <li>duckduckgo.com (4234)</li>
 <li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3624)</li>
+<li>outlook.office365.com (3623)</li>
 <li>docs.google.com (3229)</li>
 <li>chatgpt.com (3047)</li>
 <li>www.linkedin.com (2498)</li>
-<li>moodle.royalholloway.ac.uk (2103)</li>
-<li>login.microsoftonline.com (1765)</li>
+<li>moodle.royalholloway.ac.uk (2106)</li>
+<li>login.microsoftonline.com (1768)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1391)</li>
@@ -89,8 +89,8 @@ With number of accesses/minutes in parentheses
 <li>web.whatsapp.com (1034)</li>
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (833)</li>
-<li>rhul-my.sharepoint.com (800)</li>
+<li>mail.rhul.ac.uk (832)</li>
+<li>rhul-my.sharepoint.com (802)</li>
 <li>forms.office.com (726)</li>
 <li>rhul.sharepoint.com (725)</li>
 <li>fritz.box (599)</li>
@@ -108,7 +108,22 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:29 www.reddit.com</li>
+<ul><li> 11:59 rhul-my.sharepoint.com</li>
+<li> 11:59 login.microsoftonline.com</li>
+<li> 11:59 rhul-my.sharepoint.com</li>
+<li> 11:59 device.login.microsoftonline.com</li>
+<li> 11:59 moodle.royalholloway.ac.uk</li>
+<li> 11:59 login.microsoftonline.com</li>
+<li> 11:59 device.login.microsoftonline.com</li>
+<li> 11:59 moodle.royalholloway.ac.uk</li>
+<li> 11:59 login.microsoftonline.com</li>
+<li> 11:59 moodle.royalholloway.ac.uk</li>
+<li> 11:57 s3.eu-west-2.amazonaws.com</li>
+<li> 11:56 dashboards.rhul.ac.uk</li>
+<li> 11:33 www.reddit.com</li>
+<li class='same'> 11:31 www.reddit.com</li>
+<li class='same'> 11:30 www.reddit.com</li>
+<li class='same'> 11:29 www.reddit.com</li>
 <li class='same'> 11:28 www.reddit.com</li>
 <li class='same'> 11:27 www.reddit.com</li>
 <li class='same'> 11:26 www.reddit.com</li>
@@ -124039,9 +124054,4 @@ With number of accesses/minutes in parentheses
 <li> 10:37 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 10:37 extensions.royalholloway.ac.uk</li>
 <li> 10:36 outlook.office365.com</li>
-<li> 10:36 experience.elluciancloud.ie</li>
-<li> 10:36 account.activedirectory.windowsazure.com</li>
-<li> 10:36 outlook.office365.com</li>
-<li> 10:36 mail.rhul.ac.uk</li>
-<li> 10:36 eee-api-eu-west-1.10005.elluciancloud.ie</li>
 </ul>
