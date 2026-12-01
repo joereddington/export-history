@@ -71,15 +71,15 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5970)</li>
 <li>mail.google.com (5107)</li>
 <li>www.google.com (4334)</li>
-<li>duckduckgo.com (4243)</li>
+<li>duckduckgo.com (4245)</li>
 <li>outlook.office.com (3642)</li>
 <li>outlook.office365.com (3606)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3052)</li>
-<li>www.linkedin.com (2499)</li>
+<li>www.linkedin.com (2502)</li>
 <li>moodle.royalholloway.ac.uk (2140)</li>
 <li>login.microsoftonline.com (1771)</li>
-<li>www.facebook.com (1548)</li>
+<li>www.facebook.com (1553)</li>
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1393)</li>
 <li>bsky.app (1345)</li>
@@ -105,6 +105,23 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Tuesday, 01/12/26</H3>
+
+<br>
+
+<ul><li> 13:56 www.facebook.com</li>
+<li class='same'> 13:55 www.facebook.com</li>
+<li> 13:55 www.openboardformat.org</li>
+<li> 13:54 www.facebook.com</li>
+<li class='same'> 13:53 www.facebook.com</li>
+<li class='same'> 13:52 www.facebook.com</li>
+<li> 13:52 facebook.com</li>
+<li> 13:52 duckduckgo.com</li>
+<li> 13:52 www.linkedin.com</li>
+<li> 13:52 duckduckgo.com</li>
+<li> 13:52 www.linkedin.com</li>
+<li> 13:51 fast.com</li>
+<li> 13:50 www.linkedin.com</li>
+</ul>
 
 <br>
 
