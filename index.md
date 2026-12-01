@@ -70,14 +70,14 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5970)</li>
 <li>mail.google.com (5107)</li>
-<li>www.google.com (4336)</li>
+<li>www.google.com (4335)</li>
 <li>duckduckgo.com (4238)</li>
 <li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3612)</li>
+<li>outlook.office365.com (3610)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3050)</li>
 <li>www.linkedin.com (2499)</li>
-<li>moodle.royalholloway.ac.uk (2122)</li>
+<li>moodle.royalholloway.ac.uk (2133)</li>
 <li>login.microsoftonline.com (1769)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
@@ -108,7 +108,19 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 06:54 moodle.royalholloway.ac.uk</li>
+<ul><li> 07:23 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:18 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:12 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:11 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:09 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:08 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:06 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:02 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:01 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:00 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:59 moodle.royalholloway.ac.uk</li>
+<li> 06:59 192.168.178.1</li>
+<li> 06:54 moodle.royalholloway.ac.uk</li>
 <li class='same'> 06:53 moodle.royalholloway.ac.uk</li>
 <li class='same'> 06:52 moodle.royalholloway.ac.uk</li>
 <li> 06:51 chatgpt.com</li>
@@ -124044,8 +124056,4 @@ With number of accesses/minutes in parentheses
 <li> 13:33 moodle2324.royalholloway.ac.uk</li>
 <li class='same'> 13:27 moodle2324.royalholloway.ac.uk</li>
 <li> 13:27 outlook.office365.com</li>
-<li> 13:27 intranet.royalholloway.ac.uk</li>
-<li> 13:27 www.google.com</li>
-<li> 13:26 outlook.office365.com</li>
-<li class='same'> 13:25 outlook.office365.com</li>
 </ul>
