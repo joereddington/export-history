@@ -71,25 +71,25 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5970)</li>
 <li>mail.google.com (5107)</li>
 <li>www.google.com (4335)</li>
-<li>duckduckgo.com (4238)</li>
+<li>duckduckgo.com (4241)</li>
 <li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3610)</li>
+<li>outlook.office365.com (3608)</li>
 <li>docs.google.com (3230)</li>
-<li>chatgpt.com (3050)</li>
+<li>chatgpt.com (3052)</li>
 <li>www.linkedin.com (2499)</li>
-<li>moodle.royalholloway.ac.uk (2138)</li>
+<li>moodle.royalholloway.ac.uk (2137)</li>
 <li>login.microsoftonline.com (1769)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1393)</li>
-<li>bsky.app (1347)</li>
+<li>bsky.app (1346)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1068)</li>
 <li>web.whatsapp.com (1034)</li>
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (829)</li>
+<li>mail.rhul.ac.uk (828)</li>
 <li>rhul-my.sharepoint.com (790)</li>
 <li>forms.office.com (725)</li>
 <li>rhul.sharepoint.com (725)</li>
@@ -108,7 +108,13 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:15 dashboards.rhul.ac.uk</li>
+<ul><li> 10:57 www.etymonline.com</li>
+<li> 10:57 duckduckgo.com</li>
+<li class='same'> 10:56 duckduckgo.com</li>
+<li> 10:55 chatgpt.com</li>
+<li class='same'> 10:53 chatgpt.com</li>
+<li> 10:34 duckduckgo.com</li>
+<li> 10:15 dashboards.rhul.ac.uk</li>
 <li class='same'> 10:11 dashboards.rhul.ac.uk</li>
 <li class='same'> 10:10 dashboards.rhul.ac.uk</li>
 </ul>
@@ -124059,13 +124065,4 @@ With number of accesses/minutes in parentheses
 <li> 13:39 moodle.royalholloway.ac.uk</li>
 <li> 13:39 rhul-my.sharepoint.com</li>
 <li> 13:38 outlook.office365.com</li>
-<li class='same'> 13:37 outlook.office365.com</li>
-<li> 13:37 mail.rhul.ac.uk</li>
-<li> 13:35 bsky.app</li>
-<li> 13:34 Local file</li>
-<li> 13:33 ev.turnitinuk.com</li>
-<li> 13:33 moodle.royalholloway.ac.uk</li>
-<li> 13:33 moodle2324.royalholloway.ac.uk</li>
-<li class='same'> 13:27 moodle2324.royalholloway.ac.uk</li>
-<li> 13:27 outlook.office365.com</li>
 </ul>
