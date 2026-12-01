@@ -71,13 +71,13 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5970)</li>
 <li>mail.google.com (5107)</li>
 <li>www.google.com (4334)</li>
-<li>duckduckgo.com (4241)</li>
+<li>duckduckgo.com (4242)</li>
 <li>outlook.office.com (3643)</li>
 <li>outlook.office365.com (3607)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3052)</li>
 <li>www.linkedin.com (2499)</li>
-<li>moodle.royalholloway.ac.uk (2138)</li>
+<li>moodle.royalholloway.ac.uk (2139)</li>
 <li>login.microsoftonline.com (1771)</li>
 <li>www.facebook.com (1548)</li>
 <li>calendar.google.com (1532)</li>
@@ -108,7 +108,13 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:54 moodle.royalholloway.ac.uk</li>
+<ul><li> 12:29 duckduckgo.com</li>
+</ul>
+
+<br>
+
+<ul><li> 11:59 moodle.royalholloway.ac.uk</li>
+<li class='same'> 11:54 moodle.royalholloway.ac.uk</li>
 <li class='same'> 11:53 moodle.royalholloway.ac.uk</li>
 <li> 11:53 login.microsoftonline.com</li>
 <li> 11:53 device.login.microsoftonline.com</li>
