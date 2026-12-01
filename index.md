@@ -70,16 +70,16 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5970)</li>
 <li>mail.google.com (5107)</li>
-<li>www.google.com (4332)</li>
+<li>www.google.com (4331)</li>
 <li>duckduckgo.com (4246)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3606)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3052)</li>
 <li>www.linkedin.com (2502)</li>
-<li>moodle.royalholloway.ac.uk (2139)</li>
+<li>moodle.royalholloway.ac.uk (2140)</li>
 <li>login.microsoftonline.com (1771)</li>
-<li>www.facebook.com (1553)</li>
+<li>www.facebook.com (1555)</li>
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1393)</li>
 <li>bsky.app (1345)</li>
@@ -108,7 +108,15 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:07 www.explainxkcd.com</li>
+<ul><li> 16:12 moodle.royalholloway.ac.uk</li>
+<li> 16:11 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 16:10 webtimetables.royalholloway.ac.uk</li>
+<li> 16:01 www.facebook.com</li>
+<li class='same'> 16:00 www.facebook.com</li>
+<li> 16:00 facebook.com</li>
+<li> 16:00 www.instagram.com</li>
+<li> 15:36 www.huffingtonpost.co.uk</li>
+<li> 15:07 www.explainxkcd.com</li>
 <li> 15:07 <a href="https://xkcd.com/1028/">xkcd: Communication</a></li>
 <li> 15:07 duckduckgo.com</li>
 <li> 15:07 imgs.xkcd.com</li>
@@ -124084,8 +124092,4 @@ With number of accesses/minutes in parentheses
 <li> 16:12 bsky.app</li>
 <li class='same'> 16:08 bsky.app</li>
 <li> 15:47 www.giac.org</li>
-<li> 15:45 Local file</li>
-<li> 15:44 ev.turnitinuk.com</li>
-<li> 15:41 cacm.acm.org</li>
-<li> 15:40 www.google.com</li>
 </ul>
