@@ -72,7 +72,7 @@ With number of accesses/minutes in parentheses
 <li>mail.google.com (5107)</li>
 <li>www.google.com (4334)</li>
 <li>duckduckgo.com (4245)</li>
-<li>outlook.office.com (3642)</li>
+<li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3606)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3052)</li>
@@ -124092,6 +124092,4 @@ With number of accesses/minutes in parentheses
 <li> 14:44 Local file</li>
 <li> 14:43 ev.turnitinuk.com</li>
 <li> 14:43 moodle.royalholloway.ac.uk</li>
-<li> 14:25 outlook.office.com</li>
-<li class='same'> 14:21 outlook.office.com</li>
 </ul>
