@@ -71,13 +71,13 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5970)</li>
 <li>mail.google.com (5107)</li>
 <li>www.google.com (4334)</li>
-<li>duckduckgo.com (4242)</li>
-<li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3607)</li>
+<li>duckduckgo.com (4243)</li>
+<li>outlook.office.com (3642)</li>
+<li>outlook.office365.com (3606)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3052)</li>
 <li>www.linkedin.com (2499)</li>
-<li>moodle.royalholloway.ac.uk (2139)</li>
+<li>moodle.royalholloway.ac.uk (2140)</li>
 <li>login.microsoftonline.com (1771)</li>
 <li>www.facebook.com (1548)</li>
 <li>calendar.google.com (1532)</li>
@@ -89,7 +89,7 @@ With number of accesses/minutes in parentheses
 <li>web.whatsapp.com (1034)</li>
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (828)</li>
+<li>mail.rhul.ac.uk (827)</li>
 <li>rhul-my.sharepoint.com (789)</li>
 <li>forms.office.com (725)</li>
 <li>rhul.sharepoint.com (725)</li>
@@ -105,6 +105,14 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Tuesday, 01/12/26</H3>
+
+<br>
+
+<ul><li> 13:16 www.instagram.com</li>
+<li> 13:14 www.eventbrite.co.uk</li>
+<li> 13:14 duckduckgo.com</li>
+<li> 13:12 moodle.royalholloway.ac.uk</li>
+</ul>
 
 <br>
 
@@ -124069,8 +124077,4 @@ With number of accesses/minutes in parentheses
 <li> 14:43 moodle.royalholloway.ac.uk</li>
 <li> 14:25 outlook.office.com</li>
 <li class='same'> 14:21 outlook.office.com</li>
-<li> 14:21 outlook.office365.com</li>
-<li> 14:21 outlook.office.com</li>
-<li> 14:21 mail.rhul.ac.uk</li>
-<li> 14:19 Local file</li>
 </ul>
