@@ -77,7 +77,7 @@ With number of accesses/minutes in parentheses
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3050)</li>
 <li>www.linkedin.com (2499)</li>
-<li>moodle.royalholloway.ac.uk (2133)</li>
+<li>moodle.royalholloway.ac.uk (2138)</li>
 <li>login.microsoftonline.com (1769)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
@@ -108,7 +108,12 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 07:23 moodle.royalholloway.ac.uk</li>
+<ul><li> 07:50 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:49 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:48 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:39 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:24 moodle.royalholloway.ac.uk</li>
+<li class='same'> 07:23 moodle.royalholloway.ac.uk</li>
 <li class='same'> 07:18 moodle.royalholloway.ac.uk</li>
 <li class='same'> 07:12 moodle.royalholloway.ac.uk</li>
 <li class='same'> 07:11 moodle.royalholloway.ac.uk</li>
