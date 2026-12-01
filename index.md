@@ -73,15 +73,15 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4336)</li>
 <li>duckduckgo.com (4238)</li>
 <li>outlook.office.com (3643)</li>
-<li>outlook.office365.com (3614)</li>
+<li>outlook.office365.com (3612)</li>
 <li>docs.google.com (3230)</li>
-<li>chatgpt.com (3049)</li>
+<li>chatgpt.com (3050)</li>
 <li>www.linkedin.com (2499)</li>
-<li>moodle.royalholloway.ac.uk (2108)</li>
-<li>login.microsoftonline.com (1768)</li>
+<li>moodle.royalholloway.ac.uk (2122)</li>
+<li>login.microsoftonline.com (1769)</li>
 <li>www.facebook.com (1549)</li>
 <li>calendar.google.com (1532)</li>
-<li>chat.openai.com (1392)</li>
+<li>chat.openai.com (1393)</li>
 <li>bsky.app (1347)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
@@ -104,11 +104,47 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Tuesday, 01/12/26</H3>
+
+<br>
+
+<ul><li> 06:54 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:53 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:52 moodle.royalholloway.ac.uk</li>
+<li> 06:51 chatgpt.com</li>
+<li> 06:51 chat.openai.com</li>
+<li> 06:51 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:50 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:47 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:46 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:42 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:41 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:40 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:39 moodle.royalholloway.ac.uk</li>
+<li class='same'> 06:38 moodle.royalholloway.ac.uk</li>
+<li> 06:38 login.microsoftonline.com</li>
+<li> 06:38 moodle.royalholloway.ac.uk</li>
+<li> 06:38 login.microsoftonline.com</li>
+<li> 06:38 device.login.microsoftonline.com</li>
+<li> 06:38 moodle.royalholloway.ac.uk</li>
+<li> 06:37 projects.cs.rhul.ac.uk</li>
+<li> 06:33 intranet.royalholloway.ac.uk</li>
+<li> 06:31 www.fast.com</li>
+<li> 06:31 fast.com</li>
+<li> 06:31 www.fast.com</li>
+<li> 06:30 192.168.178.1</li>
+</ul>
+
 <H3>Monday, 30/11/26</H3>
 
 <br>
 
-<ul><li> 16:50 casper.cs.rhul.ac.uk</li>
+<ul></ul>
+
+<br>
+
+<ul><li> 16:52 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:50 casper.cs.rhul.ac.uk</li>
 <li> 16:47 rhul.sharepoint.com</li>
 <li> 16:33 <a href="https://www.youtube.com/watch?v=SVkpcoxyjuI">(169) One Hour Of Relaxing Movie Soundtracks | Vol. I - YouTube</a></li>
 <li> 16:32 rhul.sharepoint.com</li>
@@ -14207,7 +14243,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 13:32 outlook.office365.com</li>
 <li class='same'> 13:31 outlook.office365.com</li>
 <li> 13:31 device.login.microsoftonline.com</li>
-<li> 13:31 login.microsoftonline.com</li>
 <li> 13:31 outlook.office365.com</li>
 </ul>
 
@@ -14230,7 +14265,6 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li class='same'> 09:25 outlook.office365.com</li>
-<li class='same'> 09:21 outlook.office365.com</li>
 <li class='same'> 09:20 outlook.office365.com</li>
 <li class='same'> 09:19 outlook.office365.com</li>
 </ul>
@@ -124014,5 +124048,4 @@ With number of accesses/minutes in parentheses
 <li> 13:27 www.google.com</li>
 <li> 13:26 outlook.office365.com</li>
 <li class='same'> 13:25 outlook.office365.com</li>
-<li class='same'> 13:23 outlook.office365.com</li>
 </ul>
