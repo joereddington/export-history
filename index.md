@@ -71,7 +71,7 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5970)</li>
 <li>mail.google.com (5106)</li>
 <li>www.google.com (4330)</li>
-<li>duckduckgo.com (4247)</li>
+<li>duckduckgo.com (4248)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3605)</li>
 <li>docs.google.com (3230)</li>
@@ -80,7 +80,7 @@ With number of accesses/minutes in parentheses
 <li>moodle.royalholloway.ac.uk (2140)</li>
 <li>login.microsoftonline.com (1769)</li>
 <li>www.facebook.com (1555)</li>
-<li>calendar.google.com (1533)</li>
+<li>calendar.google.com (1536)</li>
 <li>chat.openai.com (1394)</li>
 <li>bsky.app (1343)</li>
 <li>www.amazon.co.uk (1336)</li>
@@ -108,7 +108,23 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:59 127.0.0.1:8000</li>
+<ul><li> 12:54 calendar.google.com</li>
+<li> 12:49 shop.parkrun.com</li>
+<li> 12:46 shop.app</li>
+<li> 12:45 shop.parkrun.com</li>
+<li> 12:45 shop.app</li>
+<li> 12:45 shop.parkrun.com</li>
+<li class='same'> 12:43 shop.parkrun.com</li>
+<li> 12:43 duckduckgo.com</li>
+<li> 12:43 calendar.google.com</li>
+<li class='same'> 12:42 calendar.google.com</li>
+<li> 12:38 127.0.0.1:8000</li>
+<li class='same'> 12:37 127.0.0.1:8000</li>
+</ul>
+
+<br>
+
+<ul><li class='same'> 11:59 127.0.0.1:8000</li>
 <li> 11:59 duckduckgo.com</li>
 <li> 11:47 chatgpt.com</li>
 <li class='same'> 11:39 chatgpt.com</li>
