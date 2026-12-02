@@ -78,7 +78,7 @@ With number of accesses/minutes in parentheses
 <li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2503)</li>
 <li>moodle.royalholloway.ac.uk (2140)</li>
-<li>login.microsoftonline.com (1769)</li>
+<li>login.microsoftonline.com (1770)</li>
 <li>www.facebook.com (1555)</li>
 <li>calendar.google.com (1536)</li>
 <li>chat.openai.com (1394)</li>
@@ -105,6 +105,23 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Wednesday, 02/12/26</H3>
+
+<br>
+
+<ul><li> 16:59 localhost:8443</li>
+<li> 16:54 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 16:54 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 16:54 login.microsoftonline.com</li>
+<li> 16:54 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 16:54 device.login.microsoftonline.com</li>
+<li> 16:54 localhost:8443</li>
+<li class='same'> 16:53 localhost:8443</li>
+<li class='same'> 16:52 localhost:8443</li>
+<li class='same'> 16:51 localhost:8443</li>
+<li class='same'> 16:50 localhost:8443</li>
+<li class='same'> 16:49 localhost:8443</li>
+<li> 16:48 www.firefox.com</li>
+</ul>
 
 <br>
 
