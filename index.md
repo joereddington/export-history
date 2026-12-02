@@ -69,27 +69,27 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5970)</li>
-<li>mail.google.com (5107)</li>
-<li>www.google.com (4331)</li>
+<li>mail.google.com (5106)</li>
+<li>www.google.com (4330)</li>
 <li>duckduckgo.com (4247)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3606)</li>
+<li>outlook.office365.com (3605)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2502)</li>
 <li>moodle.royalholloway.ac.uk (2140)</li>
-<li>login.microsoftonline.com (1771)</li>
+<li>login.microsoftonline.com (1769)</li>
 <li>www.facebook.com (1555)</li>
 <li>calendar.google.com (1533)</li>
 <li>chat.openai.com (1394)</li>
-<li>bsky.app (1345)</li>
+<li>bsky.app (1343)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1068)</li>
+<li>gmail.com (1067)</li>
 <li>web.whatsapp.com (1034)</li>
 <li>feedly.com (891)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (827)</li>
+<li>mail.rhul.ac.uk (826)</li>
 <li>rhul-my.sharepoint.com (789)</li>
 <li>forms.office.com (725)</li>
 <li>rhul.sharepoint.com (725)</li>
@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:59 duckduckgo.com</li>
+<ul><li> 11:59 127.0.0.1:8000</li>
+<li> 11:59 duckduckgo.com</li>
 <li> 11:47 chatgpt.com</li>
 <li class='same'> 11:39 chatgpt.com</li>
 <li> 11:39 chat.openai.com</li>
@@ -14224,7 +14225,6 @@ With number of accesses/minutes in parentheses
 <ul><li> 19:47 outlook.office365.com</li>
 <li class='same'> 19:46 outlook.office365.com</li>
 <li> 19:46 device.login.microsoftonline.com</li>
-<li> 19:45 login.microsoftonline.com</li>
 <li> 19:45 outlook.office365.com</li>
 <li> 19:45 www.giantitp.com</li>
 </ul>
@@ -14254,10 +14254,8 @@ With number of accesses/minutes in parentheses
 <li> 14:47 www.royalholloway.ac.uk</li>
 <li> 14:44 intranet.royalholloway.ac.uk</li>
 <li> 14:44 www.royalholloway.ac.uk</li>
-<li> 14:43 intranet.royalholloway.ac.uk</li>
 <li> 14:23 www.reddit.com</li>
-<li> 14:05 dashboards.rhul.ac.uk</li>
-<li class='same'> 14:04 dashboards.rhul.ac.uk</li>
+<li> 14:04 dashboards.rhul.ac.uk</li>
 <li> 13:40 duckduckgo.com</li>
 <li> 13:35 www.goodreads.com</li>
 <li class='same'> 13:34 www.goodreads.com</li>
@@ -14286,8 +14284,6 @@ With number of accesses/minutes in parentheses
 <li> 12:36 feedly.com</li>
 <li class='same'> 12:35 feedly.com</li>
 <li> 12:28 <a href="https://joereddington.com/2025/10/30/things-i-say-to-project-students.html">Things I say to project students | Joe Reddington</a></li>
-<li> 12:28 eur03.safelinks.protection.outlook.com</li>
-<li> 12:25 login.microsoftonline.com</li>
 <li> 12:25 loop.cloud.microsoft</li>
 <li> 12:25 login.microsoftonline.com</li>
 <li> 12:25 device.login.microsoftonline.com</li>
@@ -124099,12 +124095,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 16:26 discord.com</li>
 <li> 16:15 outlook.office365.com</li>
 <li> 16:15 www.google.com</li>
-<li> 16:14 outlook.office365.com</li>
-<li> 16:14 mail.rhul.ac.uk</li>
-<li> 16:14 mail.google.com</li>
-<li> 16:14 gmail.com</li>
-<li> 16:13 www.google.com</li>
-<li> 16:12 bsky.app</li>
-<li class='same'> 16:08 bsky.app</li>
-<li> 15:47 www.giac.org</li>
 </ul>
