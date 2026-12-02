@@ -68,7 +68,7 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5970)</li>
+<ol><li>www.reddit.com (5971)</li>
 <li>mail.google.com (5106)</li>
 <li>www.google.com (4330)</li>
 <li>duckduckgo.com (4248)</li>
@@ -76,7 +76,7 @@ With number of accesses/minutes in parentheses
 <li>outlook.office365.com (3605)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3054)</li>
-<li>www.linkedin.com (2502)</li>
+<li>www.linkedin.com (2503)</li>
 <li>moodle.royalholloway.ac.uk (2140)</li>
 <li>login.microsoftonline.com (1769)</li>
 <li>www.facebook.com (1555)</li>
@@ -108,7 +108,10 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:21 adblockplus.org</li>
+<ul><li> 15:59 www.reddit.com</li>
+<li> 15:58 www.linkedin.com</li>
+<li> 15:50 www.worldguessr.com</li>
+<li> 15:21 adblockplus.org</li>
 <li> 14:57 dashboards.rhul.ac.uk</li>
 </ul>
 
