@@ -68,29 +68,29 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5977)</li>
-<li>mail.google.com (5106)</li>
-<li>www.google.com (4328)</li>
-<li>duckduckgo.com (4248)</li>
+<ol><li>www.reddit.com (5974)</li>
+<li>mail.google.com (5098)</li>
+<li>www.google.com (4324)</li>
+<li>duckduckgo.com (4249)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3590)</li>
+<li>outlook.office365.com (3572)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3054)</li>
-<li>www.linkedin.com (2503)</li>
-<li>moodle.royalholloway.ac.uk (2140)</li>
-<li>login.microsoftonline.com (1770)</li>
+<li>www.linkedin.com (2501)</li>
+<li>moodle.royalholloway.ac.uk (2143)</li>
+<li>login.microsoftonline.com (1771)</li>
 <li>www.facebook.com (1555)</li>
-<li>calendar.google.com (1535)</li>
+<li>calendar.google.com (1534)</li>
 <li>chat.openai.com (1394)</li>
-<li>bsky.app (1340)</li>
+<li>bsky.app (1336)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1067)</li>
-<li>web.whatsapp.com (1034)</li>
-<li>feedly.com (891)</li>
+<li>gmail.com (1065)</li>
+<li>web.whatsapp.com (1032)</li>
+<li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (825)</li>
-<li>rhul-my.sharepoint.com (787)</li>
+<li>mail.rhul.ac.uk (823)</li>
+<li>rhul-my.sharepoint.com (785)</li>
 <li>forms.office.com (725)</li>
 <li>rhul.sharepoint.com (725)</li>
 <li>fritz.box (599)</li>
@@ -105,6 +105,26 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Wednesday, 02/12/26</H3>
+
+<br>
+
+<ul><li> 18:26 moodle.royalholloway.ac.uk</li>
+<li class='same'> 18:13 moodle.royalholloway.ac.uk</li>
+<li class='same'> 18:11 moodle.royalholloway.ac.uk</li>
+<li> 18:10 ipinfo.io</li>
+<li> 18:09 chatgpt.com</li>
+<li class='same'> 18:08 chatgpt.com</li>
+<li> 18:08 chat.openai.com</li>
+<li> 18:08 whatismyipaddress.com</li>
+<li> 18:08 www.bing.com</li>
+<li> 18:08 get.ipstack.com</li>
+<li> 18:08 duckduckgo.com</li>
+<li> 18:08 moodle.royalholloway.ac.uk</li>
+<li class='same'> 18:07 moodle.royalholloway.ac.uk</li>
+<li> 18:07 login.microsoftonline.com</li>
+<li> 18:07 device.login.microsoftonline.com</li>
+<li> 18:07 moodle.royalholloway.ac.uk</li>
+</ul>
 
 <br>
 
@@ -124028,93 +124048,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 09:54 outlook.office365.com</li>
 <li class='same'> 09:53 outlook.office365.com</li>
 <li class='same'> 09:52 outlook.office365.com</li>
-<li> 09:51 moodle.royalholloway.ac.uk</li>
-<li> 09:51 outlook.office365.com</li>
-<li class='same'> 09:49 outlook.office365.com</li>
-<li> 09:49 mail.rhul.ac.uk</li>
-<li> 09:48 rhul-my.sharepoint.com</li>
-<li> 09:47 chatgpt.com</li>
-<li class='same'> 09:44 chatgpt.com</li>
-<li> 09:44 chat.openai.com</li>
-<li> 09:43 outlook.office365.com</li>
-<li> 09:42 web.whatsapp.com</li>
-<li> 09:30 outlook.office365.com</li>
-<li> 09:30 bsky.app</li>
-<li> 09:29 outlook.office365.com</li>
-<li> 09:28 bsky.app</li>
-<li class='same'> 09:26 bsky.app</li>
-<li class='same'> 09:25 bsky.app</li>
-<li> 09:24 www.reddit.com</li>
-<li> 09:23 outlook.office365.com</li>
-<li class='same'> 09:22 outlook.office365.com</li>
-<li class='same'> 09:21 outlook.office365.com</li>
-<li> 09:21 mail.rhul.ac.uk</li>
-<li> 09:16 www.reddit.com</li>
-<li> 09:16 www.google.com</li>
-<li> 09:12 mechanics.stackexchange.com</li>
-<li> 09:12 www.google.com</li>
-<li> 09:11 www.reddit.com</li>
-<li> 09:10 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 06:57 reductress.com</li>
-</ul>
-
-<H3>Wednesday, 11/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li class='same'> 19:29 reductress.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 17:50 reductress.com</li>
-<li> 17:48 www.thedailymash.co.uk</li>
-<li> 17:48 newsthump.com</li>
-<li> 17:48 www.google.com</li>
-<li> 17:46 www.linkedin.com</li>
-<li class='same'> 17:44 www.linkedin.com</li>
-<li> 17:43 feedly.com</li>
-<li> 17:43 mail.google.com</li>
-<li class='same'> 17:42 mail.google.com</li>
-<li> 17:42 accounts.youtube.com</li>
-<li> 17:42 accounts.google.co.uk</li>
-<li> 17:42 accounts.google.com</li>
-<li> 17:42 mail.google.com</li>
-<li> 17:42 gmail.com</li>
-<li> 17:42 mail.google.com</li>
-<li class='same'> 17:41 mail.google.com</li>
-<li> 17:41 www.followthatpage.com</li>
-<li> 17:40 mail.google.com</li>
-<li> 17:38 web.whatsapp.com</li>
-<li> 17:38 mail.google.com</li>
-<li> 17:38 <a href="https://joereddington.com/2024/12/11/audio.html">HDMI audio | Joe Reddington</a></li>
-<li> 17:38 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 17:37 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 17:37 mail.google.com</li>
-<li> 17:37 gmail.com</li>
-<li> 17:37 outlook.office365.com</li>
-<li> 17:36 calendar.google.com</li>
-<li> 17:36 outlook.office365.com</li>
-<li class='same'> 17:35 outlook.office365.com</li>
-<li class='same'> 17:34 outlook.office365.com</li>
-<li> 17:33 intranet.royalholloway.ac.uk</li>
-<li> 17:32 outlook.office365.com</li>
-<li class='same'> 17:31 outlook.office365.com</li>
-<li class='same'> 17:30 outlook.office365.com</li>
-<li> 17:29 intranet.royalholloway.ac.uk</li>
-<li> 17:28 outlook.office365.com</li>
-<li class='same'> 17:27 outlook.office365.com</li>
-<li> 17:26 ev.turnitinuk.com</li>
-<li> 17:26 moodle.royalholloway.ac.uk</li>
-<li class='same'> 17:25 moodle.royalholloway.ac.uk</li>
-<li> 17:25 rhul-my.sharepoint.com</li>
-<li> 17:24 outlook.office365.com</li>
 </ul>
