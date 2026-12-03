@@ -70,14 +70,14 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5979)</li>
 <li>mail.google.com (5098)</li>
-<li>www.google.com (4320)</li>
-<li>duckduckgo.com (4257)</li>
+<li>www.google.com (4317)</li>
+<li>duckduckgo.com (4258)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3567)</li>
+<li>outlook.office365.com (3566)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3056)</li>
-<li>www.linkedin.com (2502)</li>
-<li>moodle.royalholloway.ac.uk (2146)</li>
+<li>www.linkedin.com (2503)</li>
+<li>moodle.royalholloway.ac.uk (2145)</li>
 <li>login.microsoftonline.com (1778)</li>
 <li>www.facebook.com (1555)</li>
 <li>calendar.google.com (1534)</li>
@@ -89,7 +89,7 @@ With number of accesses/minutes in parentheses
 <li>web.whatsapp.com (1032)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (824)</li>
+<li>mail.rhul.ac.uk (823)</li>
 <li>rhul-my.sharepoint.com (784)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (724)</li>
@@ -97,7 +97,7 @@ With number of accesses/minutes in parentheses
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (451)</li>
-<li>drive.google.com (432)</li>
+<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (432)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -105,6 +105,13 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Thursday, 03/12/26</H3>
+
+<br>
+
+<ul><li> 17:13 duckduckgo.com</li>
+<li> 17:11 www.linkedin.com</li>
+<li> 17:04 dashboards.rhul.ac.uk</li>
+</ul>
 
 <br>
 
@@ -124109,16 +124116,4 @@ With number of accesses/minutes in parentheses
 <li> 10:50 mail.google.com</li>
 <li> 10:50 gmail.com</li>
 <li> 10:45 docs.google.com</li>
-<li> 10:45 drive.google.com</li>
-<li> 10:45 outlook.office365.com</li>
-<li> 10:45 mail.rhul.ac.uk</li>
-<li> 10:40 www.google.com</li>
-<li> 10:33 Local file</li>
-<li> 10:31 moodle.royalholloway.ac.uk</li>
-<li> 10:31 Local file</li>
-<li> 10:30 intranet.royalholloway.ac.uk</li>
-<li> 10:29 www.google.com</li>
-<li class='same'> 10:28 www.google.com</li>
-<li> 10:28 Local file</li>
-<li> 10:27 ev.turnitinuk.com</li>
 </ul>
