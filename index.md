@@ -71,14 +71,14 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5974)</li>
 <li>mail.google.com (5098)</li>
 <li>www.google.com (4324)</li>
-<li>duckduckgo.com (4249)</li>
+<li>duckduckgo.com (4251)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3573)</li>
+<li>outlook.office365.com (3570)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2501)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
-<li>login.microsoftonline.com (1776)</li>
+<li>login.microsoftonline.com (1777)</li>
 <li>www.facebook.com (1555)</li>
 <li>calendar.google.com (1534)</li>
 <li>chat.openai.com (1394)</li>
@@ -108,7 +108,27 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:28 outlook.cloud.microsoft</li>
+<ul><li> 09:55 dashboards.rhul.ac.uk</li>
+<li class='same'> 09:52 dashboards.rhul.ac.uk</li>
+<li> 09:51 intranet.royalholloway.ac.uk</li>
+<li> 09:51 duckduckgo.com</li>
+<li> 09:51 login.microsoftonline.com</li>
+<li> 09:51 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 09:51 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 09:51 login.microsoftonline.com</li>
+<li> 09:51 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 09:51 device.login.microsoftonline.com</li>
+<li> 09:51 intranet.royalholloway.ac.uk</li>
+<li> 09:51 duckduckgo.com</li>
+<li> 09:42 outlook.cloud.microsoft</li>
+<li class='same'> 09:41 outlook.cloud.microsoft</li>
+<li class='same'> 09:39 outlook.cloud.microsoft</li>
+<li> 09:39 myview.rhul.zellis.com</li>
+<li> 09:39 outlook.cloud.microsoft</li>
+<li class='same'> 09:37 outlook.cloud.microsoft</li>
+<li class='same'> 09:36 outlook.cloud.microsoft</li>
+<li class='same'> 09:33 outlook.cloud.microsoft</li>
+<li class='same'> 09:28 outlook.cloud.microsoft</li>
 <li class='same'> 09:27 outlook.cloud.microsoft</li>
 <li class='same'> 09:25 outlook.cloud.microsoft</li>
 <li> 09:25 moodle.royalholloway.ac.uk</li>
@@ -14273,7 +14293,6 @@ With number of accesses/minutes in parentheses
 <li> 11:11 chatgpt.com</li>
 <li> 11:11 www.amazon.co.uk</li>
 <li> 11:11 outlook.cloud.microsoft</li>
-<li> 11:11 login.microsoftonline.com</li>
 <li> 11:11 device.login.microsoftonline.com</li>
 <li> 11:11 outlook.office365.com</li>
 <li> 11:11 outlook.cloud.microsoft</li>
@@ -124090,7 +124109,4 @@ With number of accesses/minutes in parentheses
 <li> 09:59 outlook.office365.com</li>
 <li> 09:59 moodle.royalholloway.ac.uk</li>
 <li> 09:55 outlook.office365.com</li>
-<li class='same'> 09:54 outlook.office365.com</li>
-<li class='same'> 09:53 outlook.office365.com</li>
-<li class='same'> 09:52 outlook.office365.com</li>
 </ul>
