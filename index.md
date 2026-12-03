@@ -70,29 +70,29 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5975)</li>
 <li>mail.google.com (5098)</li>
-<li>www.google.com (4321)</li>
-<li>duckduckgo.com (4255)</li>
+<li>www.google.com (4320)</li>
+<li>duckduckgo.com (4257)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3567)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3056)</li>
 <li>www.linkedin.com (2502)</li>
-<li>moodle.royalholloway.ac.uk (2145)</li>
+<li>moodle.royalholloway.ac.uk (2146)</li>
 <li>login.microsoftonline.com (1778)</li>
 <li>www.facebook.com (1555)</li>
 <li>calendar.google.com (1534)</li>
 <li>chat.openai.com (1395)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1334)</li>
+<li>bsky.app (1332)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1065)</li>
 <li>web.whatsapp.com (1032)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (824)</li>
-<li>rhul-my.sharepoint.com (785)</li>
-<li>forms.office.com (725)</li>
-<li>rhul.sharepoint.com (725)</li>
+<li>rhul-my.sharepoint.com (784)</li>
+<li>rhul.sharepoint.com (726)</li>
+<li>forms.office.com (724)</li>
 <li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
@@ -108,7 +108,16 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:00 royalholloway.akarisoftware.com</li>
+<ul><li> 11:58 moodle.royalholloway.ac.uk</li>
+<li class='same'> 11:57 moodle.royalholloway.ac.uk</li>
+<li> 11:55 duckduckgo.com</li>
+<li class='same'> 11:54 duckduckgo.com</li>
+<li> 11:46 rhul.sharepoint.com</li>
+<li> 11:42 moodle.royalholloway.ac.uk</li>
+<li> 11:41 outlook.cloud.microsoft</li>
+<li> 11:31 fyp.cs.rhul.ac.uk</li>
+<li> 11:29 royalholloway.akarisoftware.com</li>
+<li class='same'> 11:00 royalholloway.akarisoftware.com</li>
 <li class='same'> 10:59 royalholloway.akarisoftware.com</li>
 <li class='same'> 10:58 royalholloway.akarisoftware.com</li>
 <li class='same'> 10:57 royalholloway.akarisoftware.com</li>
@@ -14150,7 +14159,6 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 19:32 www.zoom.com</li>
-<li> 19:32 us06web.zoom.us</li>
 <li> 19:30 <a href="https://www.youtube.com/">(172) YouTube</a></li>
 <li> 19:27 us06web.zoom.us</li>
 <li> 19:27 www.google.com</li>
@@ -14269,7 +14277,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 13:27 us-east-1.console.aws.amazon.com</li>
 <li> 13:27 signin.aws.amazon.com</li>
 <li> 13:27 us-east-1.console.aws.amazon.com</li>
-<li> 13:27 www.google.com</li>
 <li> 13:27 console.aws.amazon.com</li>
 <li> 13:26 mail.google.com</li>
 <li> 13:26 mymobile2.o2.co.uk</li>
@@ -124112,13 +124119,4 @@ With number of accesses/minutes in parentheses
 <li> 10:27 api.turnitinuk.com</li>
 <li> 10:27 intranet.royalholloway.ac.uk</li>
 <li class='same'> 10:26 intranet.royalholloway.ac.uk</li>
-<li> 10:25 moodle.royalholloway.ac.uk</li>
-<li> 10:22 dashboards.rhul.ac.uk</li>
-<li> 10:22 moodle.royalholloway.ac.uk</li>
-<li> 10:20 intranet.royalholloway.ac.uk</li>
-<li> 10:20 forms.office.com</li>
-<li> 10:18 intranet.royalholloway.ac.uk</li>
-<li> 10:17 bsky.app</li>
-<li> 10:16 rhul-my.sharepoint.com</li>
-<li> 10:16 bsky.app</li>
 </ul>
