@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:59 royalholloway.akarisoftware.com</li>
+<ul><li> 11:00 royalholloway.akarisoftware.com</li>
+<li class='same'> 10:59 royalholloway.akarisoftware.com</li>
 <li class='same'> 10:58 royalholloway.akarisoftware.com</li>
 <li class='same'> 10:57 royalholloway.akarisoftware.com</li>
 <li> 10:50 moodle.royalholloway.ac.uk</li>
