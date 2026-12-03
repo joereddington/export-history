@@ -73,12 +73,12 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4324)</li>
 <li>duckduckgo.com (4249)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3572)</li>
+<li>outlook.office365.com (3573)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2501)</li>
-<li>moodle.royalholloway.ac.uk (2143)</li>
-<li>login.microsoftonline.com (1771)</li>
+<li>moodle.royalholloway.ac.uk (2147)</li>
+<li>login.microsoftonline.com (1776)</li>
 <li>www.facebook.com (1555)</li>
 <li>calendar.google.com (1534)</li>
 <li>chat.openai.com (1394)</li>
@@ -89,7 +89,7 @@ With number of accesses/minutes in parentheses
 <li>web.whatsapp.com (1032)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (823)</li>
+<li>mail.rhul.ac.uk (824)</li>
 <li>rhul-my.sharepoint.com (785)</li>
 <li>forms.office.com (725)</li>
 <li>rhul.sharepoint.com (725)</li>
@@ -108,7 +108,41 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 08:59 192.168.178.1</li>
+<ul><li> 09:28 outlook.cloud.microsoft</li>
+<li class='same'> 09:27 outlook.cloud.microsoft</li>
+<li class='same'> 09:25 outlook.cloud.microsoft</li>
+<li> 09:25 moodle.royalholloway.ac.uk</li>
+<li class='same'> 09:24 moodle.royalholloway.ac.uk</li>
+<li> 09:23 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 09:22 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 09:21 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 09:19 fyp.cs.rhul.ac.uk</li>
+<li> 09:14 moodle.royalholloway.ac.uk</li>
+<li> 09:14 login.microsoftonline.com</li>
+<li> 09:14 device.login.microsoftonline.com</li>
+<li> 09:14 moodle.royalholloway.ac.uk</li>
+<li> 09:08 myview.rhul.zellis.com</li>
+<li class='same'> 09:07 myview.rhul.zellis.com</li>
+<li> 09:05 login.microsoftonline.com</li>
+<li> 09:05 device.login.microsoftonline.com</li>
+<li> 09:05 myview.rhul.zellis.com</li>
+<li> 09:05 login.microsoftonline.com</li>
+<li> 09:05 forms.cloud.microsoft</li>
+<li> 09:05 login.microsoftonline.com</li>
+<li> 09:05 forms.cloud.microsoft</li>
+<li> 09:05 device.login.microsoftonline.com</li>
+<li> 09:05 forms.cloud.microsoft</li>
+<li> 09:05 eur03.safelinks.protection.outlook.com</li>
+<li> 09:02 outlook.cloud.microsoft</li>
+<li class='same'> 09:01 outlook.cloud.microsoft</li>
+<li> 09:01 device.login.microsoftonline.com</li>
+<li> 09:01 login.microsoftonline.com</li>
+<li> 09:01 outlook.cloud.microsoft</li>
+<li> 09:01 outlook.office365.com</li>
+<li> 09:01 mail.rhul.ac.uk</li>
+<li> 09:00 fast.com</li>
+<li> 09:00 192.168.178.1</li>
+<li class='same'> 08:59 192.168.178.1</li>
 </ul>
 
 <H3>Wednesday, 02/12/26</H3>
