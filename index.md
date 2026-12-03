@@ -70,14 +70,14 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5974)</li>
 <li>mail.google.com (5098)</li>
-<li>www.google.com (4324)</li>
-<li>duckduckgo.com (4251)</li>
+<li>www.google.com (4323)</li>
+<li>duckduckgo.com (4253)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3570)</li>
+<li>outlook.office365.com (3568)</li>
 <li>docs.google.com (3230)</li>
 <li>chatgpt.com (3054)</li>
-<li>www.linkedin.com (2501)</li>
-<li>moodle.royalholloway.ac.uk (2147)</li>
+<li>www.linkedin.com (2502)</li>
+<li>moodle.royalholloway.ac.uk (2145)</li>
 <li>login.microsoftonline.com (1777)</li>
 <li>www.facebook.com (1555)</li>
 <li>calendar.google.com (1534)</li>
@@ -108,7 +108,13 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:55 dashboards.rhul.ac.uk</li>
+<ul><li> 10:24 outlook.cloud.microsoft</li>
+<li> 10:24 duckduckgo.com</li>
+<li> 10:23 find-and-update.company-information.service.gov.uk</li>
+<li> 10:23 www.linkedin.com</li>
+<li> 10:23 uk.linkedin.com</li>
+<li> 10:23 duckduckgo.com</li>
+<li> 09:55 dashboards.rhul.ac.uk</li>
 <li class='same'> 09:52 dashboards.rhul.ac.uk</li>
 <li> 09:51 intranet.royalholloway.ac.uk</li>
 <li> 09:51 duckduckgo.com</li>
@@ -124104,9 +124110,4 @@ With number of accesses/minutes in parentheses
 <li> 10:10 bsky.app</li>
 <li class='same'> 10:09 bsky.app</li>
 <li> 10:09 outlook.office365.com</li>
-<li> 10:08 moodle.royalholloway.ac.uk</li>
-<li> 10:05 www.google.com</li>
-<li> 09:59 outlook.office365.com</li>
-<li> 09:59 moodle.royalholloway.ac.uk</li>
-<li> 09:55 outlook.office365.com</li>
 </ul>
