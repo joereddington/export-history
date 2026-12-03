@@ -68,7 +68,7 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5975)</li>
+<ol><li>www.reddit.com (5978)</li>
 <li>mail.google.com (5098)</li>
 <li>www.google.com (4320)</li>
 <li>duckduckgo.com (4257)</li>
@@ -108,7 +108,12 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:58 moodle.royalholloway.ac.uk</li>
+<ul><li> 12:21 www.reddit.com</li>
+<li class='same'> 12:20 www.reddit.com</li>
+<li class='same'> 12:19 www.reddit.com</li>
+<li> 12:14 dashboards.rhul.ac.uk</li>
+<li class='same'> 12:01 dashboards.rhul.ac.uk</li>
+<li> 11:58 moodle.royalholloway.ac.uk</li>
 <li class='same'> 11:57 moodle.royalholloway.ac.uk</li>
 <li> 11:55 duckduckgo.com</li>
 <li class='same'> 11:54 duckduckgo.com</li>
@@ -124116,7 +124121,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 10:28 www.google.com</li>
 <li> 10:28 Local file</li>
 <li> 10:27 ev.turnitinuk.com</li>
-<li> 10:27 api.turnitinuk.com</li>
-<li> 10:27 intranet.royalholloway.ac.uk</li>
-<li class='same'> 10:26 intranet.royalholloway.ac.uk</li>
 </ul>
