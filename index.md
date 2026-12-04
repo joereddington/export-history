@@ -69,7 +69,7 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5986)</li>
-<li>mail.google.com (5095)</li>
+<li>mail.google.com (5094)</li>
 <li>www.google.com (4300)</li>
 <li>duckduckgo.com (4265)</li>
 <li>outlook.office.com (3640)</li>
@@ -78,12 +78,12 @@ With number of accesses/minutes in parentheses
 <li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2506)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
-<li>login.microsoftonline.com (1790)</li>
+<li>login.microsoftonline.com (1791)</li>
 <li>www.facebook.com (1548)</li>
 <li>calendar.google.com (1534)</li>
 <li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1337)</li>
-<li>bsky.app (1311)</li>
+<li>bsky.app (1310)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1063)</li>
 <li>web.whatsapp.com (1029)</li>
@@ -108,7 +108,19 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:29 localhost:8443</li>
+<ul><li> 16:44 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:38 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:37 casper.cs.rhul.ac.uk</li>
+<li> 16:37 localhost:8443</li>
+<li> 16:35 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 16:35 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 16:35 login.microsoftonline.com</li>
+<li> 16:35 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 16:35 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 16:32 localhost:8443</li>
+<li class='same'> 16:31 localhost:8443</li>
+<li class='same'> 16:30 localhost:8443</li>
+<li class='same'> 16:29 localhost:8443</li>
 <li class='same'> 16:28 localhost:8443</li>
 <li class='same'> 16:27 localhost:8443</li>
 <li class='same'> 16:26 localhost:8443</li>
@@ -124121,7 +124133,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 12:12 bsky.app</li>
 <li> 12:07 outlook.office365.com</li>
 <li> 12:07 mail.google.com</li>
-<li> 12:05 bsky.app</li>
-<li> 12:02 mail.google.com</li>
-<li> 11:58 tickets.cirquedusoleil.com</li>
 </ul>
