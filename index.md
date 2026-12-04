@@ -70,20 +70,20 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
 <li>mail.google.com (5097)</li>
-<li>www.google.com (4303)</li>
-<li>duckduckgo.com (4264)</li>
+<li>www.google.com (4302)</li>
+<li>duckduckgo.com (4265)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3544)</li>
-<li>docs.google.com (3228)</li>
+<li>docs.google.com (3227)</li>
 <li>chatgpt.com (3060)</li>
-<li>www.linkedin.com (2509)</li>
+<li>www.linkedin.com (2507)</li>
 <li>moodle.royalholloway.ac.uk (2144)</li>
 <li>login.microsoftonline.com (1785)</li>
-<li>www.facebook.com (1553)</li>
+<li>www.facebook.com (1548)</li>
 <li>calendar.google.com (1534)</li>
-<li>chat.openai.com (1397)</li>
+<li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1318)</li>
+<li>bsky.app (1312)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1063)</li>
 <li>web.whatsapp.com (1029)</li>
@@ -97,7 +97,7 @@ With number of accesses/minutes in parentheses
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (446)</li>
-<li>drive.google.com (432)</li>
+<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (432)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -108,7 +108,21 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:29 <a href="https://en.wikipedia.org/wiki/Romesh_Ranganathan">Romesh Ranganathan - Wikipedia</a></li>
+<ul><li> 11:53 icosearch.ico.org.uk</li>
+<li> 11:53 ico.org.uk</li>
+<li> 11:49 chatgpt.com</li>
+<li> 11:48 vehicleenquiry.service.gov.uk</li>
+<li> 11:48 www.gov.uk</li>
+<li> 11:48 www.rac.co.uk</li>
+<li> 11:48 clickserve.dartsearch.net</li>
+<li> 11:48 ad.doubleclick.net</li>
+<li> 11:48 www.bing.com</li>
+<li> 11:48 clickserve.dartsearch.net</li>
+<li> 11:48 duckduckgo.com</li>
+<li> 11:47 chatgpt.com</li>
+<li> 11:38 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:37 casper.cs.rhul.ac.uk</li>
+<li> 11:29 <a href="https://en.wikipedia.org/wiki/Romesh_Ranganathan">Romesh Ranganathan - Wikipedia</a></li>
 <li> 11:29 duckduckgo.com</li>
 <li> 11:28 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 11:28 eis-prod.ec.royalholloway.ac.uk</li>
@@ -124063,32 +124077,4 @@ With number of accesses/minutes in parentheses
 <li> 11:55 bsky.app</li>
 <li> 11:55 outlook.office365.com</li>
 <li class='same'> 11:54 outlook.office365.com</li>
-<li> 11:51 bsky.app</li>
-<li> 11:50 www.facebook.com</li>
-<li> 11:47 bsky.app</li>
-<li> 11:47 www.linkedin.com</li>
-<li class='same'> 11:46 www.linkedin.com</li>
-<li> 11:46 www.facebook.com</li>
-<li class='same'> 11:45 www.facebook.com</li>
-<li class='same'> 11:44 www.facebook.com</li>
-<li class='same'> 11:43 www.facebook.com</li>
-<li> 11:43 <a href="https://joereddington.com/2024/12/13/gratitude.html">Gratitude | Joe Reddington</a></li>
-<li> 11:43 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 11:43 <a href="https://joereddington.com/2024/11/12/q-and-a-lectures.html">Q and A Lectures | Joe Reddington</a></li>
-<li> 11:42 www.google.com</li>
-<li> 11:40 bsky.app</li>
-<li class='same'> 11:34 bsky.app</li>
-<li class='same'> 11:33 bsky.app</li>
-<li> 11:33 bluesky-thread-composer.pages.dev</li>
-<li> 11:32 <a href="https://joereddington.com/2024/12/13/gratitude.html">Gratitude | Joe Reddington</a></li>
-<li> 11:32 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li class='same'> 11:08 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 11:08 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 11:03 chatgpt.com</li>
-<li> 11:03 docs.google.com</li>
-<li> 11:02 drive.google.com</li>
-<li> 10:59 chatgpt.com</li>
-<li> 10:59 chat.openai.com</li>
-<li> 10:58 bsky.app</li>
-<li> 10:52 <a href="https://joereddington.com/2024/11/12/q-and-a-lectures.html">Q and A Lectures | Joe Reddington</a></li>
 </ul>
