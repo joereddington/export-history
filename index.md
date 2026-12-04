@@ -68,15 +68,15 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5980)</li>
-<li>mail.google.com (5096)</li>
-<li>www.google.com (4309)</li>
-<li>duckduckgo.com (4259)</li>
+<ol><li>www.reddit.com (5979)</li>
+<li>mail.google.com (5098)</li>
+<li>www.google.com (4306)</li>
+<li>duckduckgo.com (4262)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3547)</li>
 <li>docs.google.com (3228)</li>
-<li>chatgpt.com (3058)</li>
-<li>www.linkedin.com (2502)</li>
+<li>chatgpt.com (3057)</li>
+<li>www.linkedin.com (2506)</li>
 <li>moodle.royalholloway.ac.uk (2144)</li>
 <li>login.microsoftonline.com (1782)</li>
 <li>www.facebook.com (1553)</li>
@@ -93,7 +93,7 @@ With number of accesses/minutes in parentheses
 <li>rhul-my.sharepoint.com (777)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (724)</li>
-<li>fritz.box (599)</li>
+<li>fritz.box (598)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (446)</li>
@@ -108,7 +108,18 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:28 dashboards.rhul.ac.uk</li>
+<ul><li> 09:52 casper.cs.rhul.ac.uk</li>
+<li> 09:41 www.linkedin.com</li>
+<li class='same'> 09:34 www.linkedin.com</li>
+<li class='same'> 09:33 www.linkedin.com</li>
+<li> 09:32 external-content.duckduckgo.com</li>
+<li> 09:32 duckduckgo.com</li>
+<li class='same'> 09:31 duckduckgo.com</li>
+<li> 09:31 www.linkedin.com</li>
+<li> 09:31 duckduckgo.com</li>
+<li> 09:30 mail.google.com</li>
+<li class='same'> 09:29 mail.google.com</li>
+<li> 09:28 dashboards.rhul.ac.uk</li>
 <li> 09:25 localhost:8443</li>
 <li class='same'> 09:24 localhost:8443</li>
 <li> 09:24 casper.cs.rhul.ac.uk</li>
@@ -124068,24 +124079,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 19:58 www.zen.co.uk</li>
 <li> 19:58 www.google.com</li>
 <li> 19:57 www.speedtest.net</li>
-<li> 19:57 forums.moneysavingexpert.com</li>
-<li> 19:56 www.google.com</li>
-<li> 19:55 www.reddit.com</li>
-<li> 19:55 www.google.com</li>
-<li> 19:54 fritz.box</li>
-</ul>
-
-<br>
-
-<ul><li> 18:55 <a href="https://joereddington.com/2024/12/04/gratitude.html">Gratitude | Joe Reddington</a></li>
-<li> 18:44 <a href="https://en.wikipedia.org/wiki/2009_Bank_of_Ireland_robbery">2009 Bank of Ireland robbery - Wikipedia</a></li>
-<li> 18:43 <a href="https://en.wikipedia.org/wiki/Northern_Bank_robbery">Northern Bank robbery - Wikipedia</a></li>
-<li> 18:43 <a href="https://en.wikipedia.org/wiki/2009_Bank_of_Ireland_robbery">2009 Bank of Ireland robbery - Wikipedia</a></li>
-<li> 18:43 <a href="https://en.wikipedia.org/wiki/Northern_Bank_robbery">Northern Bank robbery - Wikipedia</a></li>
-<li> 18:43 <a href="https://en.wikipedia.org/wiki/2009_Bank_of_Ireland_robbery">2009 Bank of Ireland robbery - Wikipedia</a></li>
-<li> 18:41 <a href="https://en.wikipedia.org/wiki/Murder_of_Brian_Wells">Death of Brian Wells - Wikipedia</a></li>
-<li> 18:41 <a href="https://en.wikipedia.org/wiki/Death_of_Brian_Wells">Death of Brian Wells - Wikipedia</a></li>
-<li> 18:41 <a href="https://en.wikipedia.org/wiki/Tiger_kidnapping">Tiger kidnapping - Wikipedia</a></li>
-<li> 18:41 www.google.com</li>
-<li> 18:31 chatgpt.com</li>
 </ul>
