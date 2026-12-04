@@ -68,47 +68,143 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5979)</li>
-<li>mail.google.com (5098)</li>
-<li>www.google.com (4317)</li>
-<li>duckduckgo.com (4258)</li>
+<ol><li>www.reddit.com (5980)</li>
+<li>mail.google.com (5096)</li>
+<li>www.google.com (4311)</li>
+<li>duckduckgo.com (4259)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3566)</li>
-<li>docs.google.com (3230)</li>
-<li>chatgpt.com (3056)</li>
+<li>outlook.office365.com (3554)</li>
+<li>docs.google.com (3228)</li>
+<li>chatgpt.com (3058)</li>
 <li>www.linkedin.com (2503)</li>
-<li>moodle.royalholloway.ac.uk (2145)</li>
-<li>login.microsoftonline.com (1778)</li>
-<li>www.facebook.com (1555)</li>
+<li>moodle.royalholloway.ac.uk (2147)</li>
+<li>login.microsoftonline.com (1782)</li>
+<li>www.facebook.com (1554)</li>
 <li>calendar.google.com (1534)</li>
-<li>chat.openai.com (1395)</li>
+<li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1332)</li>
+<li>bsky.app (1327)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1065)</li>
-<li>web.whatsapp.com (1032)</li>
+<li>gmail.com (1064)</li>
+<li>web.whatsapp.com (1031)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (823)</li>
-<li>rhul-my.sharepoint.com (784)</li>
+<li>mail.rhul.ac.uk (821)</li>
+<li>rhul-my.sharepoint.com (780)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (724)</li>
 <li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
-<li>www.theguardian.com (451)</li>
-<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (432)</li>
+<li>www.theguardian.com (450)</li>
+<li>drive.google.com (432)</li>
 
 
 </ol><H2> Sites and times</H2>
 
 <ul></ul>
 
+<H3>Friday, 04/12/26</H3>
+
+<br>
+
+<ul><li> 07:59 localhost:8443</li>
+<li> 07:58 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 07:55 localhost:8443</li>
+<li class='same'> 07:54 localhost:8443</li>
+<li class='same'> 07:53 localhost:8443</li>
+<li class='same'> 07:52 localhost:8443</li>
+<li class='same'> 07:51 localhost:8443</li>
+<li class='same'> 07:50 localhost:8443</li>
+<li class='same'> 07:49 localhost:8443</li>
+<li class='same'> 07:48 localhost:8443</li>
+<li class='same'> 07:46 localhost:8443</li>
+<li class='same'> 07:45 localhost:8443</li>
+<li> 07:43 mail.google.com</li>
+<li> 07:43 gmail.com</li>
+<li> 07:40 localhost:8443</li>
+<li> 07:38 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 07:38 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 07:38 login.microsoftonline.com</li>
+<li> 07:38 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 07:38 device.login.microsoftonline.com</li>
+<li> 07:38 localhost:8443</li>
+<li class='same'> 07:37 localhost:8443</li>
+<li class='same'> 07:36 localhost:8443</li>
+</ul>
+
 <H3>Thursday, 03/12/26</H3>
 
 <br>
 
-<ul><li> 17:13 duckduckgo.com</li>
+<ul></ul>
+
+<br>
+
+<ul><li> 22:33 moodle.royalholloway.ac.uk</li>
+<li class='same'> 22:32 moodle.royalholloway.ac.uk</li>
+<li> 22:32 login.microsoftonline.com</li>
+<li> 22:32 moodle.royalholloway.ac.uk</li>
+<li> 22:32 login.microsoftonline.com</li>
+<li> 22:32 device.login.microsoftonline.com</li>
+<li> 22:31 moodle.royalholloway.ac.uk</li>
+<li> 22:15 localhost:8443</li>
+<li class='same'> 22:14 localhost:8443</li>
+<li class='same'> 22:12 localhost:8443</li>
+<li class='same'> 22:09 localhost:8443</li>
+<li class='same'> 22:08 localhost:8443</li>
+<li class='same'> 22:07 localhost:8443</li>
+<li class='same'> 22:06 localhost:8443</li>
+<li> 21:52 www.dropbox.com</li>
+<li> 21:51 localhost:8443</li>
+<li class='same'> 21:48 localhost:8443</li>
+<li class='same'> 21:47 localhost:8443</li>
+<li class='same'> 21:46 localhost:8443</li>
+<li class='same'> 21:45 localhost:8443</li>
+<li class='same'> 21:44 localhost:8443</li>
+<li class='same'> 21:43 localhost:8443</li>
+<li class='same'> 21:42 localhost:8443</li>
+<li class='same'> 21:41 localhost:8443</li>
+<li class='same'> 21:39 localhost:8443</li>
+<li> 21:38 doc-0s-34-sheets.googleusercontent.com</li>
+<li> 21:38 docs.google.com</li>
+<li> 21:38 drive.google.com</li>
+</ul>
+
+<br>
+
+<ul><li> 20:51 www.reddit.com</li>
+<li class='same'> 20:46 www.reddit.com</li>
+<li class='same'> 20:45 www.reddit.com</li>
+<li> 20:45 <a href="https://www.bbc.co.uk/news/articles/ckd71z8xzewpo">Director general of No 10 North to leave role - BBC News</a></li>
+<li> 20:44 <a href="https://www.bbc.co.uk/news">Home - BBC News</a></li>
+<li> 20:42 <a href="https://www.bbc.co.uk/news/articles/c6x28yxye5eno">David Jason says online allegations of being sexual predator are &#x27;nasty and false&#x27; - BBC News</a></li>
+<li> 20:42 <a href="https://joereddington.com/2020/09/18/dayssince.html">I have about 16,000 days left before I die | Joe Reddington</a></li>
+<li> 20:41 <a href="https://www.bbc.co.uk/news/articles/cmly7n19711ko">Buckinghamshire New University loses licence to sponsor students - BBC News</a></li>
+<li> 20:37 forms.cloud.microsoft</li>
+<li> 20:37 login.microsoftonline.com</li>
+<li> 20:37 forms.cloud.microsoft</li>
+<li> 20:37 device.login.microsoftonline.com</li>
+<li> 20:37 forms.cloud.microsoft</li>
+<li> 20:37 eur03.safelinks.protection.outlook.com</li>
+<li> 20:34 royalholloway.akarisoftware.com</li>
+<li class='same'> 20:30 royalholloway.akarisoftware.com</li>
+<li> 20:30 login.microsoftonline.com</li>
+<li> 20:30 device.login.microsoftonline.com</li>
+<li> 20:30 royalholloway.akarisoftware.com</li>
+<li> 20:29 duckduckgo.com</li>
+<li> 20:14 www.linkedin.com</li>
+<li class='same'> 20:13 www.linkedin.com</li>
+<li> 20:13 chatgpt.com</li>
+<li> 20:13 www.linkedin.com</li>
+<li> 20:13 chatgpt.com</li>
+<li> 20:13 chat.openai.com</li>
+</ul>
+
+<br>
+
+<ul><li> 17:14 www.linkedin.com</li>
+<li> 17:13 duckduckgo.com</li>
 <li> 17:11 www.linkedin.com</li>
 <li> 17:04 dashboards.rhul.ac.uk</li>
 </ul>
@@ -14053,7 +14149,6 @@ With number of accesses/minutes in parentheses
 <li> 16:25 www.linkedin.com</li>
 <li class='same'> 16:24 www.linkedin.com</li>
 <li> 16:18 www.civilservicejobs.service.gov.uk</li>
-<li> 16:18 eur03.safelinks.protection.outlook.com</li>
 <li> 15:59 www.projectreal.co.uk</li>
 <li> 15:59 projectreal.co.uk</li>
 <li> 15:57 duckduckgo.com</li>
@@ -14082,8 +14177,7 @@ With number of accesses/minutes in parentheses
 <li class='same'> 15:06 chatgpt.com</li>
 <li> 14:57 moodle.royalholloway.ac.uk</li>
 <li> 14:37 duckduckgo.com</li>
-<li> 14:32 cim.rhul.ac.uk</li>
-<li> 14:32 duckduckgo.com</li>
+<li class='same'> 14:32 duckduckgo.com</li>
 <li> 14:31 <a href="https://joereddington.com/todo.txt/">Joe’s Todo List</a></li>
 <li> 14:31 <a href="https://joereddington.com/2020/09/18/dayssince.html">I have about 16,000 days left before I die | Joe Reddington</a></li>
 <li> 14:31 www.amazon.co.uk</li>
@@ -14115,7 +14209,6 @@ With number of accesses/minutes in parentheses
 <li> 13:46 newsthump.com</li>
 <li> 13:37 <a href="https://joereddington.com/2013/09/12/so-im-in-the-edition-of-new-scientist-that-came-out-today.html">So I’m in the edition of New Scientist that came out today | Joe Reddington</a></li>
 <li> 13:30 rhul.sharepoint.com</li>
-<li> 13:30 login.microsoftonline.com</li>
 <li> 13:30 device.login.microsoftonline.com</li>
 <li> 13:30 rhul.sharepoint.com</li>
 <li class='same'> 13:29 rhul.sharepoint.com</li>
@@ -124051,69 +124144,4 @@ With number of accesses/minutes in parentheses
 <li> 14:21 ev.turnitinuk.com</li>
 <li> 14:13 www.theguardian.com</li>
 <li> 14:13 www.google.com</li>
-<li> 14:03 Local file</li>
-<li> 14:03 ev.turnitinuk.com</li>
-<li> 13:48 <a href="https://en.wikipedia.org/wiki/T-Mobile_data_breach">T-Mobile data breach - Wikipedia</a></li>
-<li> 13:40 Local file</li>
-<li> 13:39 ev.turnitinuk.com</li>
-<li> 13:39 moodle.royalholloway.ac.uk</li>
-<li class='same'> 13:38 moodle.royalholloway.ac.uk</li>
-<li> 13:38 rhul-my.sharepoint.com</li>
-<li> 13:38 bsky.app</li>
-<li class='same'> 13:37 bsky.app</li>
-<li> 13:35 rhul-my.sharepoint.com</li>
-<li> 13:34 outlook.office365.com</li>
-<li> 13:13 www.halfords.com</li>
-<li> 13:13 www.google.com</li>
-<li class='same'> 12:55 www.google.com</li>
-<li> 12:55 www.reddit.com</li>
-<li> 12:55 www.google.com</li>
-<li> 12:55 www.interstatebatteries.com</li>
-<li class='same'> 12:54 www.interstatebatteries.com</li>
-<li> 12:54 www.google.com</li>
-<li class='same'> 12:53 www.google.com</li>
-<li> 12:51 www.linkedin.com</li>
-<li> 12:50 bsky.app</li>
-<li> 12:50 www.linkedin.com</li>
-<li> 12:50 outlook.office365.com</li>
-<li class='same'> 12:48 outlook.office365.com</li>
-<li class='same'> 12:33 outlook.office365.com</li>
-<li> 12:32 rhul-my.sharepoint.com</li>
-<li> 12:32 outlook.office365.com</li>
-<li> 12:29 discord.com</li>
-<li> 12:29 rhul-my.sharepoint.com</li>
-</ul>
-
-<br>
-
-<ul><li> 11:56 discord.com</li>
-<li> 11:29 outlook.office365.com</li>
-<li> 11:29 mail.google.com</li>
-<li class='same'> 11:28 mail.google.com</li>
-<li> 11:28 gmail.com</li>
-<li> 11:25 outlook.office365.com</li>
-<li class='same'> 11:24 outlook.office365.com</li>
-<li> 11:22 tabloid.vercel.app</li>
-<li> 11:22 web.whatsapp.com</li>
-<li> 11:21 ixwater.com</li>
-<li> 11:20 www.almonds.com</li>
-<li> 11:19 www.reddit.com</li>
-<li> 11:19 www.theguardian.com</li>
-<li> 11:18 www.google.com</li>
-<li> 11:17 www.facebook.com</li>
-<li> 11:17 bsky.app</li>
-<li> 11:16 outlook.office365.com</li>
-<li> 11:16 mail.rhul.ac.uk</li>
-<li> 11:16 bsky.app</li>
-<li> 11:07 www.linkedin.com</li>
-<li class='same'> 11:06 www.linkedin.com</li>
-<li> 11:06 outlook.office365.com</li>
-<li> 11:05 docs.google.com</li>
-<li class='same'> 11:04 docs.google.com</li>
-<li> 10:51 outlook.office365.com</li>
-<li class='same'> 10:50 outlook.office365.com</li>
-<li> 10:50 mail.rhul.ac.uk</li>
-<li> 10:50 mail.google.com</li>
-<li> 10:50 gmail.com</li>
-<li> 10:45 docs.google.com</li>
 </ul>
