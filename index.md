@@ -69,27 +69,27 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5986)</li>
-<li>mail.google.com (5094)</li>
+<li>mail.google.com (5093)</li>
 <li>www.google.com (4300)</li>
-<li>duckduckgo.com (4265)</li>
+<li>duckduckgo.com (4266)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3542)</li>
+<li>outlook.office365.com (3540)</li>
 <li>docs.google.com (3227)</li>
 <li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2506)</li>
+<li>www.linkedin.com (2505)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
 <li>login.microsoftonline.com (1791)</li>
 <li>www.facebook.com (1548)</li>
 <li>calendar.google.com (1534)</li>
 <li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1337)</li>
-<li>bsky.app (1310)</li>
+<li>bsky.app (1307)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1063)</li>
 <li>web.whatsapp.com (1029)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (820)</li>
+<li>mail.rhul.ac.uk (819)</li>
 <li>rhul-my.sharepoint.com (777)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (724)</li>
@@ -108,7 +108,9 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:44 casper.cs.rhul.ac.uk</li>
+<ul><li> 17:10 www.gov.uk</li>
+<li> 17:10 duckduckgo.com</li>
+<li> 16:44 casper.cs.rhul.ac.uk</li>
 <li class='same'> 16:38 casper.cs.rhul.ac.uk</li>
 <li class='same'> 16:37 casper.cs.rhul.ac.uk</li>
 <li> 16:37 localhost:8443</li>
@@ -124124,13 +124126,4 @@ With number of accesses/minutes in parentheses
 <li> 12:18 docs.google.com</li>
 <li class='same'> 12:17 docs.google.com</li>
 <li class='same'> 12:16 docs.google.com</li>
-<li> 12:16 drive.google.com</li>
-<li> 12:16 outlook.office365.com</li>
-<li> 12:16 mail.rhul.ac.uk</li>
-<li> 12:15 bsky.app</li>
-<li> 12:14 www.linkedin.com</li>
-<li> 12:14 bsky.app</li>
-<li class='same'> 12:12 bsky.app</li>
-<li> 12:07 outlook.office365.com</li>
-<li> 12:07 mail.google.com</li>
 </ul>
