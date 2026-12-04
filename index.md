@@ -73,7 +73,7 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4302)</li>
 <li>duckduckgo.com (4265)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3544)</li>
+<li>outlook.office365.com (3542)</li>
 <li>docs.google.com (3227)</li>
 <li>chatgpt.com (3060)</li>
 <li>www.linkedin.com (2507)</li>
@@ -83,7 +83,7 @@ With number of accesses/minutes in parentheses
 <li>calendar.google.com (1534)</li>
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1312)</li>
+<li>bsky.app (1311)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1063)</li>
 <li>web.whatsapp.com (1029)</li>
@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:53 icosearch.ico.org.uk</li>
+<ul><li> 11:56 ico.org.uk</li>
+<li> 11:53 icosearch.ico.org.uk</li>
 <li> 11:53 ico.org.uk</li>
 <li> 11:49 chatgpt.com</li>
 <li> 11:48 vehicleenquiry.service.gov.uk</li>
@@ -124074,7 +124075,4 @@ With number of accesses/minutes in parentheses
 <li> 11:57 mail.google.com</li>
 <li class='same'> 11:56 mail.google.com</li>
 <li> 11:55 www.linkedin.com</li>
-<li> 11:55 bsky.app</li>
-<li> 11:55 outlook.office365.com</li>
-<li class='same'> 11:54 outlook.office365.com</li>
 </ul>
