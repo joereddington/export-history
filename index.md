@@ -73,17 +73,17 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4309)</li>
 <li>duckduckgo.com (4259)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3550)</li>
+<li>outlook.office365.com (3547)</li>
 <li>docs.google.com (3228)</li>
 <li>chatgpt.com (3058)</li>
 <li>www.linkedin.com (2502)</li>
 <li>moodle.royalholloway.ac.uk (2144)</li>
 <li>login.microsoftonline.com (1782)</li>
-<li>www.facebook.com (1554)</li>
+<li>www.facebook.com (1553)</li>
 <li>calendar.google.com (1534)</li>
-<li>chat.openai.com (1396)</li>
+<li>chat.openai.com (1395)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1323)</li>
+<li>bsky.app (1322)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1064)</li>
 <li>web.whatsapp.com (1030)</li>
@@ -96,7 +96,7 @@ With number of accesses/minutes in parentheses
 <li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
-<li>www.theguardian.com (448)</li>
+<li>www.theguardian.com (446)</li>
 <li>drive.google.com (432)</li>
 
 
@@ -105,6 +105,19 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Friday, 04/12/26</H3>
+
+<br>
+
+<ul><li> 09:28 dashboards.rhul.ac.uk</li>
+<li> 09:25 localhost:8443</li>
+<li class='same'> 09:24 localhost:8443</li>
+<li> 09:24 casper.cs.rhul.ac.uk</li>
+<li class='same'> 09:15 casper.cs.rhul.ac.uk</li>
+<li> 09:07 dashboards.rhul.ac.uk</li>
+<li> 09:04 casper.cs.rhul.ac.uk</li>
+<li> 09:03 localhost:8443</li>
+<li> 09:02 generalssb-prod.ec.royalholloway.ac.uk</li>
+</ul>
 
 <br>
 
@@ -124075,35 +124088,4 @@ With number of accesses/minutes in parentheses
 <li> 18:41 <a href="https://en.wikipedia.org/wiki/Tiger_kidnapping">Tiger kidnapping - Wikipedia</a></li>
 <li> 18:41 www.google.com</li>
 <li> 18:31 chatgpt.com</li>
-<li> 18:31 chat.openai.com</li>
-<li> 18:24 bsky.app</li>
-<li> 18:22 www.facebook.com</li>
-<li> 18:22 outlook.office365.com</li>
-<li class='same'> 18:21 outlook.office365.com</li>
-</ul>
-
-<br>
-
-<ul><li> 17:37 <a href="https://joereddington.com/2024/12/04/gratitude.html">Gratitude | Joe Reddington</a></li>
-<li> 17:37 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 17:37 www.halfords.com</li>
-<li> 17:37 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 17:36 www.halfords.com</li>
-<li> 17:36 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 17:36 www.halfords.com</li>
-</ul>
-
-<br>
-
-<ul><li> 16:07 www.theguardian.com</li>
-<li class='same'> 16:06 www.theguardian.com</li>
-<li> 16:05 www.giantitp.com</li>
-<li> 16:04 <a href="https://en.wikipedia.org/wiki/Talk:T-Mobile_data_breach">Talk:T-Mobile data breach - Wikipedia</a></li>
-<li> 16:04 <a href="https://en.wikipedia.org/wiki/T-Mobile_data_breach?markasread=332708076&amp;markasreadwiki=enwiki">T-Mobile data breach - Wikipedia</a></li>
-<li> 16:04 <a href="https://en.wikipedia.org/wiki/T-Mobile_data_breach">T-Mobile data breach - Wikipedia</a></li>
-<li> 16:04 <a href="https://en.wikipedia.org/wiki/T-Mobile_data_breach?markasread=332708076&amp;markasreadwiki=enwiki">T-Mobile data breach - Wikipedia</a></li>
-<li> 16:04 <a href="https://en.wikipedia.org/wiki/T-Mobile_data_breach">T-Mobile data breach - Wikipedia</a></li>
-<li> 16:04 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
-<li> 16:04 <a href="https://en.wikipedia.org/"></a></li>
-<li> 16:02 outlook.office365.com</li>
 </ul>
