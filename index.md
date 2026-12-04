@@ -68,21 +68,21 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5097)</li>
-<li>www.google.com (4302)</li>
+<ol><li>www.reddit.com (5986)</li>
+<li>mail.google.com (5095)</li>
+<li>www.google.com (4300)</li>
 <li>duckduckgo.com (4265)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3542)</li>
 <li>docs.google.com (3227)</li>
-<li>chatgpt.com (3060)</li>
+<li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2506)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
-<li>login.microsoftonline.com (1788)</li>
+<li>login.microsoftonline.com (1790)</li>
 <li>www.facebook.com (1548)</li>
 <li>calendar.google.com (1534)</li>
-<li>chat.openai.com (1396)</li>
-<li>www.amazon.co.uk (1336)</li>
+<li>chat.openai.com (1397)</li>
+<li>www.amazon.co.uk (1337)</li>
 <li>bsky.app (1311)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1063)</li>
@@ -108,7 +108,33 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:57 webtimetables.royalholloway.ac.uk</li>
+<ul><li> 16:29 localhost:8443</li>
+<li class='same'> 16:28 localhost:8443</li>
+<li class='same'> 16:27 localhost:8443</li>
+<li class='same'> 16:26 localhost:8443</li>
+<li> 16:26 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:25 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:24 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:20 casper.cs.rhul.ac.uk</li>
+<li> 16:14 localhost:8443</li>
+<li> 16:14 casper.cs.rhul.ac.uk</li>
+<li> 16:13 www.amazon.co.uk</li>
+<li> 16:08 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:07 casper.cs.rhul.ac.uk</li>
+<li> 16:07 chatgpt.com</li>
+<li> 16:07 chat.openai.com</li>
+<li> 16:05 localhost:8443</li>
+<li class='same'> 16:04 localhost:8443</li>
+<li> 16:02 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 16:02 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 16:02 login.microsoftonline.com</li>
+<li> 16:02 device.login.microsoftonline.com</li>
+<li> 16:02 login.microsoftonline.com</li>
+<li> 16:02 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 16:02 casper.cs.rhul.ac.uk</li>
+<li> 16:00 www.reddit.com</li>
+<li> 15:57 localhost:8443</li>
+<li> 15:57 webtimetables.royalholloway.ac.uk</li>
 <li> 15:52 dashboards.rhul.ac.uk</li>
 <li class='same'> 15:36 dashboards.rhul.ac.uk</li>
 <li> 15:36 localhost:8443</li>
@@ -124098,11 +124124,4 @@ With number of accesses/minutes in parentheses
 <li> 12:05 bsky.app</li>
 <li> 12:02 mail.google.com</li>
 <li> 11:58 tickets.cirquedusoleil.com</li>
-<li> 11:58 www.cirquedusoleil.com</li>
-<li> 11:58 www.google.com</li>
-<li> 11:58 www.cirquedusoleil.com</li>
-<li class='same'> 11:57 www.cirquedusoleil.com</li>
-<li> 11:57 www.google.com</li>
-<li> 11:57 mail.google.com</li>
-<li class='same'> 11:56 mail.google.com</li>
 </ul>
