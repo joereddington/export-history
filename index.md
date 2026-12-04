@@ -68,22 +68,22 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5979)</li>
+<ol><li>www.reddit.com (5983)</li>
 <li>mail.google.com (5098)</li>
-<li>www.google.com (4306)</li>
+<li>www.google.com (4303)</li>
 <li>duckduckgo.com (4262)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3547)</li>
 <li>docs.google.com (3228)</li>
-<li>chatgpt.com (3057)</li>
-<li>www.linkedin.com (2506)</li>
+<li>chatgpt.com (3059)</li>
+<li>www.linkedin.com (2508)</li>
 <li>moodle.royalholloway.ac.uk (2144)</li>
 <li>login.microsoftonline.com (1782)</li>
 <li>www.facebook.com (1553)</li>
 <li>calendar.google.com (1534)</li>
-<li>chat.openai.com (1395)</li>
+<li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1322)</li>
+<li>bsky.app (1321)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1064)</li>
 <li>web.whatsapp.com (1030)</li>
@@ -108,7 +108,27 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:52 casper.cs.rhul.ac.uk</li>
+<ul><li> 10:57 www.reddit.com</li>
+<li class='same'> 10:56 www.reddit.com</li>
+<li class='same'> 10:55 www.reddit.com</li>
+<li> 10:55 casper.cs.rhul.ac.uk</li>
+<li class='same'> 10:54 casper.cs.rhul.ac.uk</li>
+<li class='same'> 10:44 casper.cs.rhul.ac.uk</li>
+<li class='same'> 10:41 casper.cs.rhul.ac.uk</li>
+<li class='same'> 10:23 casper.cs.rhul.ac.uk</li>
+<li class='same'> 10:22 casper.cs.rhul.ac.uk</li>
+<li> 10:20 www.linkedin.com</li>
+<li> 10:16 casper.cs.rhul.ac.uk</li>
+<li> 10:15 chatgpt.com</li>
+<li class='same'> 10:11 chatgpt.com</li>
+<li> 10:11 chat.openai.com</li>
+<li> 10:10 www.giantitp.com</li>
+<li> 10:10 kdpreports.amazon.com</li>
+<li class='same'> 10:09 kdpreports.amazon.com</li>
+<li> 10:09 www.reddit.com</li>
+<li> 10:07 www.linkedin.com</li>
+<li> 10:03 casper.cs.rhul.ac.uk</li>
+<li class='same'> 09:52 casper.cs.rhul.ac.uk</li>
 <li> 09:41 www.linkedin.com</li>
 <li class='same'> 09:34 www.linkedin.com</li>
 <li class='same'> 09:33 www.linkedin.com</li>
@@ -124058,25 +124078,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 10:38 outlook.office365.com</li>
 <li class='same'> 10:37 outlook.office365.com</li>
 <li> 10:37 mail.rhul.ac.uk</li>
-<li> 10:37 bsky.app</li>
-</ul>
-
-<H3>Thursday, 12/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 20:06 forums.thinkbroadband.com</li>
-<li> 20:06 www.google.com</li>
-<li> 20:05 www.zen.co.uk</li>
-<li class='same'> 20:04 www.zen.co.uk</li>
-<li> 20:04 www.google.com</li>
-<li> 19:59 customerorder.zen.co.uk</li>
-<li> 19:59 www.zen.co.uk</li>
-<li class='same'> 19:58 www.zen.co.uk</li>
-<li> 19:58 www.google.com</li>
-<li> 19:57 www.speedtest.net</li>
 </ul>
