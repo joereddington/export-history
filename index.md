@@ -69,14 +69,14 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5084)</li>
+<li>mail.google.com (5083)</li>
 <li>www.google.com (4289)</li>
 <li>duckduckgo.com (4266)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3529)</li>
+<li>outlook.office365.com (3528)</li>
 <li>docs.google.com (3224)</li>
 <li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2504)</li>
+<li>www.linkedin.com (2505)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1794)</li>
 <li>www.facebook.com (1545)</li>
@@ -86,10 +86,10 @@ With number of accesses/minutes in parentheses
 <li>bsky.app (1295)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1061)</li>
-<li>web.whatsapp.com (1027)</li>
+<li>web.whatsapp.com (1026)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (817)</li>
+<li>mail.rhul.ac.uk (816)</li>
 <li>rhul-my.sharepoint.com (773)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (722)</li>
@@ -108,7 +108,11 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:19 mail.google.com</li>
+<ul><li> 11:41 localhost:8443</li>
+<li> 11:40 www.linkedin.com</li>
+<li> 11:36 mail.google.com</li>
+<li> 11:30 localhost:8443</li>
+<li> 11:19 mail.google.com</li>
 <li class='same'> 11:18 mail.google.com</li>
 <li> 11:18 gmail.com</li>
 <li> 11:17 chatgpt.com</li>
@@ -124042,17 +124046,4 @@ With number of accesses/minutes in parentheses
 <li> 18:58 outlook.office365.com</li>
 <li class='same'> 18:57 outlook.office365.com</li>
 <li> 18:57 rhul-my.sharepoint.com</li>
-<li> 18:57 outlook.office365.com</li>
-<li> 18:57 mail.rhul.ac.uk</li>
-<li> 18:57 mail.google.com</li>
-<li> 18:57 discord.com</li>
-<li class='same'> 18:56 discord.com</li>
-<li> 18:54 web.whatsapp.com</li>
-<li> 18:54 mail.google.com</li>
-<li> 18:49 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 18:49 eis-prod.ec.royalholloway.ac.uk</li>
-<li> 18:48 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 18:48 experience.elluciancloud.ie</li>
-<li> 18:48 eee-api-eu-west-1.10005.elluciancloud.ie</li>
-<li> 18:48 experience.elluciancloud.ie</li>
 </ul>
