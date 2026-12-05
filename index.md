@@ -69,16 +69,16 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5081)</li>
+<li>mail.google.com (5085)</li>
 <li>www.google.com (4289)</li>
 <li>duckduckgo.com (4266)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3526)</li>
+<li>outlook.office365.com (3525)</li>
 <li>docs.google.com (3224)</li>
 <li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2505)</li>
-<li>moodle.royalholloway.ac.uk (2143)</li>
-<li>login.microsoftonline.com (1794)</li>
+<li>www.linkedin.com (2506)</li>
+<li>moodle.royalholloway.ac.uk (2144)</li>
+<li>login.microsoftonline.com (1795)</li>
 <li>www.facebook.com (1543)</li>
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1397)</li>
@@ -105,6 +105,27 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Saturday, 05/12/26</H3>
+
+<br>
+
+<ul><li> 14:59 rhul.hosted.panopto.com</li>
+<li> 14:56 mail.google.com</li>
+<li> 14:56 rhul.hosted.panopto.com</li>
+<li class='same'> 14:55 rhul.hosted.panopto.com</li>
+<li class='same'> 14:54 rhul.hosted.panopto.com</li>
+<li class='same'> 14:52 rhul.hosted.panopto.com</li>
+<li> 14:52 moodle.royalholloway.ac.uk</li>
+<li> 14:52 login.microsoftonline.com</li>
+<li> 14:52 device.login.microsoftonline.com</li>
+<li> 14:52 rhul.hosted.panopto.com</li>
+<li> 14:52 mail.google.com</li>
+<li class='same'> 14:51 mail.google.com</li>
+<li> 14:51 www.gmail.com</li>
+<li> 14:51 mail.google.com</li>
+<li> 14:51 www.gmail.com</li>
+<li> 14:50 localhost:8443</li>
+<li> 14:49 www.linkedin.com</li>
+</ul>
 
 <br>
 
@@ -124038,5 +124059,4 @@ With number of accesses/minutes in parentheses
 <li> 19:18 forms.office.com</li>
 <li> 19:18 intranet.royalholloway.ac.uk</li>
 <li> 19:13 moodle.royalholloway.ac.uk</li>
-<li> 19:08 outlook.office365.com</li>
 </ul>
