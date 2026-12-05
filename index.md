@@ -69,7 +69,7 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5082)</li>
+<li>mail.google.com (5081)</li>
 <li>www.google.com (4289)</li>
 <li>duckduckgo.com (4266)</li>
 <li>outlook.office.com (3640)</li>
@@ -79,11 +79,11 @@ With number of accesses/minutes in parentheses
 <li>www.linkedin.com (2505)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1794)</li>
-<li>www.facebook.com (1544)</li>
+<li>www.facebook.com (1543)</li>
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1337)</li>
-<li>bsky.app (1295)</li>
+<li>bsky.app (1294)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1061)</li>
 <li>web.whatsapp.com (1026)</li>
@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 13:53 localhost:8443</li>
+<ul><li> 14:02 localhost:8443</li>
+<li class='same'> 13:53 localhost:8443</li>
 <li class='same'> 13:52 localhost:8443</li>
 <li class='same'> 13:49 localhost:8443</li>
 <li class='same'> 13:48 localhost:8443</li>
@@ -124038,8 +124039,4 @@ With number of accesses/minutes in parentheses
 <li> 19:18 intranet.royalholloway.ac.uk</li>
 <li> 19:13 moodle.royalholloway.ac.uk</li>
 <li> 19:08 outlook.office365.com</li>
-<li> 19:08 mail.google.com</li>
-<li> 19:07 bsky.app</li>
-<li> 19:07 www.facebook.com</li>
-<li> 19:07 vpn.cim.rhul.ac.uk</li>
 </ul>
