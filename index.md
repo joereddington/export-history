@@ -69,30 +69,30 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5090)</li>
-<li>www.google.com (4297)</li>
+<li>mail.google.com (5089)</li>
+<li>www.google.com (4290)</li>
 <li>duckduckgo.com (4266)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3538)</li>
+<li>outlook.office365.com (3531)</li>
 <li>docs.google.com (3224)</li>
-<li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2506)</li>
-<li>moodle.royalholloway.ac.uk (2147)</li>
+<li>chatgpt.com (3060)</li>
+<li>www.linkedin.com (2504)</li>
+<li>moodle.royalholloway.ac.uk (2144)</li>
 <li>login.microsoftonline.com (1794)</li>
-<li>www.facebook.com (1548)</li>
+<li>www.facebook.com (1545)</li>
 <li>calendar.google.com (1534)</li>
-<li>chat.openai.com (1397)</li>
+<li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1337)</li>
-<li>bsky.app (1302)</li>
+<li>bsky.app (1299)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1062)</li>
-<li>web.whatsapp.com (1028)</li>
+<li>gmail.com (1061)</li>
+<li>web.whatsapp.com (1027)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (818)</li>
-<li>rhul-my.sharepoint.com (777)</li>
+<li>rhul-my.sharepoint.com (774)</li>
 <li>rhul.sharepoint.com (726)</li>
-<li>forms.office.com (724)</li>
+<li>forms.office.com (723)</li>
 <li>fritz.box (598)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
@@ -108,7 +108,15 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 07:59 localhost:8443</li>
+<ul><li> 08:28 localhost:8443</li>
+<li class='same'> 08:27 localhost:8443</li>
+<li class='same'> 08:26 localhost:8443</li>
+<li class='same'> 08:25 localhost:8443</li>
+<li class='same'> 08:23 localhost:8443</li>
+<li class='same'> 08:05 localhost:8443</li>
+<li class='same'> 08:03 localhost:8443</li>
+<li class='same'> 08:00 localhost:8443</li>
+<li class='same'> 07:59 localhost:8443</li>
 <li class='same'> 07:58 localhost:8443</li>
 <li class='same'> 07:57 localhost:8443</li>
 <li class='same'> 07:56 localhost:8443</li>
@@ -14296,8 +14304,6 @@ With number of accesses/minutes in parentheses
 
 <ul><li> 12:51 www.google.com</li>
 <li> 12:51 m.youtube.com</li>
-<li> 12:51 www.google.com</li>
-<li> 12:51 georgelocksmith.co.uk</li>
 <li> 12:51 www.google.com</li>
 </ul>
 
@@ -124070,65 +124076,4 @@ With number of accesses/minutes in parentheses
 <li> 17:36 gmail.com</li>
 <li> 17:36 bsky.app</li>
 <li class='same'> 17:35 bsky.app</li>
-<li class='same'> 17:27 bsky.app</li>
-<li> 17:26 www.facebook.com</li>
-<li> 17:26 outlook.office365.com</li>
-<li class='same'> 17:25 outlook.office365.com</li>
-<li> 17:08 <a href="https://xkcd.com/simplewriter/"></a></li>
-<li> 16:59 www.facebook.com</li>
-<li> 16:59 web.whatsapp.com</li>
-<li> 16:41 ico.org.uk</li>
-<li> 16:41 <a href="https://en.wikipedia.org/wiki/British_Airways_data_breach">British Airways data breach - Wikipedia</a></li>
-<li> 16:41 www.google.com</li>
-<li> 16:39 moodle.royalholloway.ac.uk</li>
-<li> 16:38 rhul-my.sharepoint.com</li>
-<li> 16:37 Local file</li>
-<li> 16:37 ev.turnitinuk.com</li>
-<li> 16:37 www.facebook.com</li>
-<li> 16:37 www.linkedin.com</li>
-<li> 16:36 bsky.app</li>
-<li> 16:35 outlook.office365.com</li>
-<li> 16:29 Local file</li>
-<li> 16:29 ev.turnitinuk.com</li>
-<li> 16:25 bsky.app</li>
-<li> 16:25 intranet.royalholloway.ac.uk</li>
-<li> 16:25 www.linkedin.com</li>
-<li> 16:25 uk.linkedin.com</li>
-<li> 16:25 www.google.com</li>
-<li> 16:23 rhul-my.sharepoint.com</li>
-<li> 16:15 www.google.com</li>
-<li> 16:04 ev.turnitinuk.com</li>
-<li> 15:47 <a href="https://en.wikipedia.org/wiki/New_Year_Honours">New Year Honours - Wikipedia</a></li>
-<li> 15:47 www.google.com</li>
-<li> 15:41 Local file</li>
-<li> 15:41 ev.turnitinuk.com</li>
-<li> 15:35 www.google.com</li>
-<li> 15:35 <a href="https://en.wikipedia.org/wiki/3rd_Party">3rd Party - Wikipedia</a></li>
-<li> 15:35 www.google.com</li>
-<li> 15:21 Local file</li>
-<li> 15:21 ev.turnitinuk.com</li>
-<li> 15:07 outlook.office365.com</li>
-<li> 15:05 Local file</li>
-<li> 15:04 ev.turnitinuk.com</li>
-<li> 15:04 moodle.royalholloway.ac.uk</li>
-<li class='same'> 15:02 moodle.royalholloway.ac.uk</li>
-<li> 15:02 rhul-my.sharepoint.com</li>
-<li> 15:01 outlook.office365.com</li>
-</ul>
-
-<br>
-
-<ul><li> 13:54 forms.office.com</li>
-<li> 13:53 outlook.office365.com</li>
-</ul>
-
-<br>
-
-<ul><li> 12:59 github.com</li>
-<li> 12:58 chatgpt.com</li>
-<li> 12:58 chat.openai.com</li>
-<li> 12:55 <a href="https://joereddington.com/todo.txt/">Joe’s Todo List</a></li>
-<li> 12:53 mail.google.com</li>
-<li> 12:53 gmail.com</li>
-<li> 12:53 outlook.office365.com</li>
 </ul>
