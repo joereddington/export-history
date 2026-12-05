@@ -69,17 +69,17 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5083)</li>
+<li>mail.google.com (5082)</li>
 <li>www.google.com (4289)</li>
 <li>duckduckgo.com (4266)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3528)</li>
+<li>outlook.office365.com (3526)</li>
 <li>docs.google.com (3224)</li>
 <li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2505)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1794)</li>
-<li>www.facebook.com (1545)</li>
+<li>www.facebook.com (1544)</li>
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1337)</li>
@@ -90,7 +90,7 @@ With number of accesses/minutes in parentheses
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (816)</li>
-<li>rhul-my.sharepoint.com (773)</li>
+<li>rhul-my.sharepoint.com (772)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (722)</li>
 <li>fritz.box (598)</li>
@@ -108,7 +108,16 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:41 localhost:8443</li>
+<ul><li> 13:53 localhost:8443</li>
+<li class='same'> 13:52 localhost:8443</li>
+<li class='same'> 13:49 localhost:8443</li>
+<li class='same'> 13:48 localhost:8443</li>
+<li class='same'> 13:47 localhost:8443</li>
+</ul>
+
+<br>
+
+<ul><li class='same'> 11:41 localhost:8443</li>
 <li> 11:40 www.linkedin.com</li>
 <li> 11:36 mail.google.com</li>
 <li> 11:30 localhost:8443</li>
@@ -124033,17 +124042,4 @@ With number of accesses/minutes in parentheses
 <li> 19:07 bsky.app</li>
 <li> 19:07 www.facebook.com</li>
 <li> 19:07 vpn.cim.rhul.ac.uk</li>
-<li> 19:06 www.facebook.com</li>
-<li> 19:06 mail.google.com</li>
-<li> 19:06 vpn.cim.rhul.ac.uk</li>
-<li class='same'> 19:05 vpn.cim.rhul.ac.uk</li>
-<li class='same'> 19:03 vpn.cim.rhul.ac.uk</li>
-<li class='same'> 19:02 vpn.cim.rhul.ac.uk</li>
-<li> 19:00 mfa.cim.rhul.ac.uk</li>
-<li class='same'> 18:59 mfa.cim.rhul.ac.uk</li>
-<li class='same'> 18:58 mfa.cim.rhul.ac.uk</li>
-<li> 18:58 cim.rhul.ac.uk</li>
-<li> 18:58 outlook.office365.com</li>
-<li class='same'> 18:57 outlook.office365.com</li>
-<li> 18:57 rhul-my.sharepoint.com</li>
 </ul>
