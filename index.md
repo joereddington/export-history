@@ -75,24 +75,24 @@ With number of accesses/minutes in parentheses
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3529)</li>
 <li>docs.google.com (3224)</li>
-<li>chatgpt.com (3060)</li>
+<li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2504)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1794)</li>
 <li>www.facebook.com (1545)</li>
 <li>calendar.google.com (1532)</li>
-<li>chat.openai.com (1396)</li>
+<li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1337)</li>
 <li>bsky.app (1295)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1060)</li>
+<li>gmail.com (1061)</li>
 <li>web.whatsapp.com (1027)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (817)</li>
-<li>rhul-my.sharepoint.com (774)</li>
+<li>rhul-my.sharepoint.com (773)</li>
 <li>rhul.sharepoint.com (726)</li>
-<li>forms.office.com (723)</li>
+<li>forms.office.com (722)</li>
 <li>fritz.box (598)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
@@ -108,7 +108,17 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 08:32 localhost:8443</li>
+<ul><li> 11:19 mail.google.com</li>
+<li class='same'> 11:18 mail.google.com</li>
+<li> 11:18 gmail.com</li>
+<li> 11:17 chatgpt.com</li>
+<li> 11:17 chat.openai.com</li>
+<li> 11:12 localhost:8443</li>
+</ul>
+
+<br>
+
+<ul><li class='same'> 08:32 localhost:8443</li>
 <li class='same'> 08:30 localhost:8443</li>
 <li class='same'> 08:29 localhost:8443</li>
 <li class='same'> 08:28 localhost:8443</li>
@@ -124045,11 +124055,4 @@ With number of accesses/minutes in parentheses
 <li> 18:48 experience.elluciancloud.ie</li>
 <li> 18:48 eee-api-eu-west-1.10005.elluciancloud.ie</li>
 <li> 18:48 experience.elluciancloud.ie</li>
-<li> 18:42 forms.office.com</li>
-<li> 18:25 rhul-my.sharepoint.com</li>
-<li> 18:21 github.com</li>
-<li class='same'> 18:20 github.com</li>
-<li> 18:19 mail.google.com</li>
-<li class='same'> 18:18 mail.google.com</li>
-<li> 18:17 rhul.hosted.panopto.com</li>
 </ul>
