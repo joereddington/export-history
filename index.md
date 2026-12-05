@@ -68,28 +68,28 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5986)</li>
-<li>mail.google.com (5093)</li>
-<li>www.google.com (4300)</li>
+<ol><li>www.reddit.com (5985)</li>
+<li>mail.google.com (5090)</li>
+<li>www.google.com (4297)</li>
 <li>duckduckgo.com (4266)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3540)</li>
-<li>docs.google.com (3226)</li>
+<li>outlook.office365.com (3538)</li>
+<li>docs.google.com (3224)</li>
 <li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2506)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
-<li>login.microsoftonline.com (1791)</li>
+<li>login.microsoftonline.com (1794)</li>
 <li>www.facebook.com (1548)</li>
 <li>calendar.google.com (1534)</li>
 <li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1337)</li>
-<li>bsky.app (1307)</li>
+<li>bsky.app (1302)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1063)</li>
-<li>web.whatsapp.com (1029)</li>
+<li>gmail.com (1062)</li>
+<li>web.whatsapp.com (1028)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (819)</li>
+<li>mail.rhul.ac.uk (818)</li>
 <li>rhul-my.sharepoint.com (777)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (724)</li>
@@ -104,11 +104,33 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Saturday, 05/12/26</H3>
+
+<br>
+
+<ul><li> 07:59 localhost:8443</li>
+<li class='same'> 07:58 localhost:8443</li>
+<li class='same'> 07:57 localhost:8443</li>
+<li class='same'> 07:56 localhost:8443</li>
+<li class='same'> 07:55 localhost:8443</li>
+</ul>
+
 <H3>Friday, 04/12/26</H3>
 
 <br>
 
-<ul><li> 17:53 localhost:8443</li>
+<ul></ul>
+
+<br>
+
+<ul><li> 18:17 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 18:17 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 18:17 login.microsoftonline.com</li>
+<li class='same'> 18:16 login.microsoftonline.com</li>
+<li> 18:16 device.login.microsoftonline.com</li>
+<li> 18:16 login.microsoftonline.com</li>
+<li> 18:16 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 17:53 localhost:8443</li>
 <li class='same'> 17:48 localhost:8443</li>
 <li> 17:48 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 17:43 www.linkedin.com</li>
@@ -124109,28 +124131,4 @@ With number of accesses/minutes in parentheses
 <li> 12:53 mail.google.com</li>
 <li> 12:53 gmail.com</li>
 <li> 12:53 outlook.office365.com</li>
-<li class='same'> 12:52 outlook.office365.com</li>
-<li> 12:52 mail.rhul.ac.uk</li>
-<li> 12:52 bsky.app</li>
-<li class='same'> 12:36 bsky.app</li>
-<li class='same'> 12:35 bsky.app</li>
-<li> 12:35 web.whatsapp.com</li>
-<li> 12:33 thehustle.co</li>
-<li> 12:33 www.google.com</li>
-<li> 12:32 hypebeast.com</li>
-<li> 12:32 www.reddit.com</li>
-<li> 12:32 www.google.com</li>
-<li> 12:30 bsky.app</li>
-<li class='same'> 12:29 bsky.app</li>
-<li> 12:29 mail.google.com</li>
-<li> 12:29 <a href="https://joereddington.com/todo.txt/">Joe’s Todo List</a></li>
-<li> 12:29 mail.google.com</li>
-<li class='same'> 12:28 mail.google.com</li>
-<li> 12:28 gmail.com</li>
-<li> 12:23 outlook.office365.com</li>
-<li> 12:20 <a href="https://en.wikipedia.org/wiki/Central_Bank_of_Iraq">Central Bank of Iraq - Wikipedia</a></li>
-<li> 12:18 <a href="https://en.wikipedia.org/wiki/Securitas_depot_robbery">Securitas depot robbery - Wikipedia</a></li>
-<li> 12:18 www.google.com</li>
-<li> 12:18 docs.google.com</li>
-<li class='same'> 12:17 docs.google.com</li>
 </ul>
