@@ -69,27 +69,27 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5089)</li>
-<li>www.google.com (4290)</li>
+<li>mail.google.com (5084)</li>
+<li>www.google.com (4289)</li>
 <li>duckduckgo.com (4266)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3531)</li>
+<li>outlook.office365.com (3529)</li>
 <li>docs.google.com (3224)</li>
 <li>chatgpt.com (3060)</li>
 <li>www.linkedin.com (2504)</li>
-<li>moodle.royalholloway.ac.uk (2144)</li>
+<li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1794)</li>
 <li>www.facebook.com (1545)</li>
-<li>calendar.google.com (1534)</li>
+<li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1337)</li>
-<li>bsky.app (1299)</li>
+<li>bsky.app (1295)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1061)</li>
+<li>gmail.com (1060)</li>
 <li>web.whatsapp.com (1027)</li>
 <li>feedly.com (890)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (818)</li>
+<li>mail.rhul.ac.uk (817)</li>
 <li>rhul-my.sharepoint.com (774)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (723)</li>
@@ -108,7 +108,10 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 08:28 localhost:8443</li>
+<ul><li> 08:32 localhost:8443</li>
+<li class='same'> 08:30 localhost:8443</li>
+<li class='same'> 08:29 localhost:8443</li>
+<li class='same'> 08:28 localhost:8443</li>
 <li class='same'> 08:27 localhost:8443</li>
 <li class='same'> 08:26 localhost:8443</li>
 <li class='same'> 08:25 localhost:8443</li>
@@ -124049,31 +124052,4 @@ With number of accesses/minutes in parentheses
 <li> 18:19 mail.google.com</li>
 <li class='same'> 18:18 mail.google.com</li>
 <li> 18:17 rhul.hosted.panopto.com</li>
-<li class='same'> 18:16 rhul.hosted.panopto.com</li>
-<li class='same'> 18:15 rhul.hosted.panopto.com</li>
-<li> 18:15 moodle.royalholloway.ac.uk</li>
-<li> 18:15 rhul.hosted.panopto.com</li>
-<li class='same'> 18:14 rhul.hosted.panopto.com</li>
-<li> 18:14 mail.google.com</li>
-<li> 18:09 kdpreports.amazon.com</li>
-<li> 18:08 kdp.amazon.com</li>
-<li> 18:08 mail.google.com</li>
-<li> 18:08 bsky.app</li>
-<li> 18:08 <a href="https://joereddington.com/todo.txt/">Joe’s Todo List</a></li>
-<li> 18:07 mail.google.com</li>
-<li> 18:07 calendar.google.com</li>
-<li> 18:07 outlook.office365.com</li>
-<li> 18:07 calendar.google.com</li>
-<li> 18:05 bsky.app</li>
-<li> 18:05 outlook.office365.com</li>
-<li> 18:05 mail.rhul.ac.uk</li>
-<li> 18:04 mail.google.com</li>
-<li> 17:41 x.com</li>
-<li class='same'> 17:38 x.com</li>
-<li class='same'> 17:37 x.com</li>
-<li> 17:37 www.google.com</li>
-<li> 17:36 mail.google.com</li>
-<li> 17:36 gmail.com</li>
-<li> 17:36 bsky.app</li>
-<li class='same'> 17:35 bsky.app</li>
 </ul>
