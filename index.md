@@ -71,19 +71,19 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5982)</li>
 <li>mail.google.com (5086)</li>
 <li>duckduckgo.com (4271)</li>
-<li>www.google.com (4263)</li>
+<li>www.google.com (4264)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3515)</li>
-<li>docs.google.com (3196)</li>
-<li>chatgpt.com (3055)</li>
+<li>outlook.office365.com (3514)</li>
+<li>docs.google.com (3195)</li>
+<li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2509)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1795)</li>
 <li>www.facebook.com (1541)</li>
 <li>calendar.google.com (1533)</li>
-<li>chat.openai.com (1393)</li>
+<li>chat.openai.com (1392)</li>
 <li>www.amazon.co.uk (1338)</li>
-<li>bsky.app (1264)</li>
+<li>bsky.app (1262)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1057)</li>
 <li>web.whatsapp.com (1020)</li>
@@ -108,7 +108,22 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:59 casper.cs.rhul.ac.uk</li>
+<ul><li> 12:28 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:25 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:23 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:22 casper.cs.rhul.ac.uk</li>
+<li> 12:22 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 12:21 webtimetables.royalholloway.ac.uk</li>
+<li> 12:21 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:20 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:19 casper.cs.rhul.ac.uk</li>
+<li> 12:09 fast.com</li>
+<li> 12:08 www.google.com</li>
+<li> 12:08 fast.com</li>
+<li class='same'> 12:05 fast.com</li>
+<li> 12:01 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:00 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:59 casper.cs.rhul.ac.uk</li>
 <li> 11:59 mail.google.com</li>
 <li> 11:57 analytics.google.com</li>
 <li> 11:56 chatgpt.com</li>
@@ -339,11 +354,8 @@ With number of accesses/minutes in parentheses
 <li class='same'> 17:48 localhost:8443</li>
 <li> 17:48 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 17:43 www.linkedin.com</li>
-</ul>
-
-<br>
-
-<ul><li> 17:10 www.gov.uk</li>
+<li> 17:33 adblockplus.org</li>
+<li> 17:10 www.gov.uk</li>
 <li> 17:10 duckduckgo.com</li>
 <li> 16:44 casper.cs.rhul.ac.uk</li>
 <li class='same'> 16:38 casper.cs.rhul.ac.uk</li>
@@ -123831,19 +123843,4 @@ With number of accesses/minutes in parentheses
 <li> 16:36 bsky.app</li>
 <li class='same'> 16:35 bsky.app</li>
 <li> 16:35 outlook.office365.com</li>
-<li class='same'> 16:34 outlook.office365.com</li>
-</ul>
-
-<br>
-
-<ul><li> 15:03 docs.google.com</li>
-<li> 15:02 drive.google.com</li>
-<li> 14:58 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li> 14:20 chatgpt.com</li>
-<li> 14:20 chat.openai.com</li>
-<li> 14:14 bsky.app</li>
 </ul>
