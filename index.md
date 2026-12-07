@@ -69,12 +69,12 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5982)</li>
-<li>mail.google.com (5092)</li>
+<li>mail.google.com (5088)</li>
 <li>duckduckgo.com (4269)</li>
-<li>www.google.com (4264)</li>
+<li>www.google.com (4263)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3516)</li>
-<li>docs.google.com (3198)</li>
+<li>outlook.office365.com (3515)</li>
+<li>docs.google.com (3197)</li>
 <li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2508)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
@@ -83,13 +83,13 @@ With number of accesses/minutes in parentheses
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1393)</li>
 <li>www.amazon.co.uk (1338)</li>
-<li>bsky.app (1278)</li>
+<li>bsky.app (1265)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1059)</li>
-<li>web.whatsapp.com (1022)</li>
+<li>gmail.com (1058)</li>
+<li>web.whatsapp.com (1020)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (811)</li>
+<li>mail.rhul.ac.uk (810)</li>
 <li>rhul-my.sharepoint.com (769)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (721)</li>
@@ -108,7 +108,23 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:59 casper.cs.rhul.ac.uk</li>
+<ul><li> 11:29 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:28 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:27 casper.cs.rhul.ac.uk</li>
+<li> 11:20 www.linkedin.com</li>
+<li class='same'> 11:18 www.linkedin.com</li>
+<li> 11:18 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:14 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:08 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:07 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:06 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:05 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:04 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:03 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:02 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:01 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:00 casper.cs.rhul.ac.uk</li>
+<li class='same'> 10:59 casper.cs.rhul.ac.uk</li>
 <li class='same'> 10:58 casper.cs.rhul.ac.uk</li>
 <li> 10:52 mail.google.com</li>
 <li class='same'> 10:51 mail.google.com</li>
@@ -123816,42 +123832,4 @@ With number of accesses/minutes in parentheses
 <li> 14:09 mail.google.com</li>
 <li> 14:09 docs.google.com</li>
 <li> 14:09 drive.google.com</li>
-<li> 14:09 mail.google.com</li>
-<li> 14:08 Local file</li>
-<li> 14:08 mail.google.com</li>
-<li> 14:07 jobs.royalholloway.ac.uk</li>
-<li> 14:07 web.whatsapp.com</li>
-<li> 14:07 mail.google.com</li>
-<li class='same'> 14:06 mail.google.com</li>
-<li> 14:06 gmail.com</li>
-<li> 14:06 outlook.office365.com</li>
-<li> 14:06 mail.rhul.ac.uk</li>
-<li> 14:06 bsky.app</li>
-<li> 13:45 www.linkedin.com</li>
-<li class='same'> 13:44 www.linkedin.com</li>
-<li> 13:44 www.xkcd.com</li>
-<li> 13:44 www.explainxkcd.com</li>
-<li class='same'> 13:43 www.explainxkcd.com</li>
-<li class='same'> 13:42 www.explainxkcd.com</li>
-<li class='same'> 13:40 www.explainxkcd.com</li>
-<li> 13:40 <a href="https://xkcd.com/3021/">xkcd: Seismologists</a></li>
-<li> 13:39 <a href="https://xkcd.com/3022/">xkcd: Making Tea</a></li>
-<li> 13:39 <a href="https://xkcd.com/3023/">xkcd: The Maritime Approximation</a></li>
-<li> 13:39 <a href="https://xkcd.com/">xkcd: Stargazing 5</a></li>
-<li> 13:39 www.giantitp.com</li>
-<li> 13:37 bsky.app</li>
-<li class='same'> 13:36 bsky.app</li>
-<li class='same'> 13:35 bsky.app</li>
-<li> 13:34 www.google.com</li>
-<li> 13:33 bsky.app</li>
-<li class='same'> 13:32 bsky.app</li>
-<li class='same'> 13:31 bsky.app</li>
-<li class='same'> 13:30 bsky.app</li>
-<li class='same'> 13:28 bsky.app</li>
-<li> 13:26 web.whatsapp.com</li>
-<li> 13:26 bsky.app</li>
-<li class='same'> 13:25 bsky.app</li>
-<li class='same'> 13:24 bsky.app</li>
-<li class='same'> 13:23 bsky.app</li>
-<li> 13:21 docs.google.com</li>
 </ul>
