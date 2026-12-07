@@ -71,17 +71,17 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5982)</li>
 <li>mail.google.com (5087)</li>
 <li>duckduckgo.com (4272)</li>
-<li>www.google.com (4260)</li>
+<li>www.google.com (4259)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3512)</li>
 <li>docs.google.com (3180)</li>
-<li>chatgpt.com (3055)</li>
+<li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2512)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
 <li>login.microsoftonline.com (1800)</li>
 <li>www.facebook.com (1541)</li>
 <li>calendar.google.com (1533)</li>
-<li>chat.openai.com (1393)</li>
+<li>chat.openai.com (1392)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>bsky.app (1260)</li>
 <li>herts.instructure.com (1230)</li>
@@ -123869,20 +123869,4 @@ With number of accesses/minutes in parentheses
 <li> 17:44 books.google.co.uk</li>
 <li> 17:43 scholar.google.com</li>
 <li> 17:42 www.inderscienceonline.com</li>
-<li> 17:42 indersci.scienceconnect.io</li>
-<li> 17:42 www.inderscienceonline.com</li>
-<li> 17:39 link.springer.com</li>
-<li> 17:39 idp.springer.com</li>
-<li> 17:38 scholar.google.com</li>
-<li> 17:37 chatgpt.com</li>
-<li> 17:37 chat.openai.com</li>
-<li> 17:36 www.sciencedirect.com</li>
-<li class='same'> 17:35 www.sciencedirect.com</li>
-<li> 17:35 scholar.google.com</li>
-<li> 17:35 www.ijresm.com</li>
-<li> 17:34 iopscience.iop.org</li>
-<li> 17:34 scholar.google.com</li>
-<li> 17:34 www.google.com</li>
-<li> 17:33 pure.plymouth.ac.uk</li>
-<li> 17:33 researchportal.plymouth.ac.uk</li>
 </ul>
