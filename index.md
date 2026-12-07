@@ -69,13 +69,13 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5083)</li>
+<li>mail.google.com (5087)</li>
 <li>duckduckgo.com (4267)</li>
-<li>www.google.com (4265)</li>
+<li>www.google.com (4264)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3516)</li>
 <li>docs.google.com (3203)</li>
-<li>chatgpt.com (3051)</li>
+<li>chatgpt.com (3052)</li>
 <li>www.linkedin.com (2509)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1795)</li>
@@ -83,7 +83,7 @@ With number of accesses/minutes in parentheses
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1393)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1279)</li>
+<li>bsky.app (1278)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1059)</li>
 <li>web.whatsapp.com (1022)</li>
@@ -108,7 +108,15 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:54 chatgpt.com</li>
+<ul><li> 10:29 mail-attachment.googleusercontent.com</li>
+<li> 10:29 mail.google.com</li>
+<li class='same'> 10:22 mail.google.com</li>
+<li class='same'> 10:19 mail.google.com</li>
+<li> 10:19 kdpreports.amazon.com</li>
+<li> 10:18 mail.google.com</li>
+<li> 10:11 chatgpt.com</li>
+<li> 10:07 dental.bupa.co.uk</li>
+<li> 09:54 chatgpt.com</li>
 <li class='same'> 09:53 chatgpt.com</li>
 <li class='same'> 09:52 chatgpt.com</li>
 <li> 09:52 mail.google.com</li>
@@ -123846,8 +123854,4 @@ With number of accesses/minutes in parentheses
 <li> 12:46 www.reddit.com</li>
 <li> 12:45 www.facebook.com</li>
 <li> 12:44 www.linkedin.com</li>
-<li> 12:43 <a href="https://en.wikipedia.org/wiki/Bluesky">Bluesky - Wikipedia</a></li>
-<li> 12:42 www.google.com</li>
-<li> 12:42 bsky.app</li>
-<li> 12:41 <a href="https://en.wikipedia.org/w/index.php?watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;limit=250&amp;days=30&amp;enhanced=1&amp;title=Special:Watchlist&amp;urlversion=2">Watchlist - Wikipedia</a></li>
 </ul>
