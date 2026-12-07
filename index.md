@@ -73,15 +73,15 @@ With number of accesses/minutes in parentheses
 <li>duckduckgo.com (4271)</li>
 <li>www.google.com (4264)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3513)</li>
-<li>docs.google.com (3191)</li>
-<li>chatgpt.com (3054)</li>
+<li>outlook.office365.com (3512)</li>
+<li>docs.google.com (3190)</li>
+<li>chatgpt.com (3055)</li>
 <li>www.linkedin.com (2509)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
-<li>login.microsoftonline.com (1795)</li>
+<li>login.microsoftonline.com (1796)</li>
 <li>www.facebook.com (1541)</li>
 <li>calendar.google.com (1533)</li>
-<li>chat.openai.com (1392)</li>
+<li>chat.openai.com (1393)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>bsky.app (1260)</li>
 <li>herts.instructure.com (1230)</li>
@@ -105,6 +105,24 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Monday, 07/12/26</H3>
+
+<br>
+
+<ul><li> 15:22 forms.cloud.microsoft</li>
+<li> 15:22 login.microsoftonline.com</li>
+<li> 15:22 forms.cloud.microsoft</li>
+<li> 15:22 device.login.microsoftonline.com</li>
+<li> 15:22 forms.cloud.microsoft</li>
+<li> 15:22 eur03.safelinks.protection.outlook.com</li>
+<li> 15:19 www.royalholloway.ac.uk</li>
+<li> 15:15 casper.cs.rhul.ac.uk</li>
+<li> 15:09 dashboards.rhul.ac.uk</li>
+<li> 15:08 casper.cs.rhul.ac.uk</li>
+<li> 15:04 localhost:8443</li>
+<li class='same'> 15:03 localhost:8443</li>
+<li> 15:00 chatgpt.com</li>
+<li> 15:00 chat.openai.com</li>
+</ul>
 
 <br>
 
@@ -123844,6 +123862,4 @@ With number of accesses/minutes in parentheses
 <li> 16:54 www.quora.com</li>
 <li> 16:53 www.google.com</li>
 <li> 16:46 docs.google.com</li>
-<li class='same'> 16:45 docs.google.com</li>
-<li> 16:42 outlook.office365.com</li>
 </ul>
