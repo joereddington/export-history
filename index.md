@@ -70,15 +70,15 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5982)</li>
 <li>mail.google.com (5087)</li>
-<li>duckduckgo.com (4271)</li>
+<li>duckduckgo.com (4272)</li>
 <li>www.google.com (4263)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3512)</li>
-<li>docs.google.com (3187)</li>
+<li>docs.google.com (3182)</li>
 <li>chatgpt.com (3055)</li>
 <li>www.linkedin.com (2511)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
-<li>login.microsoftonline.com (1796)</li>
+<li>login.microsoftonline.com (1798)</li>
 <li>www.facebook.com (1541)</li>
 <li>calendar.google.com (1533)</li>
 <li>chat.openai.com (1393)</li>
@@ -86,7 +86,7 @@ With number of accesses/minutes in parentheses
 <li>bsky.app (1260)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1057)</li>
-<li>web.whatsapp.com (1019)</li>
+<li>web.whatsapp.com (1018)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (810)</li>
@@ -108,7 +108,29 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:58 mail.google.com</li>
+<ul><li> 16:29 experience.elluciancloud.ie</li>
+<li> 16:29 login.microsoftonline.com</li>
+<li> 16:29 eee-api-eu-west-1.10005.elluciancloud.ie</li>
+<li> 16:29 device.login.microsoftonline.com</li>
+<li> 16:29 login.microsoftonline.com</li>
+<li> 16:29 experience.elluciancloud.ie</li>
+<li> 16:29 eee-api-eu-west-1.10005.elluciancloud.ie</li>
+<li> 16:29 campus-connect.royalholloway.ac.uk</li>
+<li> 16:29 intranet.royalholloway.ac.uk</li>
+<li> 16:29 duckduckgo.com</li>
+<li> 16:14 localhost:8443</li>
+<li class='same'> 16:13 localhost:8443</li>
+<li class='same'> 16:12 localhost:8443</li>
+<li class='same'> 16:11 localhost:8443</li>
+<li class='same'> 16:10 localhost:8443</li>
+<li class='same'> 16:09 localhost:8443</li>
+<li class='same'> 16:07 localhost:8443</li>
+<li class='same'> 16:06 localhost:8443</li>
+<li> 16:06 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:04 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:03 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:02 casper.cs.rhul.ac.uk</li>
+<li> 15:58 mail.google.com</li>
 <li> 15:56 casper.cs.rhul.ac.uk</li>
 <li class='same'> 15:55 casper.cs.rhul.ac.uk</li>
 <li class='same'> 15:53 casper.cs.rhul.ac.uk</li>
@@ -123863,10 +123885,4 @@ With number of accesses/minutes in parentheses
 <li> 17:26 www.google.com</li>
 <li> 17:26 docs.google.com</li>
 <li class='same'> 17:25 docs.google.com</li>
-<li class='same'> 17:18 docs.google.com</li>
-<li> 17:14 web.whatsapp.com</li>
-<li> 17:13 docs.google.com</li>
-<li class='same'> 17:12 docs.google.com</li>
-<li class='same'> 17:10 docs.google.com</li>
-<li class='same'> 17:09 docs.google.com</li>
 </ul>
