@@ -69,23 +69,23 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5982)</li>
-<li>mail.google.com (5088)</li>
-<li>duckduckgo.com (4269)</li>
+<li>mail.google.com (5086)</li>
+<li>duckduckgo.com (4271)</li>
 <li>www.google.com (4263)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3515)</li>
-<li>docs.google.com (3197)</li>
-<li>chatgpt.com (3054)</li>
-<li>www.linkedin.com (2508)</li>
+<li>docs.google.com (3196)</li>
+<li>chatgpt.com (3055)</li>
+<li>www.linkedin.com (2509)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1795)</li>
 <li>www.facebook.com (1541)</li>
-<li>calendar.google.com (1532)</li>
+<li>calendar.google.com (1533)</li>
 <li>chat.openai.com (1393)</li>
 <li>www.amazon.co.uk (1338)</li>
-<li>bsky.app (1265)</li>
+<li>bsky.app (1264)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1058)</li>
+<li>gmail.com (1057)</li>
 <li>web.whatsapp.com (1020)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
@@ -108,7 +108,33 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:29 casper.cs.rhul.ac.uk</li>
+<ul><li> 11:59 casper.cs.rhul.ac.uk</li>
+<li> 11:59 mail.google.com</li>
+<li> 11:57 analytics.google.com</li>
+<li> 11:56 chatgpt.com</li>
+<li> 11:55 analytics.google.com</li>
+<li class='same'> 11:54 analytics.google.com</li>
+<li class='same'> 11:51 analytics.google.com</li>
+<li> 11:51 marketingplatform.google.com</li>
+<li> 11:51 360suite.google.com</li>
+<li> 11:51 duckduckgo.com</li>
+<li> 11:51 search.google.com</li>
+<li> 11:50 mail.google.com</li>
+<li> 11:49 calendar.google.com</li>
+<li> 11:43 casper.cs.rhul.ac.uk</li>
+<li> 11:42 www.linkedin.com</li>
+<li> 11:41 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:37 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:36 casper.cs.rhul.ac.uk</li>
+<li> 11:36 www.specialeffect.org.uk</li>
+<li class='same'> 11:35 www.specialeffect.org.uk</li>
+<li> 11:35 duckduckgo.com</li>
+<li> 11:35 casper.cs.rhul.ac.uk</li>
+<li> 11:32 mail.google.com</li>
+<li class='same'> 11:31 mail.google.com</li>
+<li> 11:31 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:30 casper.cs.rhul.ac.uk</li>
+<li class='same'> 11:29 casper.cs.rhul.ac.uk</li>
 <li class='same'> 11:28 casper.cs.rhul.ac.uk</li>
 <li class='same'> 11:27 casper.cs.rhul.ac.uk</li>
 <li> 11:20 www.linkedin.com</li>
@@ -123820,16 +123846,4 @@ With number of accesses/minutes in parentheses
 <ul><li> 14:20 chatgpt.com</li>
 <li> 14:20 chat.openai.com</li>
 <li> 14:14 bsky.app</li>
-<li> 14:14 mail.google.com</li>
-<li> 14:14 <a href="https://joereddington.com/export-history/">Joe’s Public Internet history | Joe’s Public Internet History</a></li>
-<li> 14:12 bsky.app</li>
-<li> 14:12 mail.google.com</li>
-<li class='same'> 14:11 mail.google.com</li>
-<li class='same'> 14:10 mail.google.com</li>
-<li> 14:10 gmail.com</li>
-<li> 14:10 mail.google.com</li>
-<li> 14:09 Local file</li>
-<li> 14:09 mail.google.com</li>
-<li> 14:09 docs.google.com</li>
-<li> 14:09 drive.google.com</li>
 </ul>
