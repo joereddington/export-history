@@ -69,24 +69,24 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5078)</li>
-<li>www.google.com (4269)</li>
+<li>mail.google.com (5081)</li>
 <li>duckduckgo.com (4267)</li>
+<li>www.google.com (4264)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3518)</li>
-<li>docs.google.com (3208)</li>
-<li>chatgpt.com (3057)</li>
+<li>docs.google.com (3206)</li>
+<li>chatgpt.com (3050)</li>
 <li>www.linkedin.com (2509)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1795)</li>
 <li>www.facebook.com (1542)</li>
-<li>calendar.google.com (1531)</li>
-<li>chat.openai.com (1395)</li>
+<li>calendar.google.com (1532)</li>
+<li>chat.openai.com (1393)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>bsky.app (1280)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1058)</li>
-<li>web.whatsapp.com (1023)</li>
+<li>gmail.com (1059)</li>
+<li>web.whatsapp.com (1022)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (812)</li>
@@ -104,7 +104,28 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Monday, 07/12/26</H3>
+
+<br>
+
+<ul><li> 09:29 calendar.google.com</li>
+<li> 09:23 chatgpt.com</li>
+<li> 09:22 mail-attachment.googleusercontent.com</li>
+<li> 09:22 mail.google.com</li>
+<li class='same'> 09:21 mail.google.com</li>
+<li class='same'> 09:19 mail.google.com</li>
+<li> 09:19 gmail.com</li>
+<li> 09:19 chatgpt.com</li>
+<li> 09:19 chat.openai.com</li>
+<li> 09:18 192.168.178.1</li>
+<li class='same'> 09:17 192.168.178.1</li>
+</ul>
+
 <H3>Sunday, 06/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -14166,8 +14187,7 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:46 londontopia.net</li>
-<li class='same'> 15:44 londontopia.net</li>
+<ul><li> 15:44 londontopia.net</li>
 <li> 15:43 www.ltmuseum.co.uk</li>
 <li> 15:43 duckduckgo.com</li>
 <li> 15:41 chatgpt.com</li>
@@ -14199,12 +14219,9 @@ With number of accesses/minutes in parentheses
 <li> 14:46 mail.google.com</li>
 <li> 14:41 app.roostermoney.com</li>
 <li class='same'> 14:40 app.roostermoney.com</li>
-<li> 14:40 www.google.com</li>
-<li> 14:40 app.roostermoney.com</li>
 <li> 14:40 mail.google.com</li>
 <li> 14:40 gmail.com</li>
 <li> 14:38 www.google.com</li>
-<li> 14:38 www.natwest.com</li>
 <li> 14:29 docs.google.com</li>
 <li> 14:28 www.linkedin.com</li>
 <li class='same'> 14:27 www.linkedin.com</li>
@@ -14233,7 +14250,6 @@ With number of accesses/minutes in parentheses
 <li> 14:11 www.google.com</li>
 <li> 14:11 support.google.com</li>
 <li> 14:11 knowledge.workspace.google.com</li>
-<li> 14:11 www.google.com</li>
 <li> 14:11 access.workspace.google.com</li>
 <li> 14:11 accounts.google.com</li>
 <li> 14:11 access.workspace.google.com</li>
@@ -14286,8 +14302,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 10:44 better.digitickets.co.uk</li>
 <li class='same'> 10:42 better.digitickets.co.uk</li>
 <li class='same'> 10:41 better.digitickets.co.uk</li>
-<li> 10:41 www.google.com</li>
-<li> 10:41 better.digitickets.co.uk</li>
 <li> 10:41 mail.google.com</li>
 <li> 10:41 gmail.com</li>
 <li> 10:40 calendar.google.com</li>
@@ -14340,8 +14354,7 @@ With number of accesses/minutes in parentheses
 <li> 06:58 feedly.com</li>
 <li class='same'> 06:57 feedly.com</li>
 <li class='same'> 06:56 feedly.com</li>
-<li> 06:55 www.ic3.gov</li>
-<li> 06:54 feedly.com</li>
+<li class='same'> 06:54 feedly.com</li>
 <li class='same'> 06:53 feedly.com</li>
 <li> 06:53 192.168.178.1</li>
 <li> 06:53 feedly.com</li>
@@ -123865,31 +123878,4 @@ With number of accesses/minutes in parentheses
 <li> 12:16 docs.google.com</li>
 <li> 12:16 script.google.com</li>
 <li> 12:15 docs.google.com</li>
-<li> 12:09 chatgpt.com</li>
-<li class='same'> 12:08 chatgpt.com</li>
-<li> 12:01 finance.yahoo.com</li>
-<li> 11:57 script.google.com</li>
-<li> 11:55 chatgpt.com</li>
-<li> 11:55 chat.openai.com</li>
-<li> 11:54 docs.google.com</li>
-<li> 11:53 drive.google.com</li>
-<li> 11:52 chatgpt.com</li>
-<li> 11:52 chat.openai.com</li>
-<li> 11:49 www.google.com</li>
-<li> 11:48 chatgpt.com</li>
-<li class='same'> 11:47 chatgpt.com</li>
-<li> 11:47 chat.openai.com</li>
-<li> 11:47 web.whatsapp.com</li>
-<li> 11:44 script.google.com</li>
-<li class='same'> 11:42 script.google.com</li>
-<li> 11:42 accounts.google.com</li>
-<li> 11:42 docs.google.com</li>
-<li> 11:37 pay.openai.com</li>
-<li> 11:37 chatgpt.com</li>
-<li> 11:36 help.openai.com</li>
-<li> 11:36 www.google.com</li>
-<li> 11:36 chatgpt.com</li>
-<li> 11:35 whitewaterwriters.com</li>
-<li> 11:35 chatgpt.com</li>
-<li> 11:34 whitewaterwriters.com</li>
 </ul>
