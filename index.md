@@ -73,7 +73,7 @@ With number of accesses/minutes in parentheses
 <li>duckduckgo.com (4271)</li>
 <li>www.google.com (4264)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3514)</li>
+<li>outlook.office365.com (3513)</li>
 <li>docs.google.com (3195)</li>
 <li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2509)</li>
@@ -83,10 +83,10 @@ With number of accesses/minutes in parentheses
 <li>calendar.google.com (1533)</li>
 <li>chat.openai.com (1392)</li>
 <li>www.amazon.co.uk (1338)</li>
-<li>bsky.app (1262)</li>
+<li>bsky.app (1260)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1057)</li>
-<li>web.whatsapp.com (1020)</li>
+<li>web.whatsapp.com (1019)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (810)</li>
@@ -108,7 +108,9 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 12:28 casper.cs.rhul.ac.uk</li>
+<ul><li> 12:30 dashboards.rhul.ac.uk</li>
+<li> 12:30 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:28 casper.cs.rhul.ac.uk</li>
 <li class='same'> 12:25 casper.cs.rhul.ac.uk</li>
 <li class='same'> 12:23 casper.cs.rhul.ac.uk</li>
 <li class='same'> 12:22 casper.cs.rhul.ac.uk</li>
@@ -123839,8 +123841,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 16:40 docs.google.com</li>
 <li class='same'> 16:39 docs.google.com</li>
 <li class='same'> 16:37 docs.google.com</li>
-<li> 16:36 web.whatsapp.com</li>
-<li> 16:36 bsky.app</li>
-<li class='same'> 16:35 bsky.app</li>
-<li> 16:35 outlook.office365.com</li>
 </ul>
