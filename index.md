@@ -71,14 +71,14 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5982)</li>
 <li>mail.google.com (5087)</li>
 <li>duckduckgo.com (4272)</li>
-<li>www.google.com (4263)</li>
+<li>www.google.com (4260)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3512)</li>
-<li>docs.google.com (3182)</li>
+<li>docs.google.com (3180)</li>
 <li>chatgpt.com (3055)</li>
-<li>www.linkedin.com (2511)</li>
-<li>moodle.royalholloway.ac.uk (2143)</li>
-<li>login.microsoftonline.com (1798)</li>
+<li>www.linkedin.com (2512)</li>
+<li>moodle.royalholloway.ac.uk (2147)</li>
+<li>login.microsoftonline.com (1800)</li>
 <li>www.facebook.com (1541)</li>
 <li>calendar.google.com (1533)</li>
 <li>chat.openai.com (1393)</li>
@@ -108,7 +108,28 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:29 experience.elluciancloud.ie</li>
+<ul><li> 16:58 www.liveforfilm.com</li>
+<li class='same'> 16:57 www.liveforfilm.com</li>
+<li> 16:57 liveforfilm.com</li>
+<li> 16:57 www.linkedin.com</li>
+<li> 16:57 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:56 casper.cs.rhul.ac.uk</li>
+<li> 16:55 localhost:8443</li>
+<li class='same'> 16:54 localhost:8443</li>
+<li> 16:54 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:53 casper.cs.rhul.ac.uk</li>
+<li> 16:46 fyp.cs.rhul.ac.uk</li>
+<li> 16:34 moodle.royalholloway.ac.uk</li>
+<li class='same'> 16:33 moodle.royalholloway.ac.uk</li>
+<li class='same'> 16:32 moodle.royalholloway.ac.uk</li>
+<li> 16:32 login.microsoftonline.com</li>
+<li> 16:32 moodle.royalholloway.ac.uk</li>
+<li> 16:32 login.microsoftonline.com</li>
+<li> 16:32 device.login.microsoftonline.com</li>
+<li> 16:30 experience.elluciancloud.ie</li>
+<li> 16:30 campus-connect.royalholloway.ac.uk</li>
+<li> 16:29 intranet.royalholloway.ac.uk</li>
+<li> 16:29 experience.elluciancloud.ie</li>
 <li> 16:29 login.microsoftonline.com</li>
 <li> 16:29 eee-api-eu-west-1.10005.elluciancloud.ie</li>
 <li> 16:29 device.login.microsoftonline.com</li>
@@ -123864,25 +123885,4 @@ With number of accesses/minutes in parentheses
 <li> 17:34 www.google.com</li>
 <li> 17:33 pure.plymouth.ac.uk</li>
 <li> 17:33 researchportal.plymouth.ac.uk</li>
-<li> 17:31 web.archive.org</li>
-<li> 17:30 scholar.google.com</li>
-<li> 17:30 bristoluniversitypressdigital.com</li>
-<li class='same'> 17:29 bristoluniversitypressdigital.com</li>
-<li class='same'> 17:28 bristoluniversitypressdigital.com</li>
-<li> 17:28 login.openathens.net</li>
-<li> 17:28 bristoluniversitypressdigital.com</li>
-<li> 17:28 scholar.google.com</li>
-<li> 17:28 www.google.com</li>
-<li> 17:28 researchportal.plymouth.ac.uk</li>
-<li class='same'> 17:27 researchportal.plymouth.ac.uk</li>
-<li> 17:27 www.plymouth.ac.uk</li>
-<li> 17:27 www.futureplymouth2030.co.uk</li>
-<li> 17:27 www.google.com</li>
-<li> 17:27 <a href="https://www.youtube.com/watch?v=AjG6_vmBQ5k">Professor Jon Shaw &amp; Dr Andrew Seedhouse - REF Impact Case Study - YouTube</a></li>
-<li> 17:27 <a href="https://www.youtube.com/watch?v=AjG6_vmBQ5k&amp;themeRefresh=1">Professor Jon Shaw &amp; Dr Andrew Seedhouse - REF Impact Case Study - YouTube</a></li>
-<li> 17:27 <a href="https://www.youtube.com/watch?v=AjG6_vmBQ5k">Professor Jon Shaw &amp; Dr Andrew Seedhouse - REF Impact Case Study - YouTube</a></li>
-<li> 17:27 www.plymouth.ac.uk</li>
-<li> 17:26 www.google.com</li>
-<li> 17:26 docs.google.com</li>
-<li class='same'> 17:25 docs.google.com</li>
 </ul>
