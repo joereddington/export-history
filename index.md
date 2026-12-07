@@ -68,21 +68,21 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5087)</li>
-<li>duckduckgo.com (4267)</li>
+<ol><li>www.reddit.com (5982)</li>
+<li>mail.google.com (5092)</li>
+<li>duckduckgo.com (4269)</li>
 <li>www.google.com (4264)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3516)</li>
-<li>docs.google.com (3203)</li>
-<li>chatgpt.com (3052)</li>
-<li>www.linkedin.com (2509)</li>
+<li>docs.google.com (3198)</li>
+<li>chatgpt.com (3054)</li>
+<li>www.linkedin.com (2508)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1795)</li>
-<li>www.facebook.com (1542)</li>
+<li>www.facebook.com (1541)</li>
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1393)</li>
-<li>www.amazon.co.uk (1336)</li>
+<li>www.amazon.co.uk (1338)</li>
 <li>bsky.app (1278)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1059)</li>
@@ -108,7 +108,21 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:29 mail-attachment.googleusercontent.com</li>
+<ul><li> 10:59 casper.cs.rhul.ac.uk</li>
+<li class='same'> 10:58 casper.cs.rhul.ac.uk</li>
+<li> 10:52 mail.google.com</li>
+<li class='same'> 10:51 mail.google.com</li>
+<li> 10:50 www.amazon.co.uk</li>
+<li class='same'> 10:49 www.amazon.co.uk</li>
+<li> 10:47 mail.google.com</li>
+<li> 10:47 chatgpt.com</li>
+<li> 10:47 mail.google.com</li>
+<li class='same'> 10:43 mail.google.com</li>
+<li> 10:40 duckduckgo.com</li>
+<li> 10:38 <a href="https://en.wikipedia.org/wiki/Themes_in_Blade_Runner">Themes in Blade Runner - Wikipedia</a></li>
+<li> 10:38 duckduckgo.com</li>
+<li> 10:29 chatgpt.com</li>
+<li> 10:29 mail-attachment.googleusercontent.com</li>
 <li> 10:29 mail.google.com</li>
 <li class='same'> 10:22 mail.google.com</li>
 <li class='same'> 10:19 mail.google.com</li>
@@ -123840,18 +123854,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 13:24 bsky.app</li>
 <li class='same'> 13:23 bsky.app</li>
 <li> 13:21 docs.google.com</li>
-<li class='same'> 13:16 docs.google.com</li>
-<li class='same'> 13:15 docs.google.com</li>
-<li class='same'> 13:14 docs.google.com</li>
-<li class='same'> 13:13 docs.google.com</li>
-<li class='same'> 12:57 docs.google.com</li>
-<li> 12:56 drive.google.com</li>
-<li> 12:56 www.reddit.com</li>
-<li class='same'> 12:55 www.reddit.com</li>
-<li> 12:55 <a href="https://www.bbc.co.uk/news/articles/cn0xz4938z9o">Councils to be merged in major overhaul of local powers - BBC News</a></li>
-<li> 12:54 <a href="https://www.bbc.co.uk/news/articles/c5ywp7lgwvro">Woman sentenced for hurling milkshake over Nigel Farage in Essex - BBC News</a></li>
-<li> 12:51 <a href="https://www.bbc.co.uk/news/articles/c0mzdejg1d3o">Universities enrolling foreign students with poor English, BBC finds - BBC News</a></li>
-<li> 12:46 www.reddit.com</li>
-<li> 12:45 www.facebook.com</li>
-<li> 12:44 www.linkedin.com</li>
 </ul>
