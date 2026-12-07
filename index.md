@@ -69,13 +69,13 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5985)</li>
-<li>mail.google.com (5081)</li>
+<li>mail.google.com (5083)</li>
 <li>duckduckgo.com (4267)</li>
-<li>www.google.com (4264)</li>
+<li>www.google.com (4265)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3518)</li>
-<li>docs.google.com (3206)</li>
-<li>chatgpt.com (3050)</li>
+<li>outlook.office365.com (3516)</li>
+<li>docs.google.com (3203)</li>
+<li>chatgpt.com (3051)</li>
 <li>www.linkedin.com (2509)</li>
 <li>moodle.royalholloway.ac.uk (2143)</li>
 <li>login.microsoftonline.com (1795)</li>
@@ -83,13 +83,13 @@ With number of accesses/minutes in parentheses
 <li>calendar.google.com (1532)</li>
 <li>chat.openai.com (1393)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1280)</li>
+<li>bsky.app (1279)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1059)</li>
 <li>web.whatsapp.com (1022)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (812)</li>
+<li>mail.rhul.ac.uk (811)</li>
 <li>rhul-my.sharepoint.com (769)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (721)</li>
@@ -97,7 +97,7 @@ With number of accesses/minutes in parentheses
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (446)</li>
-<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (429)</li>
+<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (427)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -108,7 +108,19 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:29 calendar.google.com</li>
+<ul><li> 09:54 chatgpt.com</li>
+<li class='same'> 09:53 chatgpt.com</li>
+<li class='same'> 09:52 chatgpt.com</li>
+<li> 09:52 mail.google.com</li>
+<li> 09:51 dental.bupa.co.uk</li>
+<li> 09:51 www.google.com</li>
+<li> 09:51 mail.google.com</li>
+<li> 09:42 192.168.178.1</li>
+<li> 09:39 www.socialworkengland.org.uk</li>
+<li class='same'> 09:38 www.socialworkengland.org.uk</li>
+<li> 09:38 mail.google.com</li>
+<li class='same'> 09:29 mail.google.com</li>
+<li> 09:29 calendar.google.com</li>
 <li> 09:23 chatgpt.com</li>
 <li> 09:22 mail-attachment.googleusercontent.com</li>
 <li> 09:22 mail.google.com</li>
@@ -123838,44 +123850,4 @@ With number of accesses/minutes in parentheses
 <li> 12:42 www.google.com</li>
 <li> 12:42 bsky.app</li>
 <li> 12:41 <a href="https://en.wikipedia.org/w/index.php?watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;limit=250&amp;days=30&amp;enhanced=1&amp;title=Special:Watchlist&amp;urlversion=2">Watchlist - Wikipedia</a></li>
-<li> 12:41 <a href="https://en.wikipedia.org/w/index.php?title=Special:Watchlist&amp;watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;urlversion=2">Watchlist - Wikipedia</a></li>
-<li> 12:41 <a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a></li>
-<li> 12:40 <a href="https://en.wikipedia.org/wiki/Wikipedia:Requests_for_adminship_by_year#mostrecent">Wikipedia:Requests for adminship by year - Wikipedia</a></li>
-<li> 12:40 <a href="https://en.wikipedia.org/wiki/Wikipedia:Requests_for_adminship#About_administrators">Wikipedia:Requests for adminship - Wikipedia</a></li>
-<li> 12:40 <a href="https://en.wikipedia.org/wiki/Wikipedia:Requests_for_adminship#Nominations">Wikipedia:Requests for adminship - Wikipedia</a></li>
-<li> 12:39 <a href="https://en.wikipedia.org/wiki/Special:Diff/1255536673"></a></li>
-<li> 12:39 <a href="https://en.wikipedia.org/w/index.php?diff=1255536673">User talk:Mariewan: Difference between revisions - Wikipedia</a></li>
-<li class='same'> 12:38 <a href="https://en.wikipedia.org/w/index.php?diff=1255536673">User talk:Mariewan: Difference between revisions - Wikipedia</a></li>
-<li> 12:38 <a href="https://en.wikipedia.org/wiki/Special:Diff/1255536673"></a></li>
-<li> 12:34 <a href="https://en.wikipedia.org/wiki/Wikipedia:Requests_for_adminship/Graham87_2">Wikipedia:Requests for adminship/Graham87 2 - Wikipedia</a></li>
-<li> 12:34 <a href="https://en.wikipedia.org/wiki/Wikipedia:Requests_for_adminship">Wikipedia:Requests for adminship - Wikipedia</a></li>
-<li> 12:32 <a href="https://en.wikipedia.org/wiki/Wikipedia:Requests_for_adminship/Hog_Farm_2">Wikipedia:Requests for adminship/Hog Farm 2 - Wikipedia</a></li>
-<li> 12:31 <a href="https://en.wikipedia.org/wiki/Neptune_All_Night">Neptune All Night - Wikipedia</a></li>
-<li> 12:31 <a href="https://en.wikipedia.org/wiki/Special:Contributions/RoySmith">User contributions for RoySmith - Wikipedia</a></li>
-<li> 12:31 <a href="https://en.wikipedia.org/wiki/User:RoySmith">User:RoySmith - Wikipedia</a></li>
-<li> 12:31 <a href="https://en.wikipedia.org/wiki/Talk:British_Airways_data_breach/GA1">Talk:British Airways data breach/GA1 - Wikipedia</a></li>
-<li> 12:31 <a href="https://en.wikipedia.org/wiki/Special:Contributions/Joereddington">User contributions for Joereddington - Wikipedia</a></li>
-<li> 12:31 <a href="https://en.wikipedia.org/wiki/User:Joereddington">User:Joereddington - Wikipedia</a></li>
-<li> 12:30 <a href="https://en.wikipedia.org/w/index.php?watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;limit=250&amp;days=30&amp;enhanced=1&amp;title=Special:Watchlist&amp;urlversion=2">Watchlist - Wikipedia</a></li>
-<li> 12:30 <a href="https://en.wikipedia.org/w/index.php?title=Special:Watchlist&amp;watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;urlversion=2">Watchlist - Wikipedia</a></li>
-<li> 12:30 <a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a></li>
-<li> 12:30 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
-<li> 12:30 <a href="https://en.wikipedia.org/"></a></li>
-<li> 12:30 mail.google.com</li>
-<li> 12:29 bsky.app</li>
-<li> 12:28 docs.google.com</li>
-<li> 12:28 drive.google.com</li>
-<li> 12:27 academia.stackexchange.com</li>
-<li> 12:26 apple.stackexchange.com</li>
-<li> 12:26 sg-links.stackoverflow.email</li>
-<li> 12:25 mail.google.com</li>
-<li> 12:25 outlook.office365.com</li>
-<li class='same'> 12:24 outlook.office365.com</li>
-<li> 12:24 mail.rhul.ac.uk</li>
-<li> 12:18 chatgpt.com</li>
-<li class='same'> 12:17 chatgpt.com</li>
-<li> 12:16 script.google.com</li>
-<li> 12:16 docs.google.com</li>
-<li> 12:16 script.google.com</li>
-<li> 12:15 docs.google.com</li>
 </ul>
