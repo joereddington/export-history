@@ -74,7 +74,7 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4254)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3512)</li>
-<li>docs.google.com (3165)</li>
+<li>docs.google.com (3160)</li>
 <li>chatgpt.com (3052)</li>
 <li>www.linkedin.com (2510)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
@@ -123800,9 +123800,4 @@ With number of accesses/minutes in parentheses
 <li> 10:35 docs.google.com</li>
 <li class='same'> 10:25 docs.google.com</li>
 <li class='same'> 10:16 docs.google.com</li>
-<li class='same'> 10:13 docs.google.com</li>
-<li class='same'> 10:12 docs.google.com</li>
-<li class='same'> 10:11 docs.google.com</li>
-<li class='same'> 10:08 docs.google.com</li>
-<li class='same'> 10:07 docs.google.com</li>
 </ul>
