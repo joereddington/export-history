@@ -74,15 +74,15 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4236)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3508)</li>
-<li>docs.google.com (3150)</li>
-<li>chatgpt.com (3054)</li>
-<li>www.linkedin.com (2514)</li>
+<li>docs.google.com (3149)</li>
+<li>chatgpt.com (3052)</li>
+<li>www.linkedin.com (2516)</li>
 <li>moodle.royalholloway.ac.uk (2155)</li>
 <li>login.microsoftonline.com (1801)</li>
 <li>calendar.google.com (1534)</li>
 <li>www.facebook.com (1512)</li>
-<li>chat.openai.com (1391)</li>
-<li>www.amazon.co.uk (1336)</li>
+<li>chat.openai.com (1389)</li>
+<li>www.amazon.co.uk (1338)</li>
 <li>bsky.app (1233)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1052)</li>
@@ -108,7 +108,15 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:48 railannouncements.co.uk</li>
+<ul><li> 16:18 www.linkedin.com</li>
+<li class='same'> 16:06 www.linkedin.com</li>
+<li> 16:04 www.amazon.co.uk</li>
+<li class='same'> 16:03 www.amazon.co.uk</li>
+<li> 16:03 kdpreports.amazon.com</li>
+<li> 16:00 www.cybok.org</li>
+<li> 16:00 eur03.safelinks.protection.outlook.com</li>
+<li> 15:58 kdpreports.amazon.com</li>
+<li> 15:48 railannouncements.co.uk</li>
 <li> 15:19 projects.cs.rhul.ac.uk</li>
 <li> 14:54 blog.mytakbir.com</li>
 <li class='same'> 14:53 blog.mytakbir.com</li>
@@ -123705,12 +123713,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 18:18 docs.google.com</li>
 <li class='same'> 18:15 docs.google.com</li>
 <li> 18:12 chatgpt.com</li>
-<li> 18:12 chat.openai.com</li>
-<li> 18:12 docs.google.com</li>
-<li> 18:10 chatgpt.com</li>
-<li class='same'> 18:09 chatgpt.com</li>
-<li> 18:09 chat.openai.com</li>
-<li> 18:09 scholar.google.com</li>
-<li> 18:09 www.mdpi.com</li>
-<li> 18:09 scholar.google.com</li>
 </ul>
