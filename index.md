@@ -69,24 +69,24 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5980)</li>
-<li>mail.google.com (5076)</li>
-<li>duckduckgo.com (4272)</li>
-<li>www.google.com (4241)</li>
+<li>mail.google.com (5074)</li>
+<li>duckduckgo.com (4273)</li>
+<li>www.google.com (4239)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3508)</li>
-<li>docs.google.com (3153)</li>
-<li>chatgpt.com (3052)</li>
+<li>docs.google.com (3151)</li>
+<li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2514)</li>
 <li>moodle.royalholloway.ac.uk (2155)</li>
 <li>login.microsoftonline.com (1801)</li>
 <li>calendar.google.com (1534)</li>
-<li>www.facebook.com (1514)</li>
-<li>chat.openai.com (1390)</li>
+<li>www.facebook.com (1512)</li>
+<li>chat.openai.com (1391)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1235)</li>
+<li>bsky.app (1233)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1054)</li>
-<li>web.whatsapp.com (1015)</li>
+<li>gmail.com (1053)</li>
+<li>web.whatsapp.com (1014)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (807)</li>
@@ -108,7 +108,20 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 14:29 localhost:8443</li>
+<ul><li> 14:53 blog.mytakbir.com</li>
+<li> 14:53 duckduckgo.com</li>
+<li> 14:50 chatgpt.com</li>
+<li class='same'> 14:49 chatgpt.com</li>
+<li> 14:49 chat.openai.com</li>
+<li> 14:37 fast.com</li>
+<li> 14:37 localhost:8443</li>
+<li class='same'> 14:36 localhost:8443</li>
+<li> 14:33 www.royalholloway.ac.uk</li>
+<li> 14:33 royalholloway.ac.uk</li>
+<li> 14:32 localhost:8443</li>
+<li class='same'> 14:31 localhost:8443</li>
+<li class='same'> 14:30 localhost:8443</li>
+<li class='same'> 14:29 localhost:8443</li>
 <li class='same'> 14:28 localhost:8443</li>
 <li class='same'> 14:27 localhost:8443</li>
 <li class='same'> 14:26 localhost:8443</li>
@@ -123709,26 +123722,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 18:05 mail.google.com</li>
 <li> 18:05 gmail.com</li>
 <li> 18:05 docs.google.com</li>
-<li class='same'> 18:04 docs.google.com</li>
-<li> 18:03 www.sciencedirect.com</li>
-<li> 18:03 www.google.com</li>
-<li> 18:03 link.springer.com</li>
-<li> 18:02 www.sciencedirect.com</li>
-<li> 18:02 www.google.com</li>
-<li> 18:01 ieeexplore.ieee.org</li>
-<li> 18:01 docs.google.com</li>
-<li> 17:59 bsky.app</li>
-<li> 17:59 drive.google.com</li>
-<li class='same'> 17:58 drive.google.com</li>
-<li> 17:58 web.whatsapp.com</li>
-</ul>
-
-<br>
-
-<ul><li> 13:50 bsky.app</li>
-<li> 13:49 www.facebook.com</li>
-<li class='same'> 13:48 www.facebook.com</li>
-<li> 13:48 mail.google.com</li>
-<li> 13:48 gmail.com</li>
-<li> 13:48 mail.google.com</li>
 </ul>
