@@ -69,12 +69,12 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5980)</li>
-<li>mail.google.com (5074)</li>
+<li>mail.google.com (5071)</li>
 <li>duckduckgo.com (4273)</li>
-<li>www.google.com (4239)</li>
+<li>www.google.com (4236)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3508)</li>
-<li>docs.google.com (3151)</li>
+<li>docs.google.com (3150)</li>
 <li>chatgpt.com (3054)</li>
 <li>www.linkedin.com (2514)</li>
 <li>moodle.royalholloway.ac.uk (2155)</li>
@@ -85,7 +85,7 @@ With number of accesses/minutes in parentheses
 <li>www.amazon.co.uk (1336)</li>
 <li>bsky.app (1233)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1053)</li>
+<li>gmail.com (1052)</li>
 <li>web.whatsapp.com (1014)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 14:53 blog.mytakbir.com</li>
+<ul><li> 14:54 blog.mytakbir.com</li>
+<li class='same'> 14:53 blog.mytakbir.com</li>
 <li> 14:53 duckduckgo.com</li>
 <li> 14:50 chatgpt.com</li>
 <li class='same'> 14:49 chatgpt.com</li>
@@ -123710,16 +123711,4 @@ With number of accesses/minutes in parentheses
 <li> 18:09 scholar.google.com</li>
 <li> 18:09 www.mdpi.com</li>
 <li> 18:09 scholar.google.com</li>
-<li> 18:09 www.google.com</li>
-<li> 18:09 researchbriefings.files.parliament.uk</li>
-<li> 18:08 www.google.com</li>
-<li> 18:08 commonslibrary.parliament.uk</li>
-<li> 18:07 find-and-update.company-information.service.gov.uk</li>
-<li> 18:07 www.google.com</li>
-<li> 18:07 cjsconsultancy.com</li>
-<li> 18:07 mail.google.com</li>
-<li class='same'> 18:06 mail.google.com</li>
-<li class='same'> 18:05 mail.google.com</li>
-<li> 18:05 gmail.com</li>
-<li> 18:05 docs.google.com</li>
 </ul>
