@@ -69,27 +69,27 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5980)</li>
-<li>mail.google.com (5077)</li>
+<li>mail.google.com (5076)</li>
 <li>duckduckgo.com (4272)</li>
 <li>www.google.com (4241)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3509)</li>
+<li>outlook.office365.com (3508)</li>
 <li>docs.google.com (3153)</li>
 <li>chatgpt.com (3052)</li>
-<li>www.linkedin.com (2511)</li>
-<li>moodle.royalholloway.ac.uk (2153)</li>
+<li>www.linkedin.com (2514)</li>
+<li>moodle.royalholloway.ac.uk (2155)</li>
 <li>login.microsoftonline.com (1801)</li>
 <li>calendar.google.com (1534)</li>
-<li>www.facebook.com (1530)</li>
+<li>www.facebook.com (1514)</li>
 <li>chat.openai.com (1390)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1236)</li>
+<li>bsky.app (1235)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1054)</li>
 <li>web.whatsapp.com (1015)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (808)</li>
+<li>mail.rhul.ac.uk (807)</li>
 <li>rhul-my.sharepoint.com (769)</li>
 <li>rhul.sharepoint.com (724)</li>
 <li>forms.office.com (721)</li>
@@ -108,7 +108,26 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 13:47 moodle.royalholloway.ac.uk</li>
+<ul><li> 14:29 localhost:8443</li>
+<li class='same'> 14:28 localhost:8443</li>
+<li class='same'> 14:27 localhost:8443</li>
+<li class='same'> 14:26 localhost:8443</li>
+<li class='same'> 14:25 localhost:8443</li>
+<li class='same'> 14:24 localhost:8443</li>
+<li> 14:20 casper.cs.rhul.ac.uk</li>
+<li class='same'> 14:19 casper.cs.rhul.ac.uk</li>
+<li class='same'> 14:18 casper.cs.rhul.ac.uk</li>
+<li class='same'> 14:17 casper.cs.rhul.ac.uk</li>
+<li> 14:15 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 14:15 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 14:15 casper.cs.rhul.ac.uk</li>
+<li class='same'> 14:14 casper.cs.rhul.ac.uk</li>
+<li> 14:12 www.linkedin.com</li>
+<li class='same'> 14:11 www.linkedin.com</li>
+<li class='same'> 14:10 www.linkedin.com</li>
+<li> 14:09 moodle.royalholloway.ac.uk</li>
+<li class='same'> 14:03 moodle.royalholloway.ac.uk</li>
+<li class='same'> 13:47 moodle.royalholloway.ac.uk</li>
 <li> 13:46 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 13:46 login.microsoftonline.com</li>
 <li> 13:46 generalssb-prod.ec.royalholloway.ac.uk</li>
@@ -123712,24 +123731,4 @@ With number of accesses/minutes in parentheses
 <li> 13:48 mail.google.com</li>
 <li> 13:48 gmail.com</li>
 <li> 13:48 mail.google.com</li>
-<li class='same'> 13:47 mail.google.com</li>
-<li> 13:47 outlook.office365.com</li>
-<li> 13:47 mail.rhul.ac.uk</li>
-<li> 13:46 bsky.app</li>
-<li> 13:46 www.facebook.com</li>
-<li class='same'> 13:45 www.facebook.com</li>
-<li class='same'> 13:44 www.facebook.com</li>
-<li class='same'> 13:43 www.facebook.com</li>
-<li class='same'> 13:42 www.facebook.com</li>
-<li class='same'> 13:41 www.facebook.com</li>
-<li class='same'> 13:40 www.facebook.com</li>
-<li class='same'> 13:39 www.facebook.com</li>
-<li class='same'> 13:38 www.facebook.com</li>
-<li class='same'> 13:37 www.facebook.com</li>
-<li class='same'> 13:36 www.facebook.com</li>
-<li class='same'> 13:35 www.facebook.com</li>
-<li class='same'> 13:34 www.facebook.com</li>
-<li class='same'> 13:33 www.facebook.com</li>
-<li class='same'> 13:32 www.facebook.com</li>
-<li class='same'> 13:31 www.facebook.com</li>
 </ul>
