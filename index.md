@@ -68,18 +68,18 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5986)</li>
+<ol><li>www.reddit.com (5989)</li>
 <li>mail.google.com (5071)</li>
-<li>duckduckgo.com (4273)</li>
+<li>duckduckgo.com (4274)</li>
 <li>www.google.com (4236)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3508)</li>
-<li>docs.google.com (3147)</li>
-<li>chatgpt.com (3051)</li>
+<li>docs.google.com (3144)</li>
+<li>chatgpt.com (3050)</li>
 <li>www.linkedin.com (2518)</li>
 <li>moodle.royalholloway.ac.uk (2155)</li>
-<li>login.microsoftonline.com (1801)</li>
-<li>calendar.google.com (1534)</li>
+<li>login.microsoftonline.com (1807)</li>
+<li>calendar.google.com (1535)</li>
 <li>www.facebook.com (1512)</li>
 <li>chat.openai.com (1389)</li>
 <li>www.amazon.co.uk (1338)</li>
@@ -91,7 +91,7 @@ With number of accesses/minutes in parentheses
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (807)</li>
 <li>rhul-my.sharepoint.com (769)</li>
-<li>rhul.sharepoint.com (724)</li>
+<li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (596)</li>
 <li>m365.cloud.microsoft (559)</li>
@@ -108,7 +108,31 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 17:22 www.reddit.com</li>
+<ul><li> 17:58 login.microsoftonline.com</li>
+<li> 17:58 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 17:58 login.microsoftonline.com</li>
+<li> 17:58 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 17:58 device.login.microsoftonline.com</li>
+<li> 17:51 myview.rhul.zellis.com</li>
+<li> 17:50 rhul.sharepoint.com</li>
+<li> 17:49 myview.rhul.zellis.com</li>
+<li> 17:48 www.royalholloway.ac.uk</li>
+<li> 17:48 duckduckgo.com</li>
+<li> 17:48 myview.rhul.zellis.com</li>
+<li> 17:48 login.microsoftonline.com</li>
+<li> 17:48 myview.rhul.zellis.com</li>
+<li> 17:48 login.microsoftonline.com</li>
+<li> 17:48 device.login.microsoftonline.com</li>
+<li> 17:48 myview.rhul.zellis.com</li>
+<li> 17:48 calendar.google.com</li>
+<li> 17:47 login.microsoftonline.com</li>
+<li> 17:47 device.login.microsoftonline.com</li>
+<li> 17:47 rhul.sharepoint.com</li>
+<li> 17:47 login.microsoftonline.com</li>
+<li> 17:32 www.reddit.com</li>
+<li class='same'> 17:30 www.reddit.com</li>
+<li class='same'> 17:23 www.reddit.com</li>
+<li class='same'> 17:22 www.reddit.com</li>
 <li class='same'> 17:21 www.reddit.com</li>
 <li class='same'> 17:15 www.reddit.com</li>
 <li class='same'> 17:14 www.reddit.com</li>
@@ -123703,22 +123727,4 @@ With number of accesses/minutes in parentheses
 <li> 19:37 <a href="https://www.youtube.com/watch?v=RAKPL8387qQ">Dig Diggedy Dig - YouTube</a></li>
 <li> 19:33 <a href="https://www.youtube.com/watch?v=Cii7-jUJ_GM">The Nice List - YouTube</a></li>
 <li> 19:30 <a href="https://www.youtube.com/watch?v=is3TcTzkc18">I Believe It Could - YouTube</a></li>
-<li> 19:27 <a href="https://www.youtube.com/watch?v=0iubofv2-vg">Christmas Makes Me Sick - YouTube</a></li>
-<li> 19:22 <a href="https://www.youtube.com/watch?v=Hs5dKQHvGmk">I&#x27;ve Been a Good Girl - YouTube</a></li>
-<li> 19:20 <a href="https://www.youtube.com/watch?v=hhRxxHUGg5g">Thin Ice - YouTube</a></li>
-<li> 19:14 <a href="https://www.youtube.com/watch?v=mTp6ZW9MzWM">I Ho, Ho, Hope It&#x27;s Santa - YouTube</a></li>
-<li> 19:13 <a href="https://www.youtube.com/watch?v=dx6ohcBA7Uc">Joyful Christmas Playlist 🎁 | Fun and Gentle Holiday Songs - YouTube</a></li>
-<li> 19:13 <a href="https://www.youtube.com/watch?v=B-f8umUS_Zg">Ho, Ho, Ho It&#x27;s Christmas [Hi-5 Christmas Soundtrack] - Kids Songs - YouTube</a></li>
-<li> 19:13 <a href="https://www.youtube.com/results?search_query=ho+ho+it%27s+christmas">ho ho it&#x27;s christmas - YouTube</a></li>
-<li> 19:13 <a href="https://www.youtube.com/">(176) YouTube</a></li>
-<li> 19:13 <a href="https://www.youtube.com/?themeRefresh=1">YouTube</a></li>
-<li> 19:13 <a href="https://www.youtube.com/">(176) YouTube</a></li>
-<li> 18:59 chatgpt.com</li>
-<li> 18:58 docs.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 18:22 docs.google.com</li>
-<li class='same'> 18:21 docs.google.com</li>
 </ul>
