@@ -71,25 +71,25 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5980)</li>
 <li>mail.google.com (5077)</li>
 <li>duckduckgo.com (4272)</li>
-<li>www.google.com (4242)</li>
+<li>www.google.com (4241)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3510)</li>
+<li>outlook.office365.com (3509)</li>
 <li>docs.google.com (3153)</li>
 <li>chatgpt.com (3050)</li>
-<li>www.linkedin.com (2508)</li>
+<li>www.linkedin.com (2511)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
 <li>login.microsoftonline.com (1798)</li>
-<li>www.facebook.com (1538)</li>
-<li>calendar.google.com (1533)</li>
+<li>calendar.google.com (1534)</li>
+<li>www.facebook.com (1533)</li>
 <li>chat.openai.com (1389)</li>
 <li>www.amazon.co.uk (1336)</li>
-<li>bsky.app (1238)</li>
+<li>bsky.app (1236)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1054)</li>
 <li>web.whatsapp.com (1015)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (809)</li>
+<li>mail.rhul.ac.uk (808)</li>
 <li>rhul-my.sharepoint.com (769)</li>
 <li>rhul.sharepoint.com (724)</li>
 <li>forms.office.com (721)</li>
@@ -108,7 +108,12 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:20 fast.com</li>
+<ul><li> 12:06 calendar.google.com</li>
+<li> 12:03 www.linkedin.com</li>
+<li class='same'> 12:02 www.linkedin.com</li>
+<li> 12:02 www.google.co.uk</li>
+<li> 11:42 www.linkedin.com</li>
+<li> 11:20 fast.com</li>
 <li> 11:18 <a href="https://en.wikipedia.org/wiki/2023_Capita_data_breach">2023 Capita data breach - Wikipedia</a></li>
 <li> 11:18 <a href="https://en.wikipedia.org/wiki/User_talk:Joereddington?markasread=350963668&amp;markasreadwiki=enwiki#c-Bgsu98-20260821200900-Good_article_reassessment_for_2023_Capita_data_breach">User talk:Joereddington - Wikipedia</a></li>
 <li> 11:18 <a href="https://en.wikipedia.org/wiki/User_talk:Joereddington#c-Bgsu98-20260821200900-Good_article_reassessment_for_2023_Capita_data_breach">User talk:Joereddington - Wikipedia</a></li>
@@ -123708,14 +123713,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 13:30 www.facebook.com</li>
 <li class='same'> 13:29 www.facebook.com</li>
 <li class='same'> 13:28 www.facebook.com</li>
-<li class='same'> 13:27 www.facebook.com</li>
-<li class='same'> 13:26 www.facebook.com</li>
-<li class='same'> 13:25 www.facebook.com</li>
-<li> 13:24 www.google.com</li>
-<li> 13:22 www.facebook.com</li>
-<li> 13:21 bsky.app</li>
-<li class='same'> 13:20 bsky.app</li>
-<li> 13:20 outlook.office365.com</li>
-<li> 13:20 mail.rhul.ac.uk</li>
-<li> 13:14 www.facebook.com</li>
 </ul>
