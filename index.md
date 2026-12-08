@@ -71,27 +71,27 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5982)</li>
 <li>mail.google.com (5087)</li>
 <li>duckduckgo.com (4272)</li>
-<li>www.google.com (4259)</li>
+<li>www.google.com (4254)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3512)</li>
-<li>docs.google.com (3180)</li>
-<li>chatgpt.com (3054)</li>
+<li>docs.google.com (3165)</li>
+<li>chatgpt.com (3052)</li>
 <li>www.linkedin.com (2512)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
-<li>login.microsoftonline.com (1800)</li>
+<li>login.microsoftonline.com (1798)</li>
 <li>www.facebook.com (1541)</li>
-<li>calendar.google.com (1533)</li>
-<li>chat.openai.com (1392)</li>
+<li>calendar.google.com (1534)</li>
+<li>chat.openai.com (1390)</li>
 <li>www.amazon.co.uk (1338)</li>
-<li>bsky.app (1260)</li>
+<li>bsky.app (1258)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1057)</li>
+<li>gmail.com (1056)</li>
 <li>web.whatsapp.com (1018)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (810)</li>
 <li>rhul-my.sharepoint.com (769)</li>
-<li>rhul.sharepoint.com (726)</li>
+<li>rhul.sharepoint.com (724)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (596)</li>
 <li>m365.cloud.microsoft (559)</li>
@@ -105,6 +105,11 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Monday, 07/12/26</H3>
+
+<br>
+
+<ul><li> 20:07 calendar.google.com</li>
+</ul>
 
 <br>
 
@@ -14172,7 +14177,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 16:14 rhul.sharepoint.com</li>
 <li class='same'> 16:13 rhul.sharepoint.com</li>
 <li class='same'> 16:12 rhul.sharepoint.com</li>
-<li class='same'> 16:11 rhul.sharepoint.com</li>
 <li> 16:09 duckduckgo.com</li>
 <li> 16:07 <a href="https://joereddington.com/2025/02/05/feedback.html">Feedback | Joe Reddington</a></li>
 <li> 16:04 duckduckgo.com</li>
@@ -14182,7 +14186,6 @@ With number of accesses/minutes in parentheses
 <li> 15:57 outlook.office365.com</li>
 <li class='same'> 15:56 outlook.office365.com</li>
 <li class='same'> 15:55 outlook.office365.com</li>
-<li> 15:55 login.microsoftonline.com</li>
 <li> 15:55 device.login.microsoftonline.com</li>
 <li> 15:55 outlook.office365.com</li>
 </ul>
@@ -14199,12 +14202,10 @@ With number of accesses/minutes in parentheses
 <li> 12:51 192.168.178.1</li>
 <li> 12:38 chatgpt.com</li>
 <li> 12:37 rhul.sharepoint.com</li>
-<li class='same'> 12:36 rhul.sharepoint.com</li>
 <li class='same'> 12:35 rhul.sharepoint.com</li>
 <li> 12:35 chatgpt.com</li>
 <li> 12:33 rhul.sharepoint.com</li>
 <li> 12:33 device.login.microsoftonline.com</li>
-<li> 12:33 login.microsoftonline.com</li>
 <li> 12:33 rhul.sharepoint.com</li>
 <li> 12:33 fast.com</li>
 <li> 12:30 mail.google.com</li>
@@ -14269,8 +14270,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 09:23 duckduckgo.com</li>
 <li> 09:23 mail.google.com</li>
 <li class='same'> 09:20 mail.google.com</li>
-<li> 09:16 teams.microsoft.com</li>
-<li> 09:16 www.google.com</li>
 <li> 09:16 teams.microsoft.com</li>
 <li> 09:16 mail.google.com</li>
 <li> 09:16 gmail.com</li>
@@ -123810,63 +123809,4 @@ With number of accesses/minutes in parentheses
 <li> 09:18 <a href="https://en.wikipedia.org/"></a></li>
 <li> 09:18 mail.google.com</li>
 <li class='same'> 09:17 mail.google.com</li>
-<li> 09:17 gmail.com</li>
-<li> 09:12 firebase.google.com</li>
-<li> 09:11 developers.google.com</li>
-<li> 09:11 developer.apple.com</li>
-<li> 09:10 www.google.com</li>
-<li> 09:04 chatgpt.com</li>
-<li> 09:04 chat.openai.com</li>
-</ul>
-
-<br>
-
-<ul><li> 07:30 www.google.com</li>
-<li> 07:23 docs.google.com</li>
-<li> 07:10 www.google.com</li>
-<li> 07:09 adblockplus.org</li>
-<li> 07:09 www.google.com</li>
-<li> 07:03 docs.google.com</li>
-<li class='same'> 06:59 docs.google.com</li>
-<li class='same'> 06:58 docs.google.com</li>
-<li class='same'> 06:54 docs.google.com</li>
-<li class='same'> 06:53 docs.google.com</li>
-<li class='same'> 06:52 docs.google.com</li>
-<li class='same'> 06:51 docs.google.com</li>
-<li class='same'> 06:47 docs.google.com</li>
-<li class='same'> 06:46 docs.google.com</li>
-<li class='same'> 06:45 docs.google.com</li>
-<li> 06:44 chatgpt.com</li>
-<li> 06:44 chat.openai.com</li>
-<li> 06:44 docs.google.com</li>
-<li class='same'> 06:39 docs.google.com</li>
-<li class='same'> 06:34 docs.google.com</li>
-<li class='same'> 06:33 docs.google.com</li>
-<li> 06:32 drive.google.com</li>
-<li> 06:31 <a href="https://joereddington.com/export-history/">Joe’s Public Internet history | Joe’s Public Internet History</a></li>
-</ul>
-
-<H3>Monday, 16/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 18:02 www.theverge.com</li>
-<li> 18:02 bsky.app</li>
-<li> 18:01 <a href="https://joereddington.com/2024/07/12/references.html">References | Joe Reddington</a></li>
-<li> 18:00 bsky.app</li>
-<li> 18:00 fast.com</li>
-<li> 17:47 ieeexplore.ieee.org</li>
-<li> 17:47 scholar.google.com</li>
-<li class='same'> 17:46 scholar.google.com</li>
-<li> 17:45 www.sciencedirect.com</li>
-<li> 17:45 scholar.google.com</li>
-<li> 17:44 www.icevirtuallibrary.com</li>
-<li> 17:44 www.google.co.uk</li>
-<li> 17:44 books.google.co.uk</li>
-<li> 17:43 scholar.google.com</li>
-<li> 17:42 www.inderscienceonline.com</li>
 </ul>
