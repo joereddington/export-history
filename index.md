@@ -68,28 +68,28 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5982)</li>
-<li>mail.google.com (5080)</li>
+<ol><li>www.reddit.com (5980)</li>
+<li>mail.google.com (5077)</li>
 <li>duckduckgo.com (4272)</li>
-<li>www.google.com (4254)</li>
+<li>www.google.com (4242)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3512)</li>
-<li>docs.google.com (3160)</li>
-<li>chatgpt.com (3052)</li>
-<li>www.linkedin.com (2510)</li>
+<li>outlook.office365.com (3510)</li>
+<li>docs.google.com (3153)</li>
+<li>chatgpt.com (3050)</li>
+<li>www.linkedin.com (2508)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
 <li>login.microsoftonline.com (1798)</li>
-<li>www.facebook.com (1541)</li>
+<li>www.facebook.com (1538)</li>
 <li>calendar.google.com (1533)</li>
-<li>chat.openai.com (1390)</li>
-<li>www.amazon.co.uk (1338)</li>
-<li>bsky.app (1257)</li>
+<li>chat.openai.com (1389)</li>
+<li>www.amazon.co.uk (1336)</li>
+<li>bsky.app (1238)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1055)</li>
-<li>web.whatsapp.com (1017)</li>
+<li>gmail.com (1054)</li>
+<li>web.whatsapp.com (1015)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (810)</li>
+<li>mail.rhul.ac.uk (809)</li>
 <li>rhul-my.sharepoint.com (769)</li>
 <li>rhul.sharepoint.com (724)</li>
 <li>forms.office.com (721)</li>
@@ -105,6 +105,16 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Tuesday, 08/12/26</H3>
+
+<br>
+
+<ul><li> 11:20 fast.com</li>
+<li> 11:18 <a href="https://en.wikipedia.org/wiki/2023_Capita_data_breach">2023 Capita data breach - Wikipedia</a></li>
+<li> 11:18 <a href="https://en.wikipedia.org/wiki/User_talk:Joereddington?markasread=350963668&amp;markasreadwiki=enwiki#c-Bgsu98-20260821200900-Good_article_reassessment_for_2023_Capita_data_breach">User talk:Joereddington - Wikipedia</a></li>
+<li> 11:18 <a href="https://en.wikipedia.org/wiki/User_talk:Joereddington#c-Bgsu98-20260821200900-Good_article_reassessment_for_2023_Capita_data_breach">User talk:Joereddington - Wikipedia</a></li>
+<li> 11:16 <a href="https://en.wikipedia.org/wiki/Hilda_Daj%C4%8D">Hilda Dajč - Wikipedia</a></li>
+<li> 11:16 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
+</ul>
 
 <br>
 
@@ -123708,96 +123718,4 @@ With number of accesses/minutes in parentheses
 <li> 13:20 outlook.office365.com</li>
 <li> 13:20 mail.rhul.ac.uk</li>
 <li> 13:14 www.facebook.com</li>
-<li class='same'> 13:13 www.facebook.com</li>
-<li> 13:12 yhangry.com</li>
-<li class='same'> 13:07 yhangry.com</li>
-<li class='same'> 13:03 yhangry.com</li>
-<li> 13:01 www.chefsimonmckenzie.com</li>
-<li> 13:01 www.google.com</li>
-<li> 13:00 bsky.app</li>
-<li> 12:59 www.google.com</li>
-<li> 12:59 www.linkedin.com</li>
-<li> 12:58 www.takeachef.com</li>
-<li> 12:58 www.amazon.co.uk</li>
-<li> 12:58 www.takeachef.com</li>
-<li> 12:58 www.amazon.co.uk</li>
-<li> 12:57 www.takeachef.com</li>
-<li> 12:57 www.superprof.co.uk</li>
-<li> 12:57 www.google.com</li>
-<li> 12:56 www.reddit.com</li>
-<li> 12:56 www.rovingchef.net</li>
-<li class='same'> 12:55 www.rovingchef.net</li>
-<li> 12:55 www.google.com</li>
-<li> 12:55 www.cheftjburch.com</li>
-<li> 12:55 www.google.com</li>
-<li class='same'> 12:54 www.google.com</li>
-<li> 12:54 maps.google.com</li>
-<li> 12:51 www.patriciascuisine.co.uk</li>
-<li> 12:51 www.google.com</li>
-<li> 12:50 yhangry.com</li>
-<li class='same'> 12:49 yhangry.com</li>
-<li class='same'> 12:48 yhangry.com</li>
-<li> 12:48 www.google.com</li>
-<li> 12:48 bsky.app</li>
-<li class='same'> 12:47 bsky.app</li>
-<li class='same'> 12:46 bsky.app</li>
-<li class='same'> 12:43 bsky.app</li>
-<li> 12:43 mail.google.com</li>
-<li> 12:38 <a href="https://en.wikipedia.org/wiki/Enshittification">Enshittification - Wikipedia</a></li>
-<li> 12:38 www.google.com</li>
-<li> 12:24 mail.google.com</li>
-<li> 12:24 gmail.com</li>
-<li> 12:07 www.writetothem.com</li>
-<li> 12:06 web.whatsapp.com</li>
-<li> 12:06 themeads.org.uk</li>
-<li> 12:06 myaccount.governorhub.com</li>
-<li> 12:06 app.governorhub.com</li>
-<li> 12:06 www.writetothem.com</li>
-<li> 12:05 www.theyworkforyou.com</li>
-<li> 12:05 bsky.app</li>
-<li> 12:05 outlook.office365.com</li>
-<li class='same'> 12:04 outlook.office365.com</li>
-<li> 12:04 mail.rhul.ac.uk</li>
-<li> 12:04 www.linkedin.com</li>
-<li> 12:03 bsky.app</li>
-<li> 12:03 www.facebook.com</li>
-<li class='same'> 12:02 www.facebook.com</li>
-<li> 12:01 whitewaterwriters.com</li>
-<li> 12:00 www.sciencedirect.com</li>
-<li> 12:00 linkinghub.elsevier.com</li>
-<li> 12:00 www.sciencedirect.com</li>
-<li> 12:00 www.google.com</li>
-<li> 11:59 mail.google.com</li>
-<li> 11:59 bsky.app</li>
-<li class='same'> 11:57 bsky.app</li>
-<li class='same'> 11:54 bsky.app</li>
-<li class='same'> 11:52 bsky.app</li>
-<li> 11:48 <a href="https://www.youtube.com/watch?v=HmvSgvy7a34">The Simpsons S11E05 E-I-E-I- D&#x27;oh - Glove Slap - YouTube</a></li>
-<li> 11:48 <a href="https://www.youtube.com/watch?v=HmvSgvy7a34&amp;feature=youtu.be&amp;themeRefresh=1">The Simpsons S11E05 E-I-E-I- D&#x27;oh - Glove Slap - YouTube</a></li>
-<li> 11:48 <a href="https://www.youtube.com/watch?v=HmvSgvy7a34&amp;feature=youtu.be">The Simpsons S11E05 E-I-E-I- D&#x27;oh - Glove Slap - YouTube</a></li>
-<li> 11:46 bsky.app</li>
-<li> 11:45 www.reddit.com</li>
-<li> 11:45 www.google.com</li>
-<li> 11:43 bsky.app</li>
-<li class='same'> 11:42 bsky.app</li>
-<li class='same'> 11:41 bsky.app</li>
-<li class='same'> 11:38 bsky.app</li>
-<li class='same'> 11:37 bsky.app</li>
-<li class='same'> 11:36 bsky.app</li>
-<li class='same'> 11:32 bsky.app</li>
-<li> 11:31 docs.google.com</li>
-<li class='same'> 11:30 docs.google.com</li>
-<li> 11:12 web.whatsapp.com</li>
-<li> 10:56 chatgpt.com</li>
-<li class='same'> 10:55 chatgpt.com</li>
-<li> 10:55 chat.openai.com</li>
-<li> 10:44 docs.google.com</li>
-<li class='same'> 10:43 docs.google.com</li>
-<li> 10:39 tohtml.com</li>
-<li> 10:39 <a href="https://stackoverflow.com/questions/225830/syntax-highlighting-when-pasting-into-emails">html - Syntax highlighting when pasting into emails - Stack Overflow</a></li>
-<li> 10:39 www.google.com</li>
-<li> 10:38 Local file</li>
-<li> 10:35 docs.google.com</li>
-<li class='same'> 10:25 docs.google.com</li>
-<li class='same'> 10:16 docs.google.com</li>
 </ul>
