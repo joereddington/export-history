@@ -69,7 +69,7 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5982)</li>
-<li>mail.google.com (5087)</li>
+<li>mail.google.com (5084)</li>
 <li>duckduckgo.com (4272)</li>
 <li>www.google.com (4254)</li>
 <li>outlook.office.com (3640)</li>
@@ -108,7 +108,7 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 20:07 calendar.google.com</li>
+<ul><li class='same'> 20:07 calendar.google.com</li>
 </ul>
 
 <br>
@@ -14076,11 +14076,9 @@ With number of accesses/minutes in parentheses
 <li> 21:12 login.learningonscreen.ac.uk</li>
 <li> 21:12 learningonscreen.ac.uk</li>
 <li> 21:12 login.openathens.net</li>
-<li> 21:12 login.learningonscreen.ac.uk</li>
 <li> 21:12 connect.openathens.net</li>
 <li> 21:12 login.learningonscreen.ac.uk</li>
 <li> 21:12 connect.openathens.net</li>
-<li> 21:12 login.learningonscreen.ac.uk</li>
 <li> 21:12 192.168.178.1</li>
 <li> 21:12 learningonscreen.ac.uk</li>
 <li> 21:11 192.168.178.1</li>
@@ -123801,12 +123799,4 @@ With number of accesses/minutes in parentheses
 <li> 09:43 web.whatsapp.com</li>
 <li> 09:37 www.google.com</li>
 <li> 09:30 calendar.google.com</li>
-<li> 09:19 mail.google.com</li>
-<li> 09:18 <a href="https://en.wikipedia.org/wiki/Talk:British_Airways_data_breach">Talk:British Airways data breach - Wikipedia</a></li>
-<li> 09:18 <a href="https://en.wikipedia.org/wiki/User_talk:Joereddington#c-RoySmith-20241216170100-Your_GA_nomination_of_British_Airways_data_breach_2">User talk:Joereddington - Wikipedia</a></li>
-<li> 09:18 <a href="https://en.wikipedia.org/wiki/User_talk:Joereddington?markasread=332831220&amp;markasreadwiki=enwiki#c-RoySmith-20241216170100-Your_GA_nomination_of_British_Airways_data_breach_2">User talk:Joereddington - Wikipedia</a></li>
-<li> 09:18 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
-<li> 09:18 <a href="https://en.wikipedia.org/"></a></li>
-<li> 09:18 mail.google.com</li>
-<li class='same'> 09:17 mail.google.com</li>
 </ul>
