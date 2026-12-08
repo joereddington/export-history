@@ -69,24 +69,24 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5982)</li>
-<li>mail.google.com (5084)</li>
+<li>mail.google.com (5080)</li>
 <li>duckduckgo.com (4272)</li>
 <li>www.google.com (4254)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3512)</li>
 <li>docs.google.com (3165)</li>
 <li>chatgpt.com (3052)</li>
-<li>www.linkedin.com (2512)</li>
+<li>www.linkedin.com (2510)</li>
 <li>moodle.royalholloway.ac.uk (2147)</li>
 <li>login.microsoftonline.com (1798)</li>
 <li>www.facebook.com (1541)</li>
-<li>calendar.google.com (1534)</li>
+<li>calendar.google.com (1533)</li>
 <li>chat.openai.com (1390)</li>
 <li>www.amazon.co.uk (1338)</li>
-<li>bsky.app (1258)</li>
+<li>bsky.app (1257)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1056)</li>
-<li>web.whatsapp.com (1018)</li>
+<li>gmail.com (1055)</li>
+<li>web.whatsapp.com (1017)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (810)</li>
@@ -104,11 +104,28 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Tuesday, 08/12/26</H3>
+
+<br>
+
+<ul><li> 09:34 fast.com</li>
+<li> 09:28 www.google.com</li>
+</ul>
+
+<br>
+
+<ul><li> 07:41 fast.com</li>
+</ul>
+
 <H3>Monday, 07/12/26</H3>
 
 <br>
 
-<ul><li class='same'> 20:07 calendar.google.com</li>
+<ul></ul>
+
+<br>
+
+<ul><li> 20:07 calendar.google.com</li>
 </ul>
 
 <br>
@@ -123788,15 +123805,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 10:11 docs.google.com</li>
 <li class='same'> 10:08 docs.google.com</li>
 <li class='same'> 10:07 docs.google.com</li>
-<li> 09:55 mail.google.com</li>
-<li class='same'> 09:54 mail.google.com</li>
-<li> 09:54 gmail.com</li>
-<li> 09:53 www.linkedin.com</li>
-<li class='same'> 09:52 www.linkedin.com</li>
-<li> 09:49 mail.google.com</li>
-<li> 09:48 bsky.app</li>
-<li> 09:48 mail.google.com</li>
-<li> 09:43 web.whatsapp.com</li>
-<li> 09:37 www.google.com</li>
-<li> 09:30 calendar.google.com</li>
 </ul>
