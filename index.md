@@ -75,13 +75,13 @@ With number of accesses/minutes in parentheses
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3509)</li>
 <li>docs.google.com (3153)</li>
-<li>chatgpt.com (3050)</li>
+<li>chatgpt.com (3052)</li>
 <li>www.linkedin.com (2511)</li>
-<li>moodle.royalholloway.ac.uk (2147)</li>
-<li>login.microsoftonline.com (1798)</li>
+<li>moodle.royalholloway.ac.uk (2153)</li>
+<li>login.microsoftonline.com (1801)</li>
 <li>calendar.google.com (1534)</li>
-<li>www.facebook.com (1533)</li>
-<li>chat.openai.com (1389)</li>
+<li>www.facebook.com (1530)</li>
+<li>chat.openai.com (1390)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>bsky.app (1236)</li>
 <li>herts.instructure.com (1230)</li>
@@ -105,6 +105,28 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Tuesday, 08/12/26</H3>
+
+<br>
+
+<ul><li> 13:47 moodle.royalholloway.ac.uk</li>
+<li> 13:46 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 13:46 login.microsoftonline.com</li>
+<li> 13:46 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 13:46 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 13:46 device.login.microsoftonline.com</li>
+<li> 13:46 login.microsoftonline.com</li>
+<li> 13:46 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 13:45 moodle.royalholloway.ac.uk</li>
+<li class='same'> 13:44 moodle.royalholloway.ac.uk</li>
+<li> 13:42 chatgpt.com</li>
+<li class='same'> 13:39 chatgpt.com</li>
+<li> 13:39 chat.openai.com</li>
+<li> 13:34 moodle.royalholloway.ac.uk</li>
+<li class='same'> 13:33 moodle.royalholloway.ac.uk</li>
+<li> 13:33 login.microsoftonline.com</li>
+<li> 13:33 device.login.microsoftonline.com</li>
+<li> 13:33 moodle.royalholloway.ac.uk</li>
+</ul>
 
 <br>
 
@@ -123710,7 +123732,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 13:33 www.facebook.com</li>
 <li class='same'> 13:32 www.facebook.com</li>
 <li class='same'> 13:31 www.facebook.com</li>
-<li class='same'> 13:30 www.facebook.com</li>
-<li class='same'> 13:29 www.facebook.com</li>
-<li class='same'> 13:28 www.facebook.com</li>
 </ul>
