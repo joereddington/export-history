@@ -68,15 +68,15 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5980)</li>
+<ol><li>www.reddit.com (5986)</li>
 <li>mail.google.com (5071)</li>
 <li>duckduckgo.com (4273)</li>
 <li>www.google.com (4236)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3508)</li>
-<li>docs.google.com (3149)</li>
-<li>chatgpt.com (3052)</li>
-<li>www.linkedin.com (2516)</li>
+<li>docs.google.com (3147)</li>
+<li>chatgpt.com (3051)</li>
+<li>www.linkedin.com (2518)</li>
 <li>moodle.royalholloway.ac.uk (2155)</li>
 <li>login.microsoftonline.com (1801)</li>
 <li>calendar.google.com (1534)</li>
@@ -108,7 +108,16 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:46 webtimetables.royalholloway.ac.uk</li>
+<ul><li> 17:22 www.reddit.com</li>
+<li class='same'> 17:21 www.reddit.com</li>
+<li class='same'> 17:15 www.reddit.com</li>
+<li class='same'> 17:14 www.reddit.com</li>
+<li class='same'> 17:13 www.reddit.com</li>
+<li class='same'> 17:12 www.reddit.com</li>
+<li> 17:12 www.linkedin.com</li>
+<li class='same'> 17:11 www.linkedin.com</li>
+<li> 16:47 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 16:46 webtimetables.royalholloway.ac.uk</li>
 <li class='same'> 16:45 webtimetables.royalholloway.ac.uk</li>
 <li> 16:18 www.linkedin.com</li>
 <li class='same'> 16:06 www.linkedin.com</li>
@@ -123712,7 +123721,4 @@ With number of accesses/minutes in parentheses
 
 <ul><li class='same'> 18:22 docs.google.com</li>
 <li class='same'> 18:21 docs.google.com</li>
-<li class='same'> 18:18 docs.google.com</li>
-<li class='same'> 18:15 docs.google.com</li>
-<li> 18:12 chatgpt.com</li>
 </ul>
