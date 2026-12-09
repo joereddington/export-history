@@ -108,7 +108,11 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 06:42 Local file</li>
+<ul><li> 07:06 127.0.0.1:8000</li>
+<li class='same'> 07:05 127.0.0.1:8000</li>
+<li class='same'> 07:01 127.0.0.1:8000</li>
+<li class='same'> 07:00 127.0.0.1:8000</li>
+<li> 06:42 Local file</li>
 </ul>
 
 <H3>Tuesday, 08/12/26</H3>
