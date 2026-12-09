@@ -69,23 +69,23 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6000)</li>
-<li>mail.google.com (5072)</li>
+<li>mail.google.com (5074)</li>
 <li>duckduckgo.com (4278)</li>
 <li>www.google.com (4232)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3497)</li>
 <li>docs.google.com (3141)</li>
-<li>chatgpt.com (3047)</li>
+<li>chatgpt.com (3049)</li>
 <li>www.linkedin.com (2520)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
-<li>login.microsoftonline.com (1808)</li>
+<li>login.microsoftonline.com (1810)</li>
 <li>calendar.google.com (1530)</li>
 <li>www.facebook.com (1510)</li>
-<li>chat.openai.com (1389)</li>
+<li>chat.openai.com (1390)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1053)</li>
+<li>gmail.com (1054)</li>
 <li>web.whatsapp.com (1012)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
@@ -108,7 +108,25 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:49 mail.google.com</li>
+<ul><li> 10:28 app.accesscard.online</li>
+<li class='same'> 10:25 app.accesscard.online</li>
+<li> 10:21 chatgpt.com</li>
+<li class='same'> 10:13 chatgpt.com</li>
+<li> 10:13 chat.openai.com</li>
+<li> 10:13 mail.google.com</li>
+<li> 10:09 app.accesscard.online</li>
+<li> 10:08 ucb6612d1d74a7adc314e978b633.dl.dropboxusercontent.com</li>
+<li> 10:08 www.dropbox.com</li>
+<li class='same'> 10:07 www.dropbox.com</li>
+<li> 10:02 mail.google.com</li>
+<li> 10:02 gmail.com</li>
+<li> 10:01 login.microsoftonline.com</li>
+<li> 10:01 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 10:01 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 10:01 login.microsoftonline.com</li>
+<li> 10:01 device.login.microsoftonline.com</li>
+<li> 10:01 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 09:49 mail.google.com</li>
 <li class='same'> 09:48 mail.google.com</li>
 <li> 09:48 chatgpt.com</li>
 <li class='same'> 09:47 chatgpt.com</li>
