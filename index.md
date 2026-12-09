@@ -75,13 +75,13 @@ With number of accesses/minutes in parentheses
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
-<li>chatgpt.com (3057)</li>
+<li>chatgpt.com (3058)</li>
 <li>www.linkedin.com (2522)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
 <li>login.microsoftonline.com (1812)</li>
 <li>calendar.google.com (1531)</li>
 <li>www.facebook.com (1510)</li>
-<li>chat.openai.com (1392)</li>
+<li>chat.openai.com (1393)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
@@ -108,7 +108,18 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 13:57 intranet.royalholloway.ac.uk</li>
+<ul><li> 14:24 localhost:8443</li>
+<li class='same'> 14:23 localhost:8443</li>
+<li> 14:23 casper.cs.rhul.ac.uk</li>
+<li class='same'> 14:22 casper.cs.rhul.ac.uk</li>
+<li> 14:20 localhost:8443</li>
+<li> 14:20 casper.cs.rhul.ac.uk</li>
+<li> 14:02 chatgpt.com</li>
+<li> 14:02 chat.openai.com</li>
+<li> 14:01 www.royalholloway.ac.uk</li>
+<li class='same'> 14:00 www.royalholloway.ac.uk</li>
+<li class='same'> 13:59 www.royalholloway.ac.uk</li>
+<li> 13:57 intranet.royalholloway.ac.uk</li>
 <li class='same'> 13:56 intranet.royalholloway.ac.uk</li>
 <li> 13:56 www.royalholloway.ac.uk</li>
 <li> 13:55 intranet.royalholloway.ac.uk</li>
