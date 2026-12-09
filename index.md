@@ -69,13 +69,13 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6000)</li>
-<li>mail.google.com (5075)</li>
+<li>mail.google.com (5077)</li>
 <li>duckduckgo.com (4280)</li>
 <li>www.google.com (4231)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
-<li>chatgpt.com (3050)</li>
+<li>chatgpt.com (3053)</li>
 <li>www.linkedin.com (2520)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
 <li>login.microsoftonline.com (1810)</li>
@@ -108,7 +108,19 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:58 webtimetables.royalholloway.ac.uk</li>
+<ul><li> 11:57 ico.org.uk</li>
+<li> 11:49 chatgpt.com</li>
+<li class='same'> 11:48 chatgpt.com</li>
+<li> 11:42 dashboards.rhul.ac.uk</li>
+<li> 11:42 mail.google.com</li>
+<li> 11:42 chatgpt.com</li>
+<li> 11:41 mail.google.com</li>
+</ul>
+
+<br>
+
+<ul><li> 11:00 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 10:58 webtimetables.royalholloway.ac.uk</li>
 <li class='same'> 10:57 webtimetables.royalholloway.ac.uk</li>
 <li> 10:57 dashboards.rhul.ac.uk</li>
 <li> 10:56 intranet.royalholloway.ac.uk</li>
