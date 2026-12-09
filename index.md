@@ -75,11 +75,11 @@ With number of accesses/minutes in parentheses
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
-<li>chatgpt.com (3053)</li>
-<li>www.linkedin.com (2520)</li>
+<li>chatgpt.com (3054)</li>
+<li>www.linkedin.com (2522)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
-<li>login.microsoftonline.com (1810)</li>
-<li>calendar.google.com (1530)</li>
+<li>login.microsoftonline.com (1812)</li>
+<li>calendar.google.com (1531)</li>
 <li>www.facebook.com (1510)</li>
 <li>chat.openai.com (1390)</li>
 <li>www.amazon.co.uk (1343)</li>
@@ -108,7 +108,19 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:57 ico.org.uk</li>
+<ul><li> 12:26 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 12:24 login.microsoftonline.com</li>
+<li> 12:24 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 12:24 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 12:24 login.microsoftonline.com</li>
+<li> 12:24 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 12:24 device.login.microsoftonline.com</li>
+<li> 12:21 www.linkedin.com</li>
+<li class='same'> 12:20 www.linkedin.com</li>
+<li> 12:11 calendar.google.com</li>
+<li> 12:01 chatgpt.com</li>
+<li> 11:59 ico.org.uk</li>
+<li class='same'> 11:57 ico.org.uk</li>
 <li> 11:49 chatgpt.com</li>
 <li class='same'> 11:48 chatgpt.com</li>
 <li> 11:42 dashboards.rhul.ac.uk</li>
