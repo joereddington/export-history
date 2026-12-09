@@ -70,18 +70,18 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6002)</li>
 <li>mail.google.com (5078)</li>
-<li>duckduckgo.com (4285)</li>
+<li>duckduckgo.com (4286)</li>
 <li>www.google.com (4231)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
-<li>chatgpt.com (3058)</li>
+<li>chatgpt.com (3059)</li>
 <li>www.linkedin.com (2524)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
 <li>login.microsoftonline.com (1812)</li>
-<li>calendar.google.com (1532)</li>
+<li>calendar.google.com (1533)</li>
 <li>www.facebook.com (1510)</li>
-<li>chat.openai.com (1393)</li>
+<li>chat.openai.com (1394)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
@@ -108,7 +108,16 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:47 dashboards.rhul.ac.uk</li>
+<ul><li> 17:57 chatgpt.com</li>
+<li> 17:57 chat.openai.com</li>
+<li> 17:56 www.serebii.net</li>
+<li> 17:56 duckduckgo.com</li>
+</ul>
+
+<br>
+
+<ul><li> 16:55 calendar.google.com</li>
+<li> 16:47 dashboards.rhul.ac.uk</li>
 </ul>
 
 <br>
