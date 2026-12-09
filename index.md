@@ -14185,7 +14185,6 @@ With number of accesses/minutes in parentheses
 <li> 18:56 192.168.178.1</li>
 <li class='same'> 18:55 192.168.178.1</li>
 <li class='same'> 18:54 192.168.178.1</li>
-<li> 18:53 www.google.co.uk</li>
 </ul>
 
 <br>
@@ -14238,9 +14237,7 @@ With number of accesses/minutes in parentheses
 <li> 14:33 www.google.co.uk</li>
 <li> 14:09 chatgpt.com</li>
 <li class='same'> 14:05 chatgpt.com</li>
-<li> 14:01 www.google.co.uk</li>
-<li class='same'> 14:00 www.google.co.uk</li>
-<li class='same'> 13:57 www.google.co.uk</li>
+<li> 13:57 www.google.co.uk</li>
 <li> 13:57 maps.google.co.uk</li>
 <li> 13:57 duckduckgo.com</li>
 <li> 13:44 chatgpt.com</li>
