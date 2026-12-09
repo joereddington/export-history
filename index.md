@@ -68,24 +68,24 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (6000)</li>
-<li>mail.google.com (5076)</li>
+<ol><li>www.reddit.com (6001)</li>
+<li>mail.google.com (5078)</li>
 <li>duckduckgo.com (4283)</li>
 <li>www.google.com (4231)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
 <li>chatgpt.com (3058)</li>
-<li>www.linkedin.com (2522)</li>
+<li>www.linkedin.com (2524)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
 <li>login.microsoftonline.com (1812)</li>
-<li>calendar.google.com (1531)</li>
+<li>calendar.google.com (1532)</li>
 <li>www.facebook.com (1510)</li>
 <li>chat.openai.com (1393)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1053)</li>
+<li>gmail.com (1054)</li>
 <li>web.whatsapp.com (1012)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
@@ -108,7 +108,15 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 14:35 casper.cs.rhul.ac.uk</li>
+<ul><li> 15:25 www.reddit.com</li>
+<li> 15:24 calendar.google.com</li>
+<li> 15:23 www.linkedin.com</li>
+<li class='same'> 15:22 www.linkedin.com</li>
+<li> 15:22 mail.google.com</li>
+<li class='same'> 15:06 mail.google.com</li>
+<li> 15:06 gmail.com</li>
+<li> 15:02 casper.cs.rhul.ac.uk</li>
+<li class='same'> 14:35 casper.cs.rhul.ac.uk</li>
 <li> 14:34 localhost:8443</li>
 <li class='same'> 14:33 localhost:8443</li>
 <li> 14:33 casper.cs.rhul.ac.uk</li>
