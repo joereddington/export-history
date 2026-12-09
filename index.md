@@ -69,29 +69,29 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6000)</li>
-<li>mail.google.com (5077)</li>
-<li>duckduckgo.com (4280)</li>
+<li>mail.google.com (5076)</li>
+<li>duckduckgo.com (4281)</li>
 <li>www.google.com (4231)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
-<li>chatgpt.com (3054)</li>
+<li>chatgpt.com (3056)</li>
 <li>www.linkedin.com (2522)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
 <li>login.microsoftonline.com (1812)</li>
 <li>calendar.google.com (1531)</li>
 <li>www.facebook.com (1510)</li>
-<li>chat.openai.com (1390)</li>
+<li>chat.openai.com (1391)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1054)</li>
+<li>gmail.com (1053)</li>
 <li>web.whatsapp.com (1012)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (805)</li>
 <li>rhul-my.sharepoint.com (767)</li>
-<li>rhul.sharepoint.com (726)</li>
+<li>rhul.sharepoint.com (730)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
 <li>m365.cloud.microsoft (559)</li>
@@ -108,7 +108,19 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 12:26 generalssb-prod.ec.royalholloway.ac.uk</li>
+<ul><li> 12:46 rhul.sharepoint.com</li>
+<li> 12:45 chatgpt.com</li>
+<li class='same'> 12:44 chatgpt.com</li>
+<li> 12:44 chat.openai.com</li>
+<li> 12:43 rhul.sharepoint.com</li>
+<li> 12:42 www.royalholloway.ac.uk</li>
+<li> 12:42 duckduckgo.com</li>
+<li> 12:41 rhul.sharepoint.com</li>
+<li> 12:40 swedencentral1-mediap.svc.ms</li>
+<li> 12:40 rhul.sharepoint.com</li>
+<li> 12:34 dashboards.rhul.ac.uk</li>
+<li> 12:27 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li class='same'> 12:26 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 12:24 login.microsoftonline.com</li>
 <li> 12:24 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 12:24 eis-prod.ec.royalholloway.ac.uk</li>
@@ -123777,7 +123789,4 @@ With number of accesses/minutes in parentheses
 <li> 09:24 sellercentral.amazon.co.uk</li>
 <li> 09:24 mail.google.com</li>
 <li class='same'> 09:23 mail.google.com</li>
-<li> 09:23 jobs.royalholloway.ac.uk</li>
-<li> 09:23 mail.google.com</li>
-<li> 09:23 gmail.com</li>
 </ul>
