@@ -70,18 +70,18 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6000)</li>
 <li>mail.google.com (5076)</li>
-<li>duckduckgo.com (4281)</li>
+<li>duckduckgo.com (4283)</li>
 <li>www.google.com (4231)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
-<li>chatgpt.com (3056)</li>
+<li>chatgpt.com (3057)</li>
 <li>www.linkedin.com (2522)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
 <li>login.microsoftonline.com (1812)</li>
 <li>calendar.google.com (1531)</li>
 <li>www.facebook.com (1510)</li>
-<li>chat.openai.com (1391)</li>
+<li>chat.openai.com (1392)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
@@ -91,7 +91,7 @@ With number of accesses/minutes in parentheses
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (805)</li>
 <li>rhul-my.sharepoint.com (767)</li>
-<li>rhul.sharepoint.com (730)</li>
+<li>rhul.sharepoint.com (731)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
 <li>m365.cloud.microsoft (559)</li>
@@ -105,6 +105,22 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Wednesday, 09/12/26</H3>
+
+<br>
+
+<ul><li> 13:57 intranet.royalholloway.ac.uk</li>
+<li class='same'> 13:56 intranet.royalholloway.ac.uk</li>
+<li> 13:56 www.royalholloway.ac.uk</li>
+<li> 13:55 intranet.royalholloway.ac.uk</li>
+<li> 13:55 duckduckgo.com</li>
+<li> 13:55 intranet.royalholloway.ac.uk</li>
+<li class='same'> 13:54 intranet.royalholloway.ac.uk</li>
+<li> 13:54 www.royalholloway.ac.uk</li>
+<li> 13:54 duckduckgo.com</li>
+<li> 13:52 rhul.sharepoint.com</li>
+<li> 13:34 chatgpt.com</li>
+<li> 13:34 chat.openai.com</li>
+</ul>
 
 <br>
 
