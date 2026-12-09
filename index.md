@@ -78,7 +78,7 @@ With number of accesses/minutes in parentheses
 <li>chatgpt.com (3044)</li>
 <li>www.linkedin.com (2520)</li>
 <li>moodle.royalholloway.ac.uk (2155)</li>
-<li>login.microsoftonline.com (1807)</li>
+<li>login.microsoftonline.com (1808)</li>
 <li>calendar.google.com (1530)</li>
 <li>www.facebook.com (1510)</li>
 <li>chat.openai.com (1388)</li>
@@ -90,10 +90,10 @@ With number of accesses/minutes in parentheses
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (805)</li>
-<li>rhul-my.sharepoint.com (768)</li>
+<li>rhul-my.sharepoint.com (770)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (721)</li>
-<li>fritz.box (596)</li>
+<li>fritz.box (597)</li>
 <li>m365.cloud.microsoft (559)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (446)</li>
@@ -105,6 +105,19 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Wednesday, 09/12/26</H3>
+
+<br>
+
+<ul><li> 09:29 rhul-my.sharepoint.com</li>
+<li> 09:29 login.microsoftonline.com</li>
+<li> 09:29 device.login.microsoftonline.com</li>
+<li> 09:29 rhul-my.sharepoint.com</li>
+<li> 09:24 webtimetables.royalholloway.ac.uk</li>
+<li> 09:24 192.168.178.1</li>
+<li class='same'> 09:23 192.168.178.1</li>
+<li> 09:23 fritz.box</li>
+<li> 09:23 firefox-portal-detection.com</li>
+</ul>
 
 <br>
 
