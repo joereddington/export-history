@@ -68,29 +68,29 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5989)</li>
-<li>mail.google.com (5071)</li>
-<li>duckduckgo.com (4274)</li>
-<li>www.google.com (4236)</li>
+<ol><li>www.reddit.com (6000)</li>
+<li>mail.google.com (5066)</li>
+<li>duckduckgo.com (4276)</li>
+<li>www.google.com (4232)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3508)</li>
-<li>docs.google.com (3144)</li>
-<li>chatgpt.com (3050)</li>
-<li>www.linkedin.com (2518)</li>
+<li>outlook.office365.com (3499)</li>
+<li>docs.google.com (3141)</li>
+<li>chatgpt.com (3044)</li>
+<li>www.linkedin.com (2520)</li>
 <li>moodle.royalholloway.ac.uk (2155)</li>
 <li>login.microsoftonline.com (1807)</li>
-<li>calendar.google.com (1535)</li>
-<li>www.facebook.com (1512)</li>
-<li>chat.openai.com (1389)</li>
-<li>www.amazon.co.uk (1338)</li>
-<li>bsky.app (1233)</li>
+<li>calendar.google.com (1530)</li>
+<li>www.facebook.com (1510)</li>
+<li>chat.openai.com (1388)</li>
+<li>www.amazon.co.uk (1343)</li>
+<li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1052)</li>
-<li>web.whatsapp.com (1014)</li>
+<li>web.whatsapp.com (1012)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (807)</li>
-<li>rhul-my.sharepoint.com (769)</li>
+<li>mail.rhul.ac.uk (805)</li>
+<li>rhul-my.sharepoint.com (768)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (596)</li>
@@ -104,11 +104,72 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Wednesday, 09/12/26</H3>
+
+<br>
+
+<ul><li> 06:42 Local file</li>
+</ul>
+
 <H3>Tuesday, 08/12/26</H3>
 
 <br>
 
-<ul><li> 17:58 login.microsoftonline.com</li>
+<ul></ul>
+
+<br>
+
+<ul><li> 21:28 www.reddit.com</li>
+<li class='same'> 21:27 www.reddit.com</li>
+<li class='same'> 21:26 www.reddit.com</li>
+<li> 21:26 www.bcorporation.net</li>
+<li> 21:25 www.reddit.com</li>
+<li class='same'> 21:24 www.reddit.com</li>
+<li class='same'> 21:23 www.reddit.com</li>
+<li class='same'> 21:22 www.reddit.com</li>
+<li class='same'> 21:20 www.reddit.com</li>
+<li class='same'> 21:19 www.reddit.com</li>
+<li class='same'> 21:18 www.reddit.com</li>
+<li class='same'> 21:16 www.reddit.com</li>
+<li> 21:12 www.linkedin.com</li>
+<li class='same'> 21:11 www.linkedin.com</li>
+<li> 21:04 www.amazon.co.uk</li>
+<li class='same'> 21:03 www.amazon.co.uk</li>
+<li class='same'> 21:02 www.amazon.co.uk</li>
+<li class='same'> 21:01 www.amazon.co.uk</li>
+<li> 21:00 chatgpt.com</li>
+<li> 21:00 chat.openai.com</li>
+<li> 20:59 www.amazon.co.uk</li>
+<li> 20:56 www.royalholloway.ac.uk</li>
+<li class='same'> 20:55 www.royalholloway.ac.uk</li>
+<li> 20:54 intranet.royalholloway.ac.uk</li>
+<li class='same'> 20:52 intranet.royalholloway.ac.uk</li>
+<li> 20:51 www.royalholloway.ac.uk</li>
+<li> 20:51 duckduckgo.com</li>
+<li> 20:30 192.168.178.1</li>
+<li class='same'> 20:10 192.168.178.1</li>
+<li class='same'> 20:09 192.168.178.1</li>
+<li class='same'> 20:05 192.168.178.1</li>
+<li> 20:05 goodreads.com</li>
+<li> 20:01 doc-0s-34-sheets.googleusercontent.com</li>
+<li> 20:00 docs.google.com</li>
+</ul>
+
+<br>
+
+<ul><li> 18:27 calendar.google.com</li>
+<li> 18:27 mail.google.com</li>
+<li class='same'> 18:26 mail.google.com</li>
+<li> 18:26 gmail.com</li>
+<li> 18:23 192.168.178.1</li>
+<li> 18:19 myview.rhul.zellis.com</li>
+<li> 18:19 dashboards.rhul.ac.uk</li>
+<li class='same'> 18:18 dashboards.rhul.ac.uk</li>
+<li> 18:12 webtimetables.royalholloway.ac.uk</li>
+<li> 18:08 duckduckgo.com</li>
+<li> 18:01 192.168.178.1</li>
+<li> 17:58 login.microsoftonline.com</li>
+<li> 17:58 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 17:58 eis-prod.ec.royalholloway.ac.uk</li>
 <li> 17:58 login.microsoftonline.com</li>
 <li> 17:58 generalssb-prod.ec.royalholloway.ac.uk</li>
@@ -14112,8 +14173,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 10:51 chatgpt.com</li>
 <li class='same'> 10:46 chatgpt.com</li>
 <li> 10:45 calendar.google.com</li>
-<li> 10:45 www.google.com</li>
-<li> 10:45 calendar.google.com</li>
 <li> 10:42 chatgpt.com</li>
 <li class='same'> 10:41 chatgpt.com</li>
 <li> 10:41 login.microsoftonline.com</li>
@@ -14125,10 +14184,7 @@ With number of accesses/minutes in parentheses
 <li class='same'> 10:32 chatgpt.com</li>
 <li class='same'> 10:31 chatgpt.com</li>
 <li> 10:29 calendar.google.com</li>
-<li> 10:29 www.google.com</li>
-<li> 10:29 calendar.google.com</li>
 <li> 10:29 chatgpt.com</li>
-<li class='same'> 10:27 chatgpt.com</li>
 <li class='same'> 10:26 chatgpt.com</li>
 <li class='same'> 10:23 chatgpt.com</li>
 <li> 10:23 learningonscreen.ac.uk</li>
@@ -14146,7 +14202,6 @@ With number of accesses/minutes in parentheses
 <li> 10:22 login.learningonscreen.ac.uk</li>
 <li> 10:22 learningonscreen.ac.uk</li>
 <li> 10:21 chatgpt.com</li>
-<li class='same'> 10:18 chatgpt.com</li>
 <li class='same'> 10:17 chatgpt.com</li>
 <li class='same'> 10:16 chatgpt.com</li>
 <li class='same'> 10:13 chatgpt.com</li>
@@ -123646,85 +123701,4 @@ With number of accesses/minutes in parentheses
 <li> 09:06 outlook.office365.com</li>
 <li class='same'> 09:05 outlook.office365.com</li>
 <li> 09:04 jobs.royalholloway.ac.uk</li>
-<li> 09:04 outlook.office365.com</li>
-<li> 09:04 jobs.royalholloway.ac.uk</li>
-<li class='same'> 09:03 jobs.royalholloway.ac.uk</li>
-<li> 09:03 outlook.office365.com</li>
-<li> 09:02 calendar.google.com</li>
-<li> 09:01 web.whatsapp.com</li>
-<li> 09:01 calendar.google.com</li>
-<li class='same'> 09:00 calendar.google.com</li>
-<li> 09:00 bsky.app</li>
-<li> 08:57 safeguardingdigital.co.uk</li>
-<li> 08:53 outlook.office365.com</li>
-<li> 08:53 studio.youtube.com</li>
-</ul>
-
-<br>
-
-<ul><li> 07:31 outlook.office365.com</li>
-<li> 07:30 rhul-my.sharepoint.com</li>
-<li> 07:29 outlook.office365.com</li>
-<li> 07:28 Local file</li>
-<li> 07:27 0.0.0.0:8000</li>
-<li> 07:27 Local file</li>
-<li> 07:21 outlook.office365.com</li>
-<li> 07:21 mail.rhul.ac.uk</li>
-<li> 07:20 studio.youtube.com</li>
-<li> 07:20 <a href="https://www.youtube.com/upload"></a></li>
-<li> 07:20 studio.youtube.com</li>
-<li> 07:20 <a href="https://www.youtube.com/signin?action_handle_signin=true&amp;authuser=0&amp;next=https%3A%2F%2Fwww.youtube.com%2F&amp;feature=masthead_switcher&amp;skip_identity_prompt=true"></a></li>
-<li> 07:20 <a href="https://www.youtube.com/">(176) YouTube</a></li>
-<li> 07:20 docs.google.com</li>
-<li> 07:18 www.crainsnewyork.com</li>
-<li> 07:18 docs.google.com</li>
-<li> 07:16 script.google.com</li>
-<li class='same'> 07:15 script.google.com</li>
-<li> 07:13 docs.google.com</li>
-<li> 07:10 chatgpt.com</li>
-<li class='same'> 07:09 chatgpt.com</li>
-<li> 07:09 chat.openai.com</li>
-<li> 07:09 script.google.com</li>
-<li> 07:09 docs.google.com</li>
-<li> 07:09 outlook.office365.com</li>
-<li class='same'> 07:08 outlook.office365.com</li>
-<li class='same'> 07:07 outlook.office365.com</li>
-<li> 07:07 mail.rhul.ac.uk</li>
-<li> 07:07 mail.google.com</li>
-<li class='same'> 06:57 mail.google.com</li>
-<li> 06:55 calendar.google.com</li>
-<li> 06:54 www.facebook.com</li>
-<li class='same'> 06:53 www.facebook.com</li>
-<li> 06:49 mail.google.com</li>
-<li> 06:33 chatgpt.com</li>
-<li class='same'> 06:32 chatgpt.com</li>
-<li> 06:32 chat.openai.com</li>
-<li> 06:25 bsky.app</li>
-<li> 06:25 mail.google.com</li>
-<li> 06:23 <a href="https://en.wikipedia.org/wiki/One-time_pad">One-time pad - Wikipedia</a></li>
-<li> 06:23 www.google.com</li>
-<li> 06:19 web.whatsapp.com</li>
-<li> 06:05 chatgpt.com</li>
-<li> 06:04 mail.google.com</li>
-<li class='same'> 06:03 mail.google.com</li>
-</ul>
-
-<H3>Tuesday, 17/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 19:49 us06web.zoom.us</li>
-<li class='same'> 19:44 us06web.zoom.us</li>
-<li> 19:44 www.google.com</li>
-<li> 19:44 us06web.zoom.us</li>
-<li> 19:44 mail.google.com</li>
-<li> 19:44 gmail.com</li>
-<li> 19:41 <a href="https://www.youtube.com/watch?v=r_ID0vF3Znw">It Must Be Christmas Time - YouTube</a></li>
-<li> 19:37 <a href="https://www.youtube.com/watch?v=RAKPL8387qQ">Dig Diggedy Dig - YouTube</a></li>
-<li> 19:33 <a href="https://www.youtube.com/watch?v=Cii7-jUJ_GM">The Nice List - YouTube</a></li>
-<li> 19:30 <a href="https://www.youtube.com/watch?v=is3TcTzkc18">I Believe It Could - YouTube</a></li>
 </ul>
