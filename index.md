@@ -69,23 +69,23 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6002)</li>
-<li>mail.google.com (5078)</li>
+<li>mail.google.com (5079)</li>
 <li>duckduckgo.com (4286)</li>
-<li>www.google.com (4231)</li>
+<li>www.google.com (4232)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
 <li>chatgpt.com (3059)</li>
 <li>www.linkedin.com (2524)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
-<li>login.microsoftonline.com (1812)</li>
+<li>login.microsoftonline.com (1814)</li>
 <li>calendar.google.com (1533)</li>
 <li>www.facebook.com (1510)</li>
 <li>chat.openai.com (1394)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1054)</li>
+<li>gmail.com (1055)</li>
 <li>web.whatsapp.com (1012)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
@@ -105,6 +105,39 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Wednesday, 09/12/26</H3>
+
+<br>
+
+<ul><li> 18:56 learningonscreen.ac.uk</li>
+<li class='same'> 18:55 learningonscreen.ac.uk</li>
+<li class='same'> 18:54 learningonscreen.ac.uk</li>
+<li> 18:54 login.learningonscreen.ac.uk</li>
+<li> 18:54 connect.openathens.net</li>
+<li> 18:54 auth.learningonscreen.ac.uk</li>
+<li> 18:54 login.openathens.net</li>
+<li> 18:54 login.microsoftonline.com</li>
+<li> 18:54 login.openathens.net</li>
+<li> 18:54 login.microsoftonline.com</li>
+<li> 18:54 device.login.microsoftonline.com</li>
+<li> 18:54 connect.openathens.net</li>
+<li> 18:54 auth.learningonscreen.ac.uk</li>
+<li> 18:54 connect.openathens.net</li>
+<li> 18:54 login.learningonscreen.ac.uk</li>
+<li> 18:54 learningonscreen.ac.uk</li>
+<li> 18:54 auth.learningonscreen.ac.uk</li>
+<li> 18:54 learningonscreen.ac.uk</li>
+<li> 18:54 auth.learningonscreen.ac.uk</li>
+<li> 18:54 learningonscreen.ac.uk</li>
+<li> 18:52 www.oralb.co.uk</li>
+<li> 18:52 shop.oralb.co.uk</li>
+<li> 18:52 www.google.com</li>
+<li> 18:52 parcel-api.versand-status.de</li>
+<li> 18:52 mail.google.com</li>
+<li> 18:52 gmail.com</li>
+<li> 18:52 gmail.om</li>
+<li> 18:52 192.168.178.1</li>
+<li class='same'> 18:51 192.168.178.1</li>
+</ul>
 
 <br>
 
