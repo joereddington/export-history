@@ -69,28 +69,28 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6000)</li>
-<li>mail.google.com (5066)</li>
-<li>duckduckgo.com (4276)</li>
+<li>mail.google.com (5072)</li>
+<li>duckduckgo.com (4278)</li>
 <li>www.google.com (4232)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3499)</li>
+<li>outlook.office365.com (3497)</li>
 <li>docs.google.com (3141)</li>
-<li>chatgpt.com (3044)</li>
+<li>chatgpt.com (3047)</li>
 <li>www.linkedin.com (2520)</li>
-<li>moodle.royalholloway.ac.uk (2155)</li>
+<li>moodle.royalholloway.ac.uk (2154)</li>
 <li>login.microsoftonline.com (1808)</li>
 <li>calendar.google.com (1530)</li>
 <li>www.facebook.com (1510)</li>
-<li>chat.openai.com (1388)</li>
+<li>chat.openai.com (1389)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1052)</li>
+<li>gmail.com (1053)</li>
 <li>web.whatsapp.com (1012)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (805)</li>
-<li>rhul-my.sharepoint.com (770)</li>
+<li>rhul-my.sharepoint.com (768)</li>
 <li>rhul.sharepoint.com (726)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
@@ -108,7 +108,31 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:29 rhul-my.sharepoint.com</li>
+<ul><li> 09:49 mail.google.com</li>
+<li class='same'> 09:48 mail.google.com</li>
+<li> 09:48 chatgpt.com</li>
+<li class='same'> 09:47 chatgpt.com</li>
+<li> 09:46 mail.google.com</li>
+<li> 09:44 mail-attachment.googleusercontent.com</li>
+<li> 09:44 mail.google.com</li>
+<li> 09:44 mail-attachment.googleusercontent.com</li>
+<li> 09:44 mail.google.com</li>
+<li class='same'> 09:43 mail.google.com</li>
+<li> 09:43 gmail.com</li>
+<li> 09:43 drive.usercontent.google.com</li>
+<li> 09:43 drive.google.com</li>
+<li> 09:41 app.accesscard.online</li>
+<li> 09:37 chatgpt.com</li>
+<li> 09:37 chat.openai.com</li>
+<li> 09:37 app.accesscard.online</li>
+<li class='same'> 09:36 app.accesscard.online</li>
+<li> 09:36 disabilitydays.com</li>
+<li> 09:36 app.accesscard.online</li>
+<li> 09:36 duckduckgo.com</li>
+<li> 09:35 www.nimbusdisability.com</li>
+<li class='same'> 09:34 www.nimbusdisability.com</li>
+<li> 09:34 duckduckgo.com</li>
+<li> 09:29 rhul-my.sharepoint.com</li>
 <li> 09:29 login.microsoftonline.com</li>
 <li> 09:29 device.login.microsoftonline.com</li>
 <li> 09:29 rhul-my.sharepoint.com</li>
@@ -14152,7 +14176,6 @@ With number of accesses/minutes in parentheses
 <li> 14:01 www.google.co.uk</li>
 <li class='same'> 14:00 www.google.co.uk</li>
 <li class='same'> 13:59 www.google.co.uk</li>
-<li class='same'> 13:58 www.google.co.uk</li>
 <li class='same'> 13:57 www.google.co.uk</li>
 <li> 13:57 maps.google.co.uk</li>
 <li> 13:57 duckduckgo.com</li>
@@ -123712,10 +123735,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 09:11 outlook.office365.com</li>
 <li class='same'> 09:09 outlook.office365.com</li>
 <li> 09:09 rhul-my.sharepoint.com</li>
-<li class='same'> 09:08 rhul-my.sharepoint.com</li>
-<li> 09:06 moodle.royalholloway.ac.uk</li>
-<li> 09:06 rhul-my.sharepoint.com</li>
-<li> 09:06 outlook.office365.com</li>
-<li class='same'> 09:05 outlook.office365.com</li>
-<li> 09:04 jobs.royalholloway.ac.uk</li>
 </ul>
