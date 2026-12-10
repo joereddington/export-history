@@ -68,15 +68,15 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (6009)</li>
-<li>mail.google.com (5076)</li>
+<ol><li>www.reddit.com (6006)</li>
+<li>mail.google.com (5066)</li>
 <li>duckduckgo.com (4289)</li>
-<li>www.google.com (4226)</li>
+<li>www.google.com (4220)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
-<li>docs.google.com (3139)</li>
+<li>docs.google.com (3135)</li>
 <li>chatgpt.com (3057)</li>
-<li>www.linkedin.com (2528)</li>
+<li>www.linkedin.com (2530)</li>
 <li>moodle.royalholloway.ac.uk (2160)</li>
 <li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1532)</li>
@@ -85,13 +85,13 @@ With number of accesses/minutes in parentheses
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1054)</li>
-<li>web.whatsapp.com (1012)</li>
+<li>gmail.com (1050)</li>
+<li>web.whatsapp.com (1011)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (805)</li>
 <li>rhul-my.sharepoint.com (767)</li>
-<li>rhul.sharepoint.com (731)</li>
+<li>rhul.sharepoint.com (732)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
 <li>m365.cloud.microsoft (562)</li>
@@ -108,7 +108,14 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 12:51 casper.cs.rhul.ac.uk</li>
+<ul><li> 13:24 rhul.sharepoint.com</li>
+<li> 13:24 www.linkedin.com</li>
+<li class='same'> 13:23 www.linkedin.com</li>
+<li> 13:23 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:13 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:01 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:00 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:51 casper.cs.rhul.ac.uk</li>
 <li class='same'> 12:46 casper.cs.rhul.ac.uk</li>
 <li class='same'> 12:45 casper.cs.rhul.ac.uk</li>
 <li class='same'> 12:44 casper.cs.rhul.ac.uk</li>
@@ -123850,85 +123857,4 @@ With number of accesses/minutes in parentheses
 <li> 11:07 www.access.service.gov.uk</li>
 <li> 11:07 www.tax.service.gov.uk</li>
 <li> 11:06 www.access.service.gov.uk</li>
-<li> 11:06 www.tax.service.gov.uk</li>
-<li> 11:06 www.access.service.gov.uk</li>
-<li> 11:06 www.tax.service.gov.uk</li>
-<li> 11:06 www.access.service.gov.uk</li>
-<li> 11:06 www.tax.service.gov.uk</li>
-<li> 10:57 kdpreports.amazon.com</li>
-<li> 10:55 docs.google.com</li>
-<li> 10:54 www.reddit.com</li>
-<li class='same'> 10:52 www.reddit.com</li>
-<li class='same'> 10:51 www.reddit.com</li>
-<li> 10:51 www.google.com</li>
-<li> 10:51 account.kdp.amazon.com</li>
-<li> 10:50 www.amazon.com</li>
-<li> 10:49 kdpreports.amazon.com</li>
-<li> 10:48 www.google.com</li>
-<li> 10:46 kdpreports.amazon.com</li>
-<li> 10:46 kdp.amazon.com</li>
-<li> 10:46 www.tax.service.gov.uk</li>
-<li class='same'> 10:45 www.tax.service.gov.uk</li>
-<li class='same'> 10:44 www.tax.service.gov.uk</li>
-<li class='same'> 10:43 www.tax.service.gov.uk</li>
-<li> 10:42 mail.google.com</li>
-<li class='same'> 10:41 mail.google.com</li>
-<li> 10:41 gmail.com</li>
-<li> 10:40 mail.google.com</li>
-<li class='same'> 10:39 mail.google.com</li>
-<li class='same'> 10:38 mail.google.com</li>
-<li class='same'> 10:37 mail.google.com</li>
-<li> 10:37 gmail.com</li>
-<li> 10:37 www.tax.service.gov.uk</li>
-<li class='same'> 10:36 www.tax.service.gov.uk</li>
-<li> 10:34 myview.rhul.zellis.com</li>
-<li class='same'> 10:33 myview.rhul.zellis.com</li>
-<li> 10:33 www.tax.service.gov.uk</li>
-<li> 10:32 www.moneysavingexpert.com</li>
-<li> 10:32 www.google.com</li>
-<li> 10:30 www.tax.service.gov.uk</li>
-<li class='same'> 10:29 www.tax.service.gov.uk</li>
-<li> 10:28 docs.google.com</li>
-<li> 10:28 drive.google.com</li>
-<li> 10:28 www.gov.uk</li>
-<li> 10:28 www.google.com</li>
-<li> 10:27 www.tax.service.gov.uk</li>
-<li class='same'> 10:26 www.tax.service.gov.uk</li>
-<li> 10:16 www.gov.uk</li>
-<li> 10:14 www.tax.service.gov.uk</li>
-<li> 10:13 www.gov.uk</li>
-<li> 10:13 www.google.com</li>
-<li> 10:13 subscriptions.hmrc.gov.uk</li>
-<li> 10:13 www.tax.service.gov.uk</li>
-<li> 10:12 docs.google.com</li>
-<li> 10:11 drive.google.com</li>
-<li> 10:11 docs.google.com</li>
-<li> 10:11 mail.google.com</li>
-<li class='same'> 10:10 mail.google.com</li>
-<li> 10:10 gmail.com</li>
-<li> 10:09 www.gov.uk</li>
-<li> 10:09 www.tax.service.gov.uk</li>
-<li class='same'> 10:08 www.tax.service.gov.uk</li>
-<li class='same'> 10:07 www.tax.service.gov.uk</li>
-<li class='same'> 10:06 www.tax.service.gov.uk</li>
-<li> 10:04 drive.google.com</li>
-<li> 10:01 www.evernote.com</li>
-<li> 10:01 www.tax.service.gov.uk</li>
-<li class='same'> 10:00 www.tax.service.gov.uk</li>
-<li> 09:59 www.gov.uk</li>
-<li> 09:59 sellercentral.amazon.co.uk</li>
-<li> 09:58 mail.google.com</li>
-<li> 09:58 gmail.com</li>
-<li> 09:58 www.tax.service.gov.uk</li>
-<li class='same'> 09:57 www.tax.service.gov.uk</li>
-<li class='same'> 09:56 www.tax.service.gov.uk</li>
-<li> 09:52 web.whatsapp.com</li>
-<li> 09:52 www.gov.uk</li>
-<li> 09:52 www.google.com</li>
-<li> 09:48 www.tax.service.gov.uk</li>
-<li class='same'> 09:47 www.tax.service.gov.uk</li>
-<li class='same'> 09:46 www.tax.service.gov.uk</li>
-<li> 09:45 www.access.service.gov.uk</li>
-<li> 09:45 www.tax.service.gov.uk</li>
-<li> 09:45 mail.google.com</li>
 </ul>
