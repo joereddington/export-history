@@ -69,18 +69,18 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6006)</li>
-<li>mail.google.com (5066)</li>
+<li>mail.google.com (5065)</li>
 <li>duckduckgo.com (4293)</li>
 <li>www.google.com (4219)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3492)</li>
-<li>docs.google.com (3135)</li>
+<li>outlook.office365.com (3490)</li>
+<li>docs.google.com (3133)</li>
 <li>chatgpt.com (3059)</li>
 <li>www.linkedin.com (2530)</li>
 <li>moodle.royalholloway.ac.uk (2160)</li>
 <li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1532)</li>
-<li>www.facebook.com (1525)</li>
+<li>www.facebook.com (1526)</li>
 <li>chat.openai.com (1395)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
@@ -89,7 +89,7 @@ With number of accesses/minutes in parentheses
 <li>web.whatsapp.com (1011)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
-<li>mail.rhul.ac.uk (805)</li>
+<li>mail.rhul.ac.uk (804)</li>
 <li>rhul-my.sharepoint.com (767)</li>
 <li>rhul.sharepoint.com (732)</li>
 <li>forms.office.com (721)</li>
@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 14:29 www.facebook.com</li>
+<ul><li> 14:30 www.facebook.com</li>
+<li class='same'> 14:29 www.facebook.com</li>
 <li class='same'> 14:28 www.facebook.com</li>
 <li class='same'> 14:27 www.facebook.com</li>
 <li class='same'> 14:26 www.facebook.com</li>
@@ -123887,10 +123888,4 @@ With number of accesses/minutes in parentheses
 <li> 11:26 experience.elluciancloud.ie</li>
 <li> 11:26 eee-api-eu-west-1.10005.elluciancloud.ie</li>
 <li> 11:26 experience.elluciancloud.ie</li>
-<li> 11:21 outlook.office365.com</li>
-<li class='same'> 11:18 outlook.office365.com</li>
-<li> 11:18 mail.rhul.ac.uk</li>
-<li> 11:17 mail.google.com</li>
-<li> 11:16 docs.google.com</li>
-<li class='same'> 11:15 docs.google.com</li>
 </ul>
