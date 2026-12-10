@@ -70,7 +70,7 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6002)</li>
 <li>mail.google.com (5079)</li>
-<li>duckduckgo.com (4286)</li>
+<li>duckduckgo.com (4287)</li>
 <li>www.google.com (4232)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
@@ -108,7 +108,15 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 06:50 casper.cs.rhul.ac.uk</li>
+<ul><li> 07:26 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 07:05 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 07:03 webtimetables.royalholloway.ac.uk</li>
+<li> 07:03 192.168.178.1</li>
+<li> 07:03 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 07:02 webtimetables.royalholloway.ac.uk</li>
+<li> 07:01 www.royalholloway.ac.uk</li>
+<li> 07:01 duckduckgo.com</li>
+<li> 06:50 casper.cs.rhul.ac.uk</li>
 <li class='same'> 06:46 casper.cs.rhul.ac.uk</li>
 <li> 06:41 192.168.178.1</li>
 <li class='same'> 06:40 192.168.178.1</li>
