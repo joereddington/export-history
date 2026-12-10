@@ -69,13 +69,13 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6006)</li>
-<li>mail.google.com (5065)</li>
+<li>mail.google.com (5059)</li>
 <li>duckduckgo.com (4293)</li>
 <li>www.google.com (4219)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3483)</li>
+<li>outlook.office365.com (3480)</li>
 <li>docs.google.com (3133)</li>
-<li>chatgpt.com (3060)</li>
+<li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2529)</li>
 <li>moodle.royalholloway.ac.uk (2168)</li>
 <li>login.microsoftonline.com (1818)</li>
@@ -108,7 +108,9 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:39 bilkochal.github.io</li>
+<ul><li> 16:57 chatgpt.com</li>
+<li> 16:57 192.168.178.1</li>
+<li> 16:39 bilkochal.github.io</li>
 <li> 16:32 learningonscreen.ac.uk</li>
 <li class='same'> 16:31 learningonscreen.ac.uk</li>
 <li> 16:31 auth.learningonscreen.ac.uk</li>
@@ -123879,14 +123881,4 @@ With number of accesses/minutes in parentheses
 <li> 12:59 mail.google.com</li>
 <li class='same'> 12:56 mail.google.com</li>
 <li> 12:52 www.linkedin.com</li>
-<li> 12:52 andsoshethinks.co.uk</li>
-<li> 12:52 mail.google.com</li>
-<li> 12:52 outlook.office365.com</li>
-<li class='same'> 12:51 outlook.office365.com</li>
-<li> 12:51 mail.google.com</li>
-<li class='same'> 12:46 mail.google.com</li>
-<li class='same'> 12:45 mail.google.com</li>
-<li> 12:45 outlook.office365.com</li>
-<li> 12:44 mail.google.com</li>
-<li class='same'> 12:36 mail.google.com</li>
 </ul>
