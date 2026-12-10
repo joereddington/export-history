@@ -73,7 +73,7 @@ With number of accesses/minutes in parentheses
 <li>duckduckgo.com (4293)</li>
 <li>www.google.com (4219)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3489)</li>
+<li>outlook.office365.com (3486)</li>
 <li>docs.google.com (3133)</li>
 <li>chatgpt.com (3059)</li>
 <li>www.linkedin.com (2531)</li>
@@ -86,7 +86,7 @@ With number of accesses/minutes in parentheses
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1050)</li>
-<li>web.whatsapp.com (1011)</li>
+<li>web.whatsapp.com (1010)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (804)</li>
@@ -123892,11 +123892,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 12:10 moodle.royalholloway.ac.uk</li>
 <li> 12:06 rhul-my.sharepoint.com</li>
 <li> 12:05 dashboards.rhul.ac.uk</li>
-<li> 12:03 outlook.office365.com</li>
-<li> 12:01 web.whatsapp.com</li>
-<li> 12:01 outlook.office365.com</li>
-<li> 11:51 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 11:51 dashboards.rhul.ac.uk</li>
-<li class='same'> 11:50 dashboards.rhul.ac.uk</li>
-<li> 11:49 outlook.office365.com</li>
 </ul>
