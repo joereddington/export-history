@@ -75,14 +75,14 @@ With number of accesses/minutes in parentheses
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3486)</li>
 <li>docs.google.com (3133)</li>
-<li>chatgpt.com (3059)</li>
+<li>chatgpt.com (3060)</li>
 <li>www.linkedin.com (2531)</li>
-<li>moodle.royalholloway.ac.uk (2171)</li>
+<li>moodle.royalholloway.ac.uk (2170)</li>
 <li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1532)</li>
 <li>www.facebook.com (1526)</li>
-<li>chat.openai.com (1395)</li>
-<li>www.amazon.co.uk (1343)</li>
+<li>chat.openai.com (1396)</li>
+<li>www.amazon.co.uk (1344)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
 <li>gmail.com (1050)</li>
@@ -90,7 +90,7 @@ With number of accesses/minutes in parentheses
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (804)</li>
-<li>rhul-my.sharepoint.com (766)</li>
+<li>rhul-my.sharepoint.com (765)</li>
 <li>rhul.sharepoint.com (732)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
@@ -105,6 +105,15 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Thursday, 10/12/26</H3>
+
+<br>
+
+<ul><li> 16:16 192.168.178.1</li>
+<li> 16:15 chatgpt.com</li>
+<li> 16:15 chat.openai.com</li>
+<li> 16:00 www.amazon.co.uk</li>
+<li> 16:00 watch.amazon.co.uk</li>
+</ul>
 
 <br>
 
@@ -123889,7 +123898,4 @@ With number of accesses/minutes in parentheses
 <li> 12:17 outlook.office365.com</li>
 <li class='same'> 12:11 outlook.office365.com</li>
 <li> 12:11 moodle.royalholloway.ac.uk</li>
-<li class='same'> 12:10 moodle.royalholloway.ac.uk</li>
-<li> 12:06 rhul-my.sharepoint.com</li>
-<li> 12:05 dashboards.rhul.ac.uk</li>
 </ul>
