@@ -68,18 +68,18 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (6005)</li>
+<ol><li>www.reddit.com (6009)</li>
 <li>mail.google.com (5077)</li>
 <li>duckduckgo.com (4287)</li>
-<li>www.google.com (4232)</li>
+<li>www.google.com (4228)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
-<li>chatgpt.com (3059)</li>
+<li>chatgpt.com (3057)</li>
 <li>www.linkedin.com (2527)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
 <li>login.microsoftonline.com (1817)</li>
-<li>calendar.google.com (1533)</li>
+<li>calendar.google.com (1532)</li>
 <li>www.facebook.com (1510)</li>
 <li>chat.openai.com (1394)</li>
 <li>www.amazon.co.uk (1343)</li>
@@ -108,7 +108,12 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 07:58 www.reddit.com</li>
+<ul><li> 08:07 <a href="https://www.bbc.co.uk/news/articles/c9n70pm77246o"></a></li>
+<li> 08:06 www.reddit.com</li>
+<li class='same'> 08:02 www.reddit.com</li>
+<li class='same'> 08:01 www.reddit.com</li>
+<li class='same'> 08:00 www.reddit.com</li>
+<li class='same'> 07:58 www.reddit.com</li>
 <li class='same'> 07:57 www.reddit.com</li>
 <li class='same'> 07:55 www.reddit.com</li>
 <li> 07:47 www.linkedin.com</li>
@@ -14168,8 +14173,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 10:37 webtimetables.royalholloway.ac.uk</li>
 <li class='same'> 10:36 webtimetables.royalholloway.ac.uk</li>
 <li> 10:34 calendar.google.com</li>
-<li> 10:34 www.google.com</li>
-<li> 10:34 calendar.google.com</li>
 <li> 10:34 mail.google.com</li>
 <li> 10:34 calendar.google.com</li>
 <li> 10:34 mail.google.com</li>
@@ -14183,14 +14186,12 @@ With number of accesses/minutes in parentheses
 <li> 10:30 chatgpt.com</li>
 <li> 10:30 www.qiq.support</li>
 <li class='same'> 10:29 www.qiq.support</li>
-<li> 10:29 www.google.com</li>
 <li> 10:29 mail.google.com</li>
 <li> 10:29 chatgpt.com</li>
 <li> 10:28 find-and-update.company-information.service.gov.uk</li>
 <li> 10:28 identity.company-information.service.gov.uk</li>
 <li> 10:28 find-and-update.company-information.service.gov.uk</li>
 <li> 10:28 www.gov.uk</li>
-<li> 10:28 www.google.com</li>
 <li> 10:27 mail.google.com</li>
 <li> 10:26 calendar.google.com</li>
 <li> 10:26 ewf.companieshouse.gov.uk</li>
@@ -14211,7 +14212,6 @@ With number of accesses/minutes in parentheses
 <li> 10:18 chatgpt.com</li>
 <li> 10:17 Local file</li>
 <li class='same'> 10:16 Local file</li>
-<li> 10:16 chatgpt.com</li>
 <li> 10:16 ewf.companieshouse.gov.uk</li>
 <li class='same'> 10:15 ewf.companieshouse.gov.uk</li>
 <li> 10:15 mail.google.com</li>
@@ -14220,7 +14220,6 @@ With number of accesses/minutes in parentheses
 <li> 10:13 ewf.companieshouse.gov.uk</li>
 <li> 10:12 mail.google.com</li>
 <li> 10:12 Local file</li>
-<li> 10:12 chatgpt.com</li>
 <li> 10:11 mail.google.com</li>
 <li> 10:11 oidc.account.gov.uk</li>
 <li> 10:11 identity.company-information.service.gov.uk</li>
@@ -123922,9 +123921,4 @@ With number of accesses/minutes in parentheses
 <li> 09:29 chat.openai.com</li>
 <li> 09:28 docs.google.com</li>
 <li class='same'> 09:26 docs.google.com</li>
-<li> 09:25 drive.google.com</li>
-<li> 09:25 www.gov.uk</li>
-<li class='same'> 09:24 www.gov.uk</li>
-<li> 09:24 www.google.com</li>
-<li> 09:24 sellercentral.amazon.co.uk</li>
 </ul>
