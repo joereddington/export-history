@@ -68,17 +68,17 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (6002)</li>
-<li>mail.google.com (5079)</li>
+<ol><li>www.reddit.com (6005)</li>
+<li>mail.google.com (5077)</li>
 <li>duckduckgo.com (4287)</li>
 <li>www.google.com (4232)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3141)</li>
 <li>chatgpt.com (3059)</li>
-<li>www.linkedin.com (2524)</li>
+<li>www.linkedin.com (2527)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
-<li>login.microsoftonline.com (1814)</li>
+<li>login.microsoftonline.com (1817)</li>
 <li>calendar.google.com (1533)</li>
 <li>www.facebook.com (1510)</li>
 <li>chat.openai.com (1394)</li>
@@ -94,7 +94,7 @@ With number of accesses/minutes in parentheses
 <li>rhul.sharepoint.com (731)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
-<li>m365.cloud.microsoft (559)</li>
+<li>m365.cloud.microsoft (562)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (446)</li>
 <li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (427)</li>
@@ -108,7 +108,27 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 07:26 webtimetables.royalholloway.ac.uk</li>
+<ul><li> 07:58 www.reddit.com</li>
+<li class='same'> 07:57 www.reddit.com</li>
+<li class='same'> 07:55 www.reddit.com</li>
+<li> 07:47 www.linkedin.com</li>
+<li class='same'> 07:46 www.linkedin.com</li>
+<li class='same'> 07:45 www.linkedin.com</li>
+<li> 07:40 copilot.cloud.microsoft</li>
+<li> 07:40 www.office.com</li>
+<li> 07:40 m365.cloud.microsoft</li>
+<li> 07:40 copilot.cloud.microsoft</li>
+<li class='same'> 07:39 copilot.cloud.microsoft</li>
+<li> 07:39 login.microsoftonline.com</li>
+<li> 07:39 device.login.microsoftonline.com</li>
+<li> 07:39 m365.cloud.microsoft</li>
+<li> 07:39 login.microsoftonline.com</li>
+<li> 07:39 copilot.cloud.microsoft</li>
+<li> 07:39 m365.cloud.microsoft</li>
+<li> 07:39 login.microsoftonline.com</li>
+<li> 07:39 device.login.microsoftonline.com</li>
+<li> 07:39 www.office.com</li>
+<li> 07:26 webtimetables.royalholloway.ac.uk</li>
 <li class='same'> 07:05 webtimetables.royalholloway.ac.uk</li>
 <li class='same'> 07:03 webtimetables.royalholloway.ac.uk</li>
 <li> 07:03 192.168.178.1</li>
@@ -14227,7 +14247,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 09:50 webtimetables.royalholloway.ac.uk</li>
 <li> 09:50 dl.allaboutbirds.org</li>
 <li> 09:50 t.lt02.net</li>
-<li> 09:50 e-link.guns.com</li>
 <li> 09:49 moodle.royalholloway.ac.uk</li>
 <li class='same'> 09:48 moodle.royalholloway.ac.uk</li>
 <li> 09:48 www.merriam-webster.com</li>
@@ -14241,7 +14260,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 09:44 rh.firstparking.co.uk</li>
 <li class='same'> 09:43 rh.firstparking.co.uk</li>
 <li class='same'> 09:42 rh.firstparking.co.uk</li>
-<li> 09:42 eur03.safelinks.protection.outlook.com</li>
 <li> 09:36 gitlab.cim.rhul.ac.uk</li>
 <li> 09:35 calendar.google.com</li>
 <li> 09:35 fast.com</li>
@@ -123909,6 +123927,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 09:24 www.gov.uk</li>
 <li> 09:24 www.google.com</li>
 <li> 09:24 sellercentral.amazon.co.uk</li>
-<li> 09:24 mail.google.com</li>
-<li class='same'> 09:23 mail.google.com</li>
 </ul>
