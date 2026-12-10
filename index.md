@@ -73,19 +73,19 @@ With number of accesses/minutes in parentheses
 <li>duckduckgo.com (4293)</li>
 <li>www.google.com (4219)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3486)</li>
+<li>outlook.office365.com (3483)</li>
 <li>docs.google.com (3133)</li>
 <li>chatgpt.com (3060)</li>
-<li>www.linkedin.com (2531)</li>
-<li>moodle.royalholloway.ac.uk (2170)</li>
+<li>www.linkedin.com (2529)</li>
+<li>moodle.royalholloway.ac.uk (2168)</li>
 <li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1532)</li>
 <li>www.facebook.com (1526)</li>
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1344)</li>
-<li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1050)</li>
+<li>bsky.app (1229)</li>
+<li>gmail.com (1049)</li>
 <li>web.whatsapp.com (1010)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
@@ -108,7 +108,12 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:16 192.168.178.1</li>
+<ul><li> 16:39 bilkochal.github.io</li>
+<li> 16:32 learningonscreen.ac.uk</li>
+<li class='same'> 16:31 learningonscreen.ac.uk</li>
+<li> 16:31 auth.learningonscreen.ac.uk</li>
+<li> 16:28 bilkochal.github.io</li>
+<li> 16:16 192.168.178.1</li>
 <li> 16:15 chatgpt.com</li>
 <li> 16:15 chat.openai.com</li>
 <li> 16:00 www.amazon.co.uk</li>
@@ -123884,18 +123889,4 @@ With number of accesses/minutes in parentheses
 <li> 12:45 outlook.office365.com</li>
 <li> 12:44 mail.google.com</li>
 <li class='same'> 12:36 mail.google.com</li>
-<li> 12:36 gmail.com</li>
-<li> 12:36 www.linkedin.com</li>
-<li class='same'> 12:35 www.linkedin.com</li>
-<li> 12:35 bsky.app</li>
-<li class='same'> 12:34 bsky.app</li>
-<li> 12:33 outlook.office365.com</li>
-<li> 12:26 eee-api-eu-west-1.10005.elluciancloud.ie</li>
-<li> 12:26 experience.elluciancloud.ie</li>
-<li> 12:20 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 12:20 experience.elluciancloud.ie</li>
-<li> 12:19 moodle.royalholloway.ac.uk</li>
-<li> 12:17 outlook.office365.com</li>
-<li class='same'> 12:11 outlook.office365.com</li>
-<li> 12:11 moodle.royalholloway.ac.uk</li>
 </ul>
