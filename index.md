@@ -71,7 +71,7 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (6006)</li>
 <li>mail.google.com (5066)</li>
 <li>duckduckgo.com (4293)</li>
-<li>www.google.com (4220)</li>
+<li>www.google.com (4219)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3135)</li>
@@ -80,7 +80,7 @@ With number of accesses/minutes in parentheses
 <li>moodle.royalholloway.ac.uk (2160)</li>
 <li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1532)</li>
-<li>www.facebook.com (1510)</li>
+<li>www.facebook.com (1525)</li>
 <li>chat.openai.com (1395)</li>
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
@@ -108,7 +108,33 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 13:59 octopusev.com</li>
+<ul><li> 14:29 www.facebook.com</li>
+<li class='same'> 14:28 www.facebook.com</li>
+<li class='same'> 14:27 www.facebook.com</li>
+<li class='same'> 14:26 www.facebook.com</li>
+<li class='same'> 14:25 www.facebook.com</li>
+<li class='same'> 14:24 www.facebook.com</li>
+<li class='same'> 14:23 www.facebook.com</li>
+<li class='same'> 14:22 www.facebook.com</li>
+<li class='same'> 14:21 www.facebook.com</li>
+<li class='same'> 14:20 www.facebook.com</li>
+<li class='same'> 14:19 www.facebook.com</li>
+<li class='same'> 14:18 www.facebook.com</li>
+<li class='same'> 14:17 www.facebook.com</li>
+<li class='same'> 14:16 www.facebook.com</li>
+<li class='same'> 14:15 www.facebook.com</li>
+<li> 14:15 facebook.com</li>
+<li> 14:12 quote.octopusev.com</li>
+<li class='same'> 14:11 quote.octopusev.com</li>
+<li class='same'> 14:08 quote.octopusev.com</li>
+<li class='same'> 14:05 quote.octopusev.com</li>
+<li class='same'> 14:04 quote.octopusev.com</li>
+<li class='same'> 14:03 quote.octopusev.com</li>
+<li class='same'> 14:02 quote.octopusev.com</li>
+<li class='same'> 14:01 quote.octopusev.com</li>
+<li class='same'> 14:00 quote.octopusev.com</li>
+<li> 14:00 octopusev.com</li>
+<li class='same'> 13:59 octopusev.com</li>
 <li class='same'> 13:58 octopusev.com</li>
 <li> 13:58 chatgpt.com</li>
 <li> 13:57 www.citroen.co.uk</li>
@@ -123867,17 +123893,4 @@ With number of accesses/minutes in parentheses
 <li> 11:17 mail.google.com</li>
 <li> 11:16 docs.google.com</li>
 <li class='same'> 11:15 docs.google.com</li>
-<li> 11:13 www.tax.service.gov.uk</li>
-<li class='same'> 11:12 www.tax.service.gov.uk</li>
-<li class='same'> 11:11 www.tax.service.gov.uk</li>
-<li class='same'> 11:10 www.tax.service.gov.uk</li>
-<li class='same'> 11:09 www.tax.service.gov.uk</li>
-<li> 11:09 www.access.service.gov.uk</li>
-<li> 11:09 www.tax.service.gov.uk</li>
-<li> 11:09 www.access.service.gov.uk</li>
-<li> 11:07 www.gov.uk</li>
-<li> 11:07 www.google.com</li>
-<li> 11:07 www.access.service.gov.uk</li>
-<li> 11:07 www.tax.service.gov.uk</li>
-<li> 11:06 www.access.service.gov.uk</li>
 </ul>
