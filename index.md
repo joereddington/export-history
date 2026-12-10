@@ -70,15 +70,15 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6009)</li>
 <li>mail.google.com (5077)</li>
-<li>duckduckgo.com (4287)</li>
-<li>www.google.com (4228)</li>
+<li>duckduckgo.com (4289)</li>
+<li>www.google.com (4227)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
-<li>docs.google.com (3141)</li>
-<li>chatgpt.com (3057)</li>
-<li>www.linkedin.com (2527)</li>
+<li>docs.google.com (3139)</li>
+<li>chatgpt.com (3058)</li>
+<li>www.linkedin.com (2528)</li>
 <li>moodle.royalholloway.ac.uk (2154)</li>
-<li>login.microsoftonline.com (1817)</li>
+<li>login.microsoftonline.com (1816)</li>
 <li>calendar.google.com (1532)</li>
 <li>www.facebook.com (1510)</li>
 <li>chat.openai.com (1394)</li>
@@ -108,7 +108,26 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 08:07 <a href="https://www.bbc.co.uk/news/articles/c9n70pm77246o"></a></li>
+<ul><li> 10:22 chatgpt.com</li>
+<li> 10:17 ico.org.uk</li>
+<li class='same'> 10:16 ico.org.uk</li>
+<li> 10:16 icosearch.ico.org.uk</li>
+<li> 10:16 ico.org.uk</li>
+<li class='same'> 10:12 ico.org.uk</li>
+<li> 10:12 duckduckgo.com</li>
+<li class='same'> 10:07 duckduckgo.com</li>
+<li> 10:07 chatgpt.com</li>
+<li class='same'> 10:06 chatgpt.com</li>
+<li class='same'> 10:05 chatgpt.com</li>
+<li> 10:05 chat.openai.com</li>
+<li> 10:04 localhost:8443</li>
+<li class='same'> 10:03 localhost:8443</li>
+<li> 10:01 www.linkedin.com</li>
+</ul>
+
+<br>
+
+<ul><li> 08:07 <a href="https://www.bbc.co.uk/news/articles/c9n70pm77246o">More universities at risk of going bust, report says - BBC News</a></li>
 <li> 08:06 www.reddit.com</li>
 <li class='same'> 08:02 www.reddit.com</li>
 <li class='same'> 08:01 www.reddit.com</li>
@@ -14083,8 +14102,6 @@ With number of accesses/minutes in parentheses
 <li> 15:56 moodle.royalholloway.ac.uk</li>
 <li> 15:56 login.microsoftonline.com</li>
 <li> 15:56 device.login.microsoftonline.com</li>
-<li> 15:56 eur03.safelinks.protection.outlook.com</li>
-<li> 15:53 cim.rhul.ac.uk</li>
 <li> 15:53 duckduckgo.com</li>
 <li> 15:50 calendar.google.com</li>
 <li class='same'> 15:49 calendar.google.com</li>
@@ -14146,7 +14163,6 @@ With number of accesses/minutes in parentheses
 <ul><li> 13:19 outlook.office365.com</li>
 <li class='same'> 13:18 outlook.office365.com</li>
 <li class='same'> 13:17 outlook.office365.com</li>
-<li> 13:17 login.microsoftonline.com</li>
 <li> 13:17 device.login.microsoftonline.com</li>
 <li> 13:17 outlook.office365.com</li>
 </ul>
@@ -123902,7 +123918,6 @@ With number of accesses/minutes in parentheses
 <li> 09:40 www.gov.uk</li>
 <li class='same'> 09:39 www.gov.uk</li>
 <li> 09:39 sellercentral.amazon.co.uk</li>
-<li> 09:39 www.google.com</li>
 <li> 09:37 www.access.service.gov.uk</li>
 <li> 09:36 www.evernote.com</li>
 <li class='same'> 09:35 www.evernote.com</li>
@@ -123912,13 +123927,5 @@ With number of accesses/minutes in parentheses
 <li> 09:34 accounts.evernote.com</li>
 <li> 09:34 www.evernote.com</li>
 <li> 09:34 evernote.com</li>
-<li> 09:33 www.tax.service.gov.uk</li>
 <li> 09:33 www.access.service.gov.uk</li>
-<li> 09:33 www.tax.service.gov.uk</li>
-<li> 09:32 chatgpt.com</li>
-<li class='same'> 09:31 chatgpt.com</li>
-<li class='same'> 09:29 chatgpt.com</li>
-<li> 09:29 chat.openai.com</li>
-<li> 09:28 docs.google.com</li>
-<li class='same'> 09:26 docs.google.com</li>
 </ul>
