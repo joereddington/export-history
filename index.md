@@ -69,13 +69,13 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6009)</li>
-<li>mail.google.com (5077)</li>
+<li>mail.google.com (5076)</li>
 <li>duckduckgo.com (4289)</li>
-<li>www.google.com (4227)</li>
+<li>www.google.com (4226)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3492)</li>
 <li>docs.google.com (3139)</li>
-<li>chatgpt.com (3058)</li>
+<li>chatgpt.com (3057)</li>
 <li>www.linkedin.com (2528)</li>
 <li>moodle.royalholloway.ac.uk (2160)</li>
 <li>login.microsoftonline.com (1818)</li>
@@ -85,7 +85,7 @@ With number of accesses/minutes in parentheses
 <li>www.amazon.co.uk (1343)</li>
 <li>bsky.app (1231)</li>
 <li>herts.instructure.com (1230)</li>
-<li>gmail.com (1055)</li>
+<li>gmail.com (1054)</li>
 <li>web.whatsapp.com (1012)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
@@ -108,7 +108,18 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:13 fyp.cs.rhul.ac.uk</li>
+<ul><li> 12:51 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:46 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:45 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:44 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:43 casper.cs.rhul.ac.uk</li>
+<li class='same'> 12:42 casper.cs.rhul.ac.uk</li>
+</ul>
+
+<br>
+
+<ul><li> 11:17 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 11:13 fyp.cs.rhul.ac.uk</li>
 <li class='same'> 11:12 fyp.cs.rhul.ac.uk</li>
 <li class='same'> 11:10 fyp.cs.rhul.ac.uk</li>
 <li> 11:09 moodle.royalholloway.ac.uk</li>
@@ -14053,7 +14064,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 21:27 learningonscreen.ac.uk</li>
 <li> 21:27 login.learningonscreen.ac.uk</li>
 <li> 21:27 learningonscreen.ac.uk</li>
-<li> 21:27 login.learningonscreen.ac.uk</li>
 <li> 21:27 connect.openathens.net</li>
 <li> 21:27 login.openathens.net</li>
 <li> 21:27 connect.openathens.net</li>
@@ -14105,7 +14115,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 16:42 duckduckgo.com</li>
 <li> 16:38 fritz.box</li>
 <li> 16:36 calendar.google.com</li>
-<li> 16:36 www.google.com</li>
 <li> 16:36 mail.google.com</li>
 <li> 16:30 www.projectreal.co.uk</li>
 </ul>
@@ -123922,26 +123931,4 @@ With number of accesses/minutes in parentheses
 <li> 09:45 www.access.service.gov.uk</li>
 <li> 09:45 www.tax.service.gov.uk</li>
 <li> 09:45 mail.google.com</li>
-<li> 09:45 gmail.com</li>
-<li> 09:43 chatgpt.com</li>
-<li> 09:42 www.access.service.gov.uk</li>
-<li> 09:42 mail.google.com</li>
-<li> 09:42 www.access.service.gov.uk</li>
-<li class='same'> 09:41 www.access.service.gov.uk</li>
-<li> 09:41 www.tax.service.gov.uk</li>
-<li> 09:41 www.access.service.gov.uk</li>
-<li> 09:41 www.tax.service.gov.uk</li>
-<li> 09:40 www.gov.uk</li>
-<li class='same'> 09:39 www.gov.uk</li>
-<li> 09:39 sellercentral.amazon.co.uk</li>
-<li> 09:37 www.access.service.gov.uk</li>
-<li> 09:36 www.evernote.com</li>
-<li class='same'> 09:35 www.evernote.com</li>
-<li class='same'> 09:34 www.evernote.com</li>
-<li> 09:34 accounts.evernote.com</li>
-<li> 09:34 www.evernote.com</li>
-<li> 09:34 accounts.evernote.com</li>
-<li> 09:34 www.evernote.com</li>
-<li> 09:34 evernote.com</li>
-<li> 09:33 www.access.service.gov.uk</li>
 </ul>
