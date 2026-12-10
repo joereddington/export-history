@@ -73,11 +73,11 @@ With number of accesses/minutes in parentheses
 <li>duckduckgo.com (4293)</li>
 <li>www.google.com (4219)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3490)</li>
+<li>outlook.office365.com (3489)</li>
 <li>docs.google.com (3133)</li>
 <li>chatgpt.com (3059)</li>
-<li>www.linkedin.com (2530)</li>
-<li>moodle.royalholloway.ac.uk (2160)</li>
+<li>www.linkedin.com (2531)</li>
+<li>moodle.royalholloway.ac.uk (2171)</li>
 <li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1532)</li>
 <li>www.facebook.com (1526)</li>
@@ -90,7 +90,7 @@ With number of accesses/minutes in parentheses
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (804)</li>
-<li>rhul-my.sharepoint.com (767)</li>
+<li>rhul-my.sharepoint.com (766)</li>
 <li>rhul.sharepoint.com (732)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
@@ -105,6 +105,25 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Thursday, 10/12/26</H3>
+
+<br>
+
+<ul><li> 15:24 www.linkedin.com</li>
+<li> 15:23 moodle.royalholloway.ac.uk</li>
+<li class='same'> 15:22 moodle.royalholloway.ac.uk</li>
+<li class='same'> 15:21 moodle.royalholloway.ac.uk</li>
+<li class='same'> 15:20 moodle.royalholloway.ac.uk</li>
+<li class='same'> 15:19 moodle.royalholloway.ac.uk</li>
+<li> 15:18 casper.cs.rhul.ac.uk</li>
+<li class='same'> 15:17 casper.cs.rhul.ac.uk</li>
+<li> 15:15 moodle.royalholloway.ac.uk</li>
+<li class='same'> 15:13 moodle.royalholloway.ac.uk</li>
+<li> 15:13 eur03.safelinks.protection.outlook.com</li>
+<li> 15:12 moodle.royalholloway.ac.uk</li>
+<li class='same'> 15:11 moodle.royalholloway.ac.uk</li>
+<li class='same'> 15:10 moodle.royalholloway.ac.uk</li>
+<li class='same'> 15:09 moodle.royalholloway.ac.uk</li>
+</ul>
 
 <br>
 
@@ -123880,12 +123899,4 @@ With number of accesses/minutes in parentheses
 <li> 11:51 dashboards.rhul.ac.uk</li>
 <li class='same'> 11:50 dashboards.rhul.ac.uk</li>
 <li> 11:49 outlook.office365.com</li>
-<li> 11:43 rhul-my.sharepoint.com</li>
-<li> 11:28 outlook.office365.com</li>
-<li> 11:26 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 11:26 eis-prod.ec.royalholloway.ac.uk</li>
-<li> 11:26 generalssb-prod.ec.royalholloway.ac.uk</li>
-<li> 11:26 experience.elluciancloud.ie</li>
-<li> 11:26 eee-api-eu-west-1.10005.elluciancloud.ie</li>
-<li> 11:26 experience.elluciancloud.ie</li>
 </ul>
