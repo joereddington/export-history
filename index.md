@@ -69,24 +69,24 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6006)</li>
-<li>mail.google.com (5059)</li>
+<li>mail.google.com (5054)</li>
 <li>duckduckgo.com (4293)</li>
-<li>www.google.com (4219)</li>
+<li>www.google.com (4216)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3480)</li>
+<li>outlook.office365.com (3479)</li>
 <li>docs.google.com (3133)</li>
 <li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2529)</li>
+<li>www.linkedin.com (2530)</li>
 <li>moodle.royalholloway.ac.uk (2168)</li>
-<li>login.microsoftonline.com (1818)</li>
-<li>calendar.google.com (1532)</li>
-<li>www.facebook.com (1526)</li>
+<li>login.microsoftonline.com (1816)</li>
+<li>calendar.google.com (1531)</li>
+<li>www.facebook.com (1525)</li>
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1344)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1229)</li>
 <li>gmail.com (1049)</li>
-<li>web.whatsapp.com (1010)</li>
+<li>web.whatsapp.com (1007)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (804)</li>
@@ -104,7 +104,26 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Friday, 11/12/26</H3>
+
+<br>
+
+<ul><li> 08:28 casper.cs.rhul.ac.uk</li>
+<li class='same'> 08:18 casper.cs.rhul.ac.uk</li>
+<li> 08:15 www.linkedin.com</li>
+<li> 08:14 casper.cs.rhul.ac.uk</li>
+<li> 08:13 www.linkedin.com</li>
+<li class='same'> 08:09 www.linkedin.com</li>
+<li> 08:08 casper.cs.rhul.ac.uk</li>
+<li class='same'> 08:07 casper.cs.rhul.ac.uk</li>
+<li> 08:07 www.firefox.com</li>
+</ul>
+
 <H3>Thursday, 10/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -13971,13 +13990,10 @@ With number of accesses/minutes in parentheses
 <li> 15:58 www.google.com</li>
 <li> 15:58 www.instagram.com</li>
 <li class='same'> 15:57 www.instagram.com</li>
-<li> 15:57 www.google.com</li>
 <li> 15:57 instagram.com</li>
 <li> 15:57 www.instagram.com</li>
 <li class='same'> 15:56 www.instagram.com</li>
-<li> 15:56 www.google.com</li>
-<li> 15:55 www.instagram.com</li>
-<li> 15:55 www.google.com</li>
+<li class='same'> 15:55 www.instagram.com</li>
 <li> 15:54 www.facebook.com</li>
 <li class='same'> 15:53 www.facebook.com</li>
 <li class='same'> 15:52 www.facebook.com</li>
@@ -14009,12 +14025,8 @@ With number of accesses/minutes in parentheses
 <li> 15:13 outlook.office365.com</li>
 <li class='same'> 15:12 outlook.office365.com</li>
 <li> 14:57 drive.google.com</li>
-<li> 14:56 mail-attachment.googleusercontent.com</li>
 <li> 14:56 mail.google.com</li>
-<li> 14:56 mail-attachment.googleusercontent.com</li>
-<li> 14:55 mail.google.com</li>
-<li> 14:55 mail-attachment.googleusercontent.com</li>
-<li> 14:55 mail.google.com</li>
+<li class='same'> 14:55 mail.google.com</li>
 <li class='same'> 14:54 mail.google.com</li>
 <li class='same'> 14:53 mail.google.com</li>
 <li> 14:53 gmail.com</li>
@@ -14039,12 +14051,9 @@ With number of accesses/minutes in parentheses
 <li> 14:13 moodle.royalholloway.ac.uk</li>
 <li class='same'> 14:12 moodle.royalholloway.ac.uk</li>
 <li class='same'> 14:09 moodle.royalholloway.ac.uk</li>
-<li> 14:09 eur03.safelinks.protection.outlook.com</li>
 <li> 13:45 rhul.sharepoint.com</li>
-<li> 13:45 login.microsoftonline.com</li>
 <li> 13:45 device.login.microsoftonline.com</li>
 <li> 13:44 rhul.sharepoint.com</li>
-<li> 13:35 signin.aws.amazon.com</li>
 <li> 13:35 eu-west-2.signin.aws.amazon.com</li>
 <li> 13:35 eu-west-2.console.aws.amazon.com</li>
 <li> 13:32 chatgpt.com</li>
@@ -14073,7 +14082,6 @@ With number of accesses/minutes in parentheses
 <li> 11:27 chat.openai.com</li>
 <li> 11:26 rhul-my.sharepoint.com</li>
 <li> 11:26 device.login.microsoftonline.com</li>
-<li> 11:26 login.microsoftonline.com</li>
 <li> 11:26 rhul-my.sharepoint.com</li>
 <li class='same'> 11:25 rhul-my.sharepoint.com</li>
 <li class='same'> 11:17 rhul-my.sharepoint.com</li>
@@ -123869,16 +123877,4 @@ With number of accesses/minutes in parentheses
 <li> 13:27 www.google.com</li>
 <li class='same'> 13:26 www.google.com</li>
 <li> 13:26 mail.google.com</li>
-<li class='same'> 13:25 mail.google.com</li>
-<li> 13:25 web.whatsapp.com</li>
-<li> 13:25 www.linkedin.com</li>
-<li> 13:25 outlook.office365.com</li>
-<li> 13:11 web.whatsapp.com</li>
-<li> 13:11 mail.google.com</li>
-<li> 13:10 web.whatsapp.com</li>
-<li> 13:10 www.facebook.com</li>
-<li> 13:03 calendar.google.com</li>
-<li> 12:59 mail.google.com</li>
-<li class='same'> 12:56 mail.google.com</li>
-<li> 12:52 www.linkedin.com</li>
 </ul>
