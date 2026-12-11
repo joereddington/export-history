@@ -73,12 +73,12 @@ With number of accesses/minutes in parentheses
 <li>duckduckgo.com (4295)</li>
 <li>www.google.com (4209)</li>
 <li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3479)</li>
+<li>outlook.office365.com (3477)</li>
 <li>docs.google.com (3133)</li>
 <li>chatgpt.com (3063)</li>
-<li>www.linkedin.com (2538)</li>
+<li>www.linkedin.com (2540)</li>
 <li>moodle.royalholloway.ac.uk (2177)</li>
-<li>login.microsoftonline.com (1818)</li>
+<li>login.microsoftonline.com (1819)</li>
 <li>calendar.google.com (1530)</li>
 <li>www.facebook.com (1512)</li>
 <li>chat.openai.com (1398)</li>
@@ -88,7 +88,7 @@ With number of accesses/minutes in parentheses
 <li>gmail.com (1048)</li>
 <li>web.whatsapp.com (1006)</li>
 <li>feedly.com (894)</li>
-<li>tvtropes.org (857)</li>
+<li>tvtropes.org (856)</li>
 <li>mail.rhul.ac.uk (804)</li>
 <li>rhul-my.sharepoint.com (765)</li>
 <li>rhul.sharepoint.com (732)</li>
@@ -97,7 +97,7 @@ With number of accesses/minutes in parentheses
 <li>m365.cloud.microsoft (562)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (446)</li>
-<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (428)</li>
+<li>localhost:8443 (432)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -108,7 +108,27 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:50 www.linkedin.com</li>
+<ul><li> 16:29 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:28 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:27 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:26 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:25 casper.cs.rhul.ac.uk</li>
+<li> 16:25 localhost:8443</li>
+<li class='same'> 16:24 localhost:8443</li>
+<li class='same'> 16:23 localhost:8443</li>
+<li class='same'> 16:22 localhost:8443</li>
+<li class='same'> 16:21 localhost:8443</li>
+<li> 16:21 casper.cs.rhul.ac.uk</li>
+<li> 16:21 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 16:21 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 16:21 login.microsoftonline.com</li>
+<li> 16:21 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 16:21 device.login.microsoftonline.com</li>
+<li> 16:20 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:19 casper.cs.rhul.ac.uk</li>
+<li> 15:54 www.linkedin.com</li>
+<li class='same'> 15:52 www.linkedin.com</li>
+<li class='same'> 15:50 www.linkedin.com</li>
 <li class='same'> 15:49 www.linkedin.com</li>
 <li class='same'> 15:48 www.linkedin.com</li>
 <li class='same'> 15:35 www.linkedin.com</li>
@@ -123889,18 +123909,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 14:43 tvtropes.org</li>
 <li class='same'> 14:41 tvtropes.org</li>
 <li class='same'> 14:37 tvtropes.org</li>
-<li class='same'> 14:36 tvtropes.org</li>
-<li> 14:32 customerorder.zen.co.uk</li>
-<li> 14:25 outlook.office365.com</li>
-<li> 14:17 reductress.com</li>
-<li> 14:17 www.jspowerhour.com</li>
-<li> 14:17 <a href="https://xkcd.com/3020/">xkcd: Infinite Armada Chess</a></li>
-<li> 14:17 <a href="https://xkcd.com/3021/">xkcd: Seismologists</a></li>
-<li> 14:17 <a href="https://xkcd.com/3022/">xkcd: Making Tea</a></li>
-<li> 14:17 <a href="https://xkcd.com/3023/">xkcd: The Maritime Approximation</a></li>
-<li> 14:17 <a href="https://xkcd.com/3024/">xkcd: METAR</a></li>
-<li> 14:16 <a href="https://xkcd.com/3025/">xkcd: Phase Change</a></li>
-<li> 14:16 <a href="https://xkcd.com/">xkcd: Stargazing 5</a></li>
-<li> 14:14 www.giantitp.com</li>
-<li> 14:14 outlook.office365.com</li>
 </ul>
