@@ -70,18 +70,18 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6006)</li>
 <li>mail.google.com (5044)</li>
-<li>duckduckgo.com (4293)</li>
+<li>duckduckgo.com (4294)</li>
 <li>www.google.com (4209)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3479)</li>
 <li>docs.google.com (3133)</li>
-<li>chatgpt.com (3062)</li>
-<li>www.linkedin.com (2530)</li>
-<li>moodle.royalholloway.ac.uk (2175)</li>
+<li>chatgpt.com (3063)</li>
+<li>www.linkedin.com (2533)</li>
+<li>moodle.royalholloway.ac.uk (2177)</li>
 <li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1530)</li>
-<li>www.facebook.com (1521)</li>
-<li>chat.openai.com (1397)</li>
+<li>www.facebook.com (1514)</li>
+<li>chat.openai.com (1398)</li>
 <li>www.amazon.co.uk (1344)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1224)</li>
@@ -97,7 +97,7 @@ With number of accesses/minutes in parentheses
 <li>m365.cloud.microsoft (562)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (446)</li>
-<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (427)</li>
+<li><a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a> (428)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -108,7 +108,44 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:30 moodle.royalholloway.ac.uk</li>
+<ul><li> 14:39 chatgpt.com</li>
+<li> 14:39 chat.openai.com</li>
+<li> 14:35 <a href="https://en.wikipedia.org/w/index.php?watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;limit=500&amp;days=30&amp;enhanced=1&amp;title=Special%3AWatchlist&amp;urlversion=2">Watchlist - Wikipedia</a></li>
+<li> 14:35 <a href="https://en.wikipedia.org/w/index.php?title=Special:Watchlist&amp;watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;urlversion=2">Watchlist - Wikipedia</a></li>
+<li> 14:35 <a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a></li>
+<li> 14:35 <a href="https://en.wikipedia.org/wiki/User_talk:Serebit#c-Joereddington-20251123071700-A_barnstar_for_you!">User talk:Serebit - Wikipedia</a></li>
+<li> 14:35 <a href="https://en.wikipedia.org/wiki/User_talk:Serebit?markasread=354739103&amp;markasreadwiki=enwiki#c-Joereddington-20251123071700-A_barnstar_for_you!">User talk:Serebit - Wikipedia</a></li>
+</ul>
+
+<br>
+
+<ul><li> 13:50 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:49 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:48 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:47 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:46 casper.cs.rhul.ac.uk</li>
+<li> 13:44 <a href="https://en.wikipedia.org/wiki/Northern_Bank_robbery">Northern Bank robbery - Wikipedia</a></li>
+<li> 13:44 <a href="https://en.wikipedia.org/wiki/Tiger_kidnapping">Tiger kidnapping - Wikipedia</a></li>
+<li> 13:44 duckduckgo.com</li>
+<li> 13:44 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:43 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:41 casper.cs.rhul.ac.uk</li>
+<li class='same'> 13:40 casper.cs.rhul.ac.uk</li>
+<li> 13:40 dashboards.rhul.ac.uk</li>
+<li> 13:40 casper.cs.rhul.ac.uk</li>
+</ul>
+
+<br>
+
+<ul><li> 11:42 dashboards.rhul.ac.uk</li>
+<li> 11:38 www.linkedin.com</li>
+<li class='same'> 11:37 www.linkedin.com</li>
+<li class='same'> 11:36 www.linkedin.com</li>
+<li> 11:33 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 11:32 webtimetables.royalholloway.ac.uk</li>
+<li> 11:32 moodle.royalholloway.ac.uk</li>
+<li class='same'> 11:31 moodle.royalholloway.ac.uk</li>
+<li class='same'> 11:30 moodle.royalholloway.ac.uk</li>
 <li class='same'> 11:13 moodle.royalholloway.ac.uk</li>
 <li class='same'> 11:12 moodle.royalholloway.ac.uk</li>
 </ul>
@@ -123867,11 +123904,4 @@ With number of accesses/minutes in parentheses
 <li> 14:13 web.whatsapp.com</li>
 <li> 14:13 www.facebook.com</li>
 <li class='same'> 14:12 www.facebook.com</li>
-<li class='same'> 14:11 www.facebook.com</li>
-<li class='same'> 14:10 www.facebook.com</li>
-<li class='same'> 14:09 www.facebook.com</li>
-<li class='same'> 14:08 www.facebook.com</li>
-<li class='same'> 14:07 www.facebook.com</li>
-<li class='same'> 14:06 www.facebook.com</li>
-<li class='same'> 14:05 www.facebook.com</li>
 </ul>
