@@ -76,7 +76,7 @@ With number of accesses/minutes in parentheses
 <li>outlook.office365.com (3479)</li>
 <li>docs.google.com (3133)</li>
 <li>chatgpt.com (3063)</li>
-<li>www.linkedin.com (2533)</li>
+<li>www.linkedin.com (2538)</li>
 <li>moodle.royalholloway.ac.uk (2177)</li>
 <li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1530)</li>
@@ -108,7 +108,13 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:17 duckduckgo.com</li>
+<ul><li> 15:50 www.linkedin.com</li>
+<li class='same'> 15:49 www.linkedin.com</li>
+<li class='same'> 15:48 www.linkedin.com</li>
+<li class='same'> 15:35 www.linkedin.com</li>
+<li class='same'> 15:34 www.linkedin.com</li>
+<li> 15:33 casper.cs.rhul.ac.uk</li>
+<li> 15:17 duckduckgo.com</li>
 <li> 15:05 casper.cs.rhul.ac.uk</li>
 <li> 14:39 chatgpt.com</li>
 <li> 14:39 chat.openai.com</li>
