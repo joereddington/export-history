@@ -77,10 +77,10 @@ With number of accesses/minutes in parentheses
 <li>docs.google.com (3133)</li>
 <li>chatgpt.com (3062)</li>
 <li>www.linkedin.com (2530)</li>
-<li>moodle.royalholloway.ac.uk (2168)</li>
-<li>login.microsoftonline.com (1816)</li>
+<li>moodle.royalholloway.ac.uk (2175)</li>
+<li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1530)</li>
-<li>www.facebook.com (1523)</li>
+<li>www.facebook.com (1521)</li>
 <li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1344)</li>
 <li>herts.instructure.com (1230)</li>
@@ -108,7 +108,31 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 08:55 casper.cs.rhul.ac.uk</li>
+<ul><li> 11:30 moodle.royalholloway.ac.uk</li>
+<li class='same'> 11:13 moodle.royalholloway.ac.uk</li>
+<li class='same'> 11:12 moodle.royalholloway.ac.uk</li>
+</ul>
+
+<br>
+
+<ul><li class='same'> 10:11 moodle.royalholloway.ac.uk</li>
+<li class='same'> 10:10 moodle.royalholloway.ac.uk</li>
+<li> 10:10 login.microsoftonline.com</li>
+<li> 10:10 device.login.microsoftonline.com</li>
+<li> 10:10 moodle.royalholloway.ac.uk</li>
+<li> 10:10 login.microsoftonline.com</li>
+<li> 10:10 moodle.royalholloway.ac.uk</li>
+<li> 10:07 www.facebook.com</li>
+<li class='same'> 10:06 www.facebook.com</li>
+<li class='same'> 10:05 www.facebook.com</li>
+<li class='same'> 10:04 www.facebook.com</li>
+<li> 10:04 facebook.com</li>
+<li> 09:37 casper.cs.rhul.ac.uk</li>
+</ul>
+
+<br>
+
+<ul><li class='same'> 08:55 casper.cs.rhul.ac.uk</li>
 <li class='same'> 08:54 casper.cs.rhul.ac.uk</li>
 <li class='same'> 08:53 casper.cs.rhul.ac.uk</li>
 <li class='same'> 08:52 casper.cs.rhul.ac.uk</li>
@@ -123850,10 +123874,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 14:07 www.facebook.com</li>
 <li class='same'> 14:06 www.facebook.com</li>
 <li class='same'> 14:05 www.facebook.com</li>
-<li class='same'> 14:04 www.facebook.com</li>
-<li class='same'> 14:03 www.facebook.com</li>
-<li class='same'> 14:02 www.facebook.com</li>
-<li class='same'> 14:01 www.facebook.com</li>
-<li class='same'> 14:00 www.facebook.com</li>
-<li class='same'> 13:59 www.facebook.com</li>
 </ul>
