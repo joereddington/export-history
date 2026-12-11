@@ -88,10 +88,10 @@ With number of accesses/minutes in parentheses
 <li>gmail.com (1048)</li>
 <li>web.whatsapp.com (1006)</li>
 <li>feedly.com (894)</li>
-<li>tvtropes.org (846)</li>
+<li>tvtropes.org (842)</li>
 <li>mail.rhul.ac.uk (804)</li>
 <li>rhul-my.sharepoint.com (765)</li>
-<li>rhul.sharepoint.com (732)</li>
+<li>rhul.sharepoint.com (733)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
 <li>m365.cloud.microsoft (562)</li>
@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 17:22 webtimetables.royalholloway.ac.uk</li>
+<ul><li> 17:47 rhul.sharepoint.com</li>
+<li> 17:22 webtimetables.royalholloway.ac.uk</li>
 <li class='same'> 17:21 webtimetables.royalholloway.ac.uk</li>
 <li> 17:20 dashboards.rhul.ac.uk</li>
 <li> 17:07 generalssb-prod.ec.royalholloway.ac.uk</li>
@@ -123916,10 +123917,4 @@ With number of accesses/minutes in parentheses
 <ul><li> 15:39 bsky.app</li>
 <li> 15:37 outlook.office365.com</li>
 <li> 15:17 www.google.com</li>
-<li> 15:16 newsthump.com</li>
-<li> 15:15 theonion.com</li>
-<li> 15:13 tvtropes.org</li>
-<li class='same'> 15:08 tvtropes.org</li>
-<li class='same'> 15:06 tvtropes.org</li>
-<li class='same'> 15:01 tvtropes.org</li>
 </ul>
