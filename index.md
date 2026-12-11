@@ -88,7 +88,7 @@ With number of accesses/minutes in parentheses
 <li>gmail.com (1048)</li>
 <li>web.whatsapp.com (1006)</li>
 <li>feedly.com (894)</li>
-<li>tvtropes.org (856)</li>
+<li>tvtropes.org (853)</li>
 <li>mail.rhul.ac.uk (804)</li>
 <li>rhul-my.sharepoint.com (765)</li>
 <li>rhul.sharepoint.com (732)</li>
@@ -97,7 +97,7 @@ With number of accesses/minutes in parentheses
 <li>m365.cloud.microsoft (562)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (446)</li>
-<li>localhost:8443 (432)</li>
+<li>localhost:8443 (437)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -108,7 +108,22 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:29 casper.cs.rhul.ac.uk</li>
+<ul><li> 16:43 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:41 casper.cs.rhul.ac.uk</li>
+<li> 16:41 localhost:8443</li>
+<li class='same'> 16:40 localhost:8443</li>
+<li class='same'> 16:39 localhost:8443</li>
+<li> 16:39 casper.cs.rhul.ac.uk</li>
+<li> 16:38 localhost:8443</li>
+<li> 16:38 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:37 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:35 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:34 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:33 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:32 casper.cs.rhul.ac.uk</li>
+<li class='same'> 16:31 casper.cs.rhul.ac.uk</li>
+<li> 16:30 localhost:8443</li>
+<li> 16:29 casper.cs.rhul.ac.uk</li>
 <li class='same'> 16:28 casper.cs.rhul.ac.uk</li>
 <li class='same'> 16:27 casper.cs.rhul.ac.uk</li>
 <li class='same'> 16:26 casper.cs.rhul.ac.uk</li>
@@ -123906,7 +123921,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 14:47 tvtropes.org</li>
 <li class='same'> 14:46 tvtropes.org</li>
 <li class='same'> 14:45 tvtropes.org</li>
-<li class='same'> 14:43 tvtropes.org</li>
-<li class='same'> 14:41 tvtropes.org</li>
-<li class='same'> 14:37 tvtropes.org</li>
 </ul>
