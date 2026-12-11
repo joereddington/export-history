@@ -88,7 +88,7 @@ With number of accesses/minutes in parentheses
 <li>gmail.com (1048)</li>
 <li>web.whatsapp.com (1006)</li>
 <li>feedly.com (894)</li>
-<li>tvtropes.org (853)</li>
+<li>tvtropes.org (846)</li>
 <li>mail.rhul.ac.uk (804)</li>
 <li>rhul-my.sharepoint.com (765)</li>
 <li>rhul.sharepoint.com (732)</li>
@@ -108,7 +108,15 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:43 casper.cs.rhul.ac.uk</li>
+<ul><li> 17:22 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 17:21 webtimetables.royalholloway.ac.uk</li>
+<li> 17:20 dashboards.rhul.ac.uk</li>
+<li> 17:07 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 17:07 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 17:05 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 17:04 webtimetables.royalholloway.ac.uk</li>
+<li> 17:03 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 16:43 casper.cs.rhul.ac.uk</li>
 <li class='same'> 16:41 casper.cs.rhul.ac.uk</li>
 <li> 16:41 localhost:8443</li>
 <li class='same'> 16:40 localhost:8443</li>
@@ -123914,11 +123922,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 15:08 tvtropes.org</li>
 <li class='same'> 15:06 tvtropes.org</li>
 <li class='same'> 15:01 tvtropes.org</li>
-<li class='same'> 14:59 tvtropes.org</li>
-<li class='same'> 14:55 tvtropes.org</li>
-<li class='same'> 14:54 tvtropes.org</li>
-<li class='same'> 14:50 tvtropes.org</li>
-<li class='same'> 14:47 tvtropes.org</li>
-<li class='same'> 14:46 tvtropes.org</li>
-<li class='same'> 14:45 tvtropes.org</li>
 </ul>
