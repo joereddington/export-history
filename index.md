@@ -69,22 +69,22 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6006)</li>
-<li>mail.google.com (5054)</li>
+<li>mail.google.com (5044)</li>
 <li>duckduckgo.com (4293)</li>
-<li>www.google.com (4216)</li>
+<li>www.google.com (4209)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3479)</li>
 <li>docs.google.com (3133)</li>
-<li>chatgpt.com (3061)</li>
+<li>chatgpt.com (3062)</li>
 <li>www.linkedin.com (2530)</li>
 <li>moodle.royalholloway.ac.uk (2168)</li>
 <li>login.microsoftonline.com (1816)</li>
-<li>calendar.google.com (1531)</li>
-<li>www.facebook.com (1525)</li>
-<li>chat.openai.com (1396)</li>
+<li>calendar.google.com (1530)</li>
+<li>www.facebook.com (1523)</li>
+<li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1344)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1229)</li>
+<li>bsky.app (1224)</li>
 <li>gmail.com (1049)</li>
 <li>web.whatsapp.com (1007)</li>
 <li>feedly.com (894)</li>
@@ -108,7 +108,17 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 08:28 casper.cs.rhul.ac.uk</li>
+<ul><li> 08:55 casper.cs.rhul.ac.uk</li>
+<li class='same'> 08:54 casper.cs.rhul.ac.uk</li>
+<li class='same'> 08:53 casper.cs.rhul.ac.uk</li>
+<li class='same'> 08:52 casper.cs.rhul.ac.uk</li>
+<li class='same'> 08:51 casper.cs.rhul.ac.uk</li>
+<li class='same'> 08:50 casper.cs.rhul.ac.uk</li>
+<li class='same'> 08:49 casper.cs.rhul.ac.uk</li>
+<li> 08:37 chatgpt.com</li>
+<li> 08:37 chat.openai.com</li>
+<li> 08:36 dashboards.rhul.ac.uk</li>
+<li> 08:28 casper.cs.rhul.ac.uk</li>
 <li class='same'> 08:18 casper.cs.rhul.ac.uk</li>
 <li> 08:15 www.linkedin.com</li>
 <li> 08:14 casper.cs.rhul.ac.uk</li>
@@ -13983,11 +13993,6 @@ With number of accesses/minutes in parentheses
 <li> 16:00 www.instagram.com</li>
 <li class='same'> 15:59 www.instagram.com</li>
 <li> 15:59 www.tiktok.com</li>
-<li> 15:59 www.google.com</li>
-<li> 15:58 www.instagram.com</li>
-<li> 15:58 www.google.com</li>
-<li> 15:58 www.instagram.com</li>
-<li> 15:58 www.google.com</li>
 <li> 15:58 www.instagram.com</li>
 <li class='same'> 15:57 www.instagram.com</li>
 <li> 15:57 instagram.com</li>
@@ -123851,30 +123856,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 14:01 www.facebook.com</li>
 <li class='same'> 14:00 www.facebook.com</li>
 <li class='same'> 13:59 www.facebook.com</li>
-<li class='same'> 13:58 www.facebook.com</li>
-<li class='same'> 13:52 www.facebook.com</li>
-<li> 13:52 bsky.app</li>
-<li> 13:51 <a href="https://en.wikipedia.org/wiki/Erica_Jong">Erica Jong - Wikipedia</a></li>
-<li> 13:51 www.google.com</li>
-<li> 13:51 bsky.app</li>
-<li class='same'> 13:49 bsky.app</li>
-<li> 13:49 mail.google.com</li>
-<li> 13:49 calendar.google.com</li>
-<li> 13:49 mail.google.com</li>
-<li class='same'> 13:39 mail.google.com</li>
-<li class='same'> 13:38 mail.google.com</li>
-<li class='same'> 13:37 mail.google.com</li>
-<li> 13:37 www.spotify.com</li>
-<li class='same'> 13:36 www.spotify.com</li>
-<li> 13:35 open.spotify.com</li>
-<li> 13:35 www.google.com</li>
-<li> 13:35 mail.google.com</li>
-<li> 13:33 bsky.app</li>
-<li> 13:33 mail.google.com</li>
-<li> 13:33 bsky.app</li>
-<li> 13:33 mail.google.com</li>
-<li class='same'> 13:32 mail.google.com</li>
-<li> 13:27 www.google.com</li>
-<li class='same'> 13:26 www.google.com</li>
-<li> 13:26 mail.google.com</li>
 </ul>
