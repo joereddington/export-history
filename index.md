@@ -69,8 +69,8 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (6006)</li>
-<li>mail.google.com (5044)</li>
-<li>duckduckgo.com (4294)</li>
+<li>mail.google.com (5043)</li>
+<li>duckduckgo.com (4295)</li>
 <li>www.google.com (4209)</li>
 <li>outlook.office.com (3640)</li>
 <li>outlook.office365.com (3479)</li>
@@ -80,13 +80,13 @@ With number of accesses/minutes in parentheses
 <li>moodle.royalholloway.ac.uk (2177)</li>
 <li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1530)</li>
-<li>www.facebook.com (1514)</li>
+<li>www.facebook.com (1512)</li>
 <li>chat.openai.com (1398)</li>
 <li>www.amazon.co.uk (1344)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1224)</li>
-<li>gmail.com (1049)</li>
-<li>web.whatsapp.com (1007)</li>
+<li>bsky.app (1223)</li>
+<li>gmail.com (1048)</li>
+<li>web.whatsapp.com (1006)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (857)</li>
 <li>mail.rhul.ac.uk (804)</li>
@@ -108,7 +108,9 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 14:39 chatgpt.com</li>
+<ul><li> 15:17 duckduckgo.com</li>
+<li> 15:05 casper.cs.rhul.ac.uk</li>
+<li> 14:39 chatgpt.com</li>
 <li> 14:39 chat.openai.com</li>
 <li> 14:35 <a href="https://en.wikipedia.org/w/index.php?watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;limit=500&amp;days=30&amp;enhanced=1&amp;title=Special%3AWatchlist&amp;urlversion=2">Watchlist - Wikipedia</a></li>
 <li> 14:35 <a href="https://en.wikipedia.org/w/index.php?title=Special:Watchlist&amp;watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;urlversion=2">Watchlist - Wikipedia</a></li>
@@ -123895,13 +123897,4 @@ With number of accesses/minutes in parentheses
 <li> 14:16 <a href="https://xkcd.com/">xkcd: Stargazing 5</a></li>
 <li> 14:14 www.giantitp.com</li>
 <li> 14:14 outlook.office365.com</li>
-<li> 14:14 <a href="https://joereddington.com/2024/11/12/q-and-a-lectures.html">Q and A Lectures | Joe Reddington</a></li>
-<li> 14:14 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 14:14 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 14:14 mail.google.com</li>
-<li> 14:14 gmail.com</li>
-<li> 14:13 bsky.app</li>
-<li> 14:13 web.whatsapp.com</li>
-<li> 14:13 www.facebook.com</li>
-<li class='same'> 14:12 www.facebook.com</li>
 </ul>
