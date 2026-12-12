@@ -71,25 +71,25 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (6004)</li>
 <li>mail.google.com (5043)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4207)</li>
+<li>www.google.com (4205)</li>
 <li>outlook.office.com (3638)</li>
-<li>outlook.office365.com (3475)</li>
-<li>docs.google.com (3133)</li>
-<li>chatgpt.com (3063)</li>
+<li>outlook.office365.com (3474)</li>
+<li>docs.google.com (3127)</li>
+<li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2542)</li>
 <li>moodle.royalholloway.ac.uk (2177)</li>
 <li>login.microsoftonline.com (1820)</li>
 <li>calendar.google.com (1530)</li>
 <li>www.facebook.com (1510)</li>
-<li>chat.openai.com (1398)</li>
-<li>www.amazon.co.uk (1344)</li>
+<li>chat.openai.com (1397)</li>
+<li>www.amazon.co.uk (1343)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1220)</li>
 <li>gmail.com (1048)</li>
-<li>web.whatsapp.com (1004)</li>
+<li>web.whatsapp.com (1003)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (842)</li>
-<li>mail.rhul.ac.uk (803)</li>
+<li>mail.rhul.ac.uk (802)</li>
 <li>rhul-my.sharepoint.com (765)</li>
 <li>rhul.sharepoint.com (733)</li>
 <li>forms.office.com (721)</li>
@@ -108,7 +108,14 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 08:11 learningonscreen.ac.uk</li>
+<ul><li> 08:59 www.amazon.co.uk</li>
+<li class='same'> 08:58 www.amazon.co.uk</li>
+<li class='same'> 08:57 www.amazon.co.uk</li>
+<li class='same'> 08:56 www.amazon.co.uk</li>
+<li class='same'> 08:55 www.amazon.co.uk</li>
+<li class='same'> 08:54 www.amazon.co.uk</li>
+<li> 08:32 learningonscreen.ac.uk</li>
+<li class='same'> 08:11 learningonscreen.ac.uk</li>
 <li class='same'> 08:10 learningonscreen.ac.uk</li>
 <li> 08:10 login.learningonscreen.ac.uk</li>
 <li> 08:10 connect.openathens.net</li>
@@ -123878,46 +123885,4 @@ With number of accesses/minutes in parentheses
 <li> 10:57 mail.google.com</li>
 <li> 10:57 gmail.com</li>
 <li> 10:57 outlook.office.com</li>
-<li> 10:57 outlook.office365.com</li>
-<li> 10:57 mail.rhul.ac.uk</li>
-</ul>
-
-<br>
-
-<ul><li> 07:17 docs.google.com</li>
-<li class='same'> 07:16 docs.google.com</li>
-<li class='same'> 07:07 docs.google.com</li>
-<li> 07:04 www.amazon.co.uk</li>
-<li> 07:03 docs.google.com</li>
-<li class='same'> 07:02 docs.google.com</li>
-<li> 07:01 www.amazon.co.uk</li>
-<li class='same'> 06:59 www.amazon.co.uk</li>
-<li class='same'> 06:55 www.amazon.co.uk</li>
-<li> 06:50 chatgpt.com</li>
-<li class='same'> 06:48 chatgpt.com</li>
-<li> 06:48 chat.openai.com</li>
-<li> 06:42 www.amazon.co.uk</li>
-<li class='same'> 06:40 www.amazon.co.uk</li>
-<li class='same'> 06:35 www.amazon.co.uk</li>
-<li> 06:35 adblockplus.org</li>
-<li> 06:35 docs.google.com</li>
-<li> 06:31 web.whatsapp.com</li>
-</ul>
-
-<H3>Wednesday, 18/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 19:00 www.victorinox.com</li>
-<li class='same'> 18:58 www.victorinox.com</li>
-<li class='same'> 18:55 www.victorinox.com</li>
-<li class='same'> 18:54 www.victorinox.com</li>
-<li> 18:54 www.google.com</li>
-<li> 18:54 www.victorinox.com</li>
-<li class='same'> 18:53 www.victorinox.com</li>
-<li> 18:53 www.google.com</li>
 </ul>
