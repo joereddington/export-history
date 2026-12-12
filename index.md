@@ -68,20 +68,20 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (6004)</li>
+<ol><li>www.reddit.com (6002)</li>
 <li>mail.google.com (5034)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4195)</li>
+<li>www.google.com (4192)</li>
 <li>outlook.office.com (3627)</li>
 <li>outlook.office365.com (3474)</li>
 <li>docs.google.com (3127)</li>
-<li>chatgpt.com (3060)</li>
-<li>www.linkedin.com (2542)</li>
+<li>chatgpt.com (3062)</li>
+<li>www.linkedin.com (2544)</li>
 <li>moodle.royalholloway.ac.uk (2177)</li>
 <li>login.microsoftonline.com (1820)</li>
 <li>calendar.google.com (1530)</li>
 <li>www.facebook.com (1490)</li>
-<li>chat.openai.com (1396)</li>
+<li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1344)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1214)</li>
@@ -108,7 +108,10 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:24 mail.google.com</li>
+<ul><li> 11:33 chatgpt.com</li>
+<li class='same'> 11:29 chatgpt.com</li>
+<li> 11:29 chat.openai.com</li>
+<li> 11:24 mail.google.com</li>
 <li> 11:24 gmail.com</li>
 <li> 11:22 www.linkedin.com</li>
 </ul>
@@ -881,7 +884,9 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 07:41 fast.com</li>
+<ul><li> 07:45 www.linkedin.com</li>
+<li class='same'> 07:43 www.linkedin.com</li>
+<li> 07:41 fast.com</li>
 </ul>
 
 <H3>Monday, 07/12/26</H3>
@@ -123783,19 +123788,4 @@ With number of accesses/minutes in parentheses
 <li> 07:15 www.reddit.com</li>
 <li class='same'> 07:14 www.reddit.com</li>
 <li class='same'> 07:13 www.reddit.com</li>
-<li class='same'> 07:12 www.reddit.com</li>
-</ul>
-
-<H3>Thursday, 19/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 20:48 www.google.com</li>
-<li class='same'> 20:47 www.google.com</li>
-<li> 20:38 www.reddit.com</li>
-<li> 20:38 www.google.com</li>
 </ul>
