@@ -68,28 +68,28 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (6006)</li>
+<ol><li>www.reddit.com (6004)</li>
 <li>mail.google.com (5043)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4209)</li>
-<li>outlook.office.com (3640)</li>
-<li>outlook.office365.com (3477)</li>
+<li>www.google.com (4207)</li>
+<li>outlook.office.com (3638)</li>
+<li>outlook.office365.com (3475)</li>
 <li>docs.google.com (3133)</li>
 <li>chatgpt.com (3063)</li>
-<li>www.linkedin.com (2540)</li>
+<li>www.linkedin.com (2542)</li>
 <li>moodle.royalholloway.ac.uk (2177)</li>
-<li>login.microsoftonline.com (1819)</li>
+<li>login.microsoftonline.com (1820)</li>
 <li>calendar.google.com (1530)</li>
-<li>www.facebook.com (1512)</li>
+<li>www.facebook.com (1510)</li>
 <li>chat.openai.com (1398)</li>
 <li>www.amazon.co.uk (1344)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1223)</li>
+<li>bsky.app (1220)</li>
 <li>gmail.com (1048)</li>
-<li>web.whatsapp.com (1006)</li>
+<li>web.whatsapp.com (1004)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (842)</li>
-<li>mail.rhul.ac.uk (804)</li>
+<li>mail.rhul.ac.uk (803)</li>
 <li>rhul-my.sharepoint.com (765)</li>
 <li>rhul.sharepoint.com (733)</li>
 <li>forms.office.com (721)</li>
@@ -104,7 +104,38 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Saturday, 12/12/26</H3>
+
+<br>
+
+<ul><li> 08:11 learningonscreen.ac.uk</li>
+<li class='same'> 08:10 learningonscreen.ac.uk</li>
+<li> 08:10 login.learningonscreen.ac.uk</li>
+<li> 08:10 connect.openathens.net</li>
+<li> 08:10 auth.learningonscreen.ac.uk</li>
+<li> 08:10 login.openathens.net</li>
+<li> 08:10 login.microsoftonline.com</li>
+<li> 08:10 device.login.microsoftonline.com</li>
+<li> 08:10 login.openathens.net</li>
+<li> 08:10 connect.openathens.net</li>
+<li> 08:10 auth.learningonscreen.ac.uk</li>
+<li> 08:10 login.learningonscreen.ac.uk</li>
+<li> 08:10 learningonscreen.ac.uk</li>
+<li> 08:10 auth.learningonscreen.ac.uk</li>
+<li> 08:10 learningonscreen.ac.uk</li>
+<li> 08:10 auth.learningonscreen.ac.uk</li>
+<li> 08:10 learningonscreen.ac.uk</li>
+<li> 08:10 www.linkedin.com</li>
+<li class='same'> 08:09 www.linkedin.com</li>
+<li> 08:09 192.168.178.1</li>
+<li class='same'> 08:08 192.168.178.1</li>
+</ul>
+
 <H3>Friday, 11/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -123889,32 +123920,4 @@ With number of accesses/minutes in parentheses
 <li> 18:54 www.victorinox.com</li>
 <li class='same'> 18:53 www.victorinox.com</li>
 <li> 18:53 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 18:01 www.facebook.com</li>
-<li class='same'> 18:00 www.facebook.com</li>
-<li> 17:53 bsky.app</li>
-<li> 17:53 web.whatsapp.com</li>
-</ul>
-
-<br>
-
-<ul><li> 16:48 bsky.app</li>
-<li> 16:47 outlook.office.com</li>
-<li> 16:46 outlook.office365.com</li>
-<li> 16:46 outlook.office.com</li>
-<li> 16:46 mail.rhul.ac.uk</li>
-<li> 16:46 web.whatsapp.com</li>
-<li> 16:46 www.reddit.com</li>
-<li class='same'> 16:41 www.reddit.com</li>
-<li> 16:41 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 15:39 bsky.app</li>
-<li> 15:37 outlook.office365.com</li>
-<li> 15:17 www.google.com</li>
 </ul>
