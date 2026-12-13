@@ -69,9 +69,9 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5999)</li>
-<li>mail.google.com (5019)</li>
+<li>mail.google.com (5018)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4177)</li>
+<li>www.google.com (4176)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3467)</li>
 <li>docs.google.com (3124)</li>
@@ -80,12 +80,12 @@ With number of accesses/minutes in parentheses
 <li>moodle.royalholloway.ac.uk (2175)</li>
 <li>login.microsoftonline.com (1820)</li>
 <li>calendar.google.com (1528)</li>
-<li>www.facebook.com (1482)</li>
+<li>www.facebook.com (1481)</li>
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1201)</li>
-<li>gmail.com (1041)</li>
+<li>bsky.app (1200)</li>
+<li>gmail.com (1040)</li>
 <li>web.whatsapp.com (996)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (842)</li>
@@ -96,7 +96,7 @@ With number of accesses/minutes in parentheses
 <li>fritz.box (597)</li>
 <li>m365.cloud.microsoft (562)</li>
 <li>adfs.herts.ac.uk (455)</li>
-<li>www.theguardian.com (445)</li>
+<li>www.theguardian.com (444)</li>
 <li>localhost:8443 (437)</li>
 
 
@@ -123606,15 +123606,4 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 14:57 mail.google.com</li>
-<li class='same'> 14:56 mail.google.com</li>
-<li> 14:56 gmail.com</li>
-<li> 14:31 m.youtube.com</li>
-<li> 14:31 www.google.com</li>
-<li> 14:31 www.theguardian.com</li>
-</ul>
-
-<br>
-
-<ul><li> 13:25 www.facebook.com</li>
-<li> 13:25 bsky.app</li>
 </ul>
