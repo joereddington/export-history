@@ -69,9 +69,9 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5999)</li>
-<li>mail.google.com (5018)</li>
+<li>mail.google.com (5016)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4176)</li>
+<li>www.google.com (4175)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3467)</li>
 <li>docs.google.com (3124)</li>
@@ -84,7 +84,7 @@ With number of accesses/minutes in parentheses
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1200)</li>
+<li>bsky.app (1196)</li>
 <li>gmail.com (1040)</li>
 <li>web.whatsapp.com (996)</li>
 <li>feedly.com (894)</li>
@@ -123594,16 +123594,4 @@ With number of accesses/minutes in parentheses
 <li> 16:05 bsky.app</li>
 <li> 16:03 www.google.com</li>
 <li> 16:03 bsky.app</li>
-<li> 15:55 www.leshuttle.com</li>
-<li> 15:55 www.google.com</li>
-<li> 15:54 bsky.app</li>
-<li class='same'> 15:53 bsky.app</li>
-<li class='same'> 15:52 bsky.app</li>
-<li> 15:52 mail.google.com</li>
-<li> 15:52 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li> 14:57 mail.google.com</li>
 </ul>
