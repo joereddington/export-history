@@ -68,24 +68,24 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (6002)</li>
-<li>mail.google.com (5034)</li>
+<ol><li>www.reddit.com (5999)</li>
+<li>mail.google.com (5032)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4192)</li>
+<li>www.google.com (4187)</li>
 <li>outlook.office.com (3627)</li>
-<li>outlook.office365.com (3474)</li>
-<li>docs.google.com (3127)</li>
+<li>outlook.office365.com (3469)</li>
+<li>docs.google.com (3125)</li>
 <li>chatgpt.com (3062)</li>
 <li>www.linkedin.com (2544)</li>
 <li>moodle.royalholloway.ac.uk (2177)</li>
 <li>login.microsoftonline.com (1820)</li>
-<li>calendar.google.com (1530)</li>
+<li>calendar.google.com (1529)</li>
 <li>www.facebook.com (1490)</li>
 <li>chat.openai.com (1397)</li>
-<li>www.amazon.co.uk (1344)</li>
+<li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1214)</li>
-<li>gmail.com (1046)</li>
+<li>gmail.com (1044)</li>
 <li>web.whatsapp.com (1000)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (842)</li>
@@ -123715,77 +123715,4 @@ With number of accesses/minutes in parentheses
 <li> 11:02 bsky.app</li>
 <li> 10:45 www.google.com</li>
 <li> 10:42 www.tax.service.gov.uk</li>
-<li class='same'> 10:37 www.tax.service.gov.uk</li>
-<li> 10:37 www.access.service.gov.uk</li>
-<li> 10:36 www.tax.service.gov.uk</li>
-<li> 10:35 drive.google.com</li>
-<li> 10:34 www.tax.service.gov.uk</li>
-<li> 10:34 www.access.service.gov.uk</li>
-<li> 10:15 myview.rhul.zellis.com</li>
-<li> 10:12 www.gov.uk</li>
-<li> 10:12 www.google.com</li>
-<li> 10:10 www.tax.service.gov.uk</li>
-<li class='same'> 10:09 www.tax.service.gov.uk</li>
-<li class='same'> 10:08 www.tax.service.gov.uk</li>
-<li class='same'> 10:07 www.tax.service.gov.uk</li>
-<li class='same'> 10:06 www.tax.service.gov.uk</li>
-<li> 10:05 www.google.com</li>
-<li> 10:05 www.tax.service.gov.uk</li>
-<li class='same'> 10:04 www.tax.service.gov.uk</li>
-<li> 10:03 www.gov.uk</li>
-<li> 10:03 www.tax.service.gov.uk</li>
-<li class='same'> 10:02 www.tax.service.gov.uk</li>
-<li class='same'> 10:01 www.tax.service.gov.uk</li>
-<li class='same'> 10:00 www.tax.service.gov.uk</li>
-<li class='same'> 09:59 www.tax.service.gov.uk</li>
-<li class='same'> 09:58 www.tax.service.gov.uk</li>
-<li class='same'> 09:57 www.tax.service.gov.uk</li>
-<li class='same'> 09:56 www.tax.service.gov.uk</li>
-<li class='same'> 09:55 www.tax.service.gov.uk</li>
-<li> 09:55 myview.rhul.zellis.com</li>
-<li class='same'> 09:54 myview.rhul.zellis.com</li>
-<li class='same'> 09:53 myview.rhul.zellis.com</li>
-<li> 09:52 mail.google.com</li>
-<li> 09:52 gmail.com</li>
-<li> 09:47 www.tax.service.gov.uk</li>
-<li class='same'> 09:46 www.tax.service.gov.uk</li>
-<li class='same'> 09:45 www.tax.service.gov.uk</li>
-<li> 09:44 mail.google.com</li>
-<li> 09:44 accounts.google.com</li>
-<li> 09:44 gmail.com</li>
-<li> 09:44 www.tax.service.gov.uk</li>
-<li class='same'> 09:43 www.tax.service.gov.uk</li>
-<li> 09:42 calendar.google.com</li>
-<li> 09:42 outlook.office365.com</li>
-<li class='same'> 09:41 outlook.office365.com</li>
-<li> 09:40 www.amazon.co.uk</li>
-<li> 09:40 www.access.service.gov.uk</li>
-<li> 09:40 www.amazon.co.uk</li>
-<li> 09:39 www.tax.service.gov.uk</li>
-<li class='same'> 09:24 www.tax.service.gov.uk</li>
-<li> 09:11 www.access.service.gov.uk</li>
-<li> 09:11 outlook.office365.com</li>
-<li class='same'> 09:10 outlook.office365.com</li>
-<li class='same'> 09:09 outlook.office365.com</li>
-<li> 09:09 www.access.service.gov.uk</li>
-<li> 09:09 www.gov.uk</li>
-<li> 09:08 www.google.com</li>
-<li> 09:04 docs.google.com</li>
-<li> 09:04 drive.google.com</li>
-<li> 09:03 docs.google.com</li>
-<li> 09:00 www.amazon.co.uk</li>
-<li class='same'> 08:59 www.amazon.co.uk</li>
-<li class='same'> 08:58 www.amazon.co.uk</li>
-<li class='same'> 08:57 www.amazon.co.uk</li>
-<li> 08:55 www.bbcgoodfood.com</li>
-<li> 08:55 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 07:17 www.nature.com</li>
-<li> 07:17 www.google.com</li>
-<li> 07:15 www.reddit.com</li>
-<li class='same'> 07:14 www.reddit.com</li>
-<li class='same'> 07:13 www.reddit.com</li>
 </ul>
