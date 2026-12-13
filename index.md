@@ -68,10 +68,10 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5999)</li>
+<ol><li>www.reddit.com (5998)</li>
 <li>mail.google.com (5016)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4171)</li>
+<li>www.google.com (4169)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3467)</li>
 <li>docs.google.com (3124)</li>
@@ -79,15 +79,15 @@ With number of accesses/minutes in parentheses
 <li>www.linkedin.com (2542)</li>
 <li>moodle.royalholloway.ac.uk (2175)</li>
 <li>login.microsoftonline.com (1820)</li>
-<li>calendar.google.com (1528)</li>
-<li>www.facebook.com (1477)</li>
+<li>calendar.google.com (1527)</li>
+<li>www.facebook.com (1474)</li>
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1337)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1176)</li>
+<li>bsky.app (1174)</li>
 <li>gmail.com (1040)</li>
 <li>web.whatsapp.com (994)</li>
-<li>feedly.com (894)</li>
+<li>feedly.com (893)</li>
 <li>tvtropes.org (842)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
@@ -123532,34 +123532,4 @@ With number of accesses/minutes in parentheses
 <li> 07:11 <a href="https://www.youtube.com/">(184) YouTube</a></li>
 <li> 07:11 www.facebook.com</li>
 <li> 07:11 feedly.com</li>
-<li class='same'> 07:10 feedly.com</li>
-<li> 07:09 bsky.app</li>
-<li> 06:55 www.facebook.com</li>
-<li class='same'> 06:54 www.facebook.com</li>
-<li class='same'> 06:50 www.facebook.com</li>
-<li> 06:49 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li> 00:00 calendar.google.com</li>
-</ul>
-
-<H3>Friday, 20/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 22:13 www.google.com</li>
-<li> 22:12 www.reddit.com</li>
-<li> 22:12 www.google.com</li>
-<li> 22:12 place.stepforwardluton.co.uk</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 17:23 place.stepforwardluton.co.uk</li>
 </ul>
