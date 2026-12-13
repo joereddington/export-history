@@ -69,24 +69,24 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5999)</li>
-<li>mail.google.com (5029)</li>
+<li>mail.google.com (5027)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4185)</li>
+<li>www.google.com (4184)</li>
 <li>outlook.office.com (3615)</li>
 <li>outlook.office365.com (3468)</li>
 <li>docs.google.com (3125)</li>
-<li>chatgpt.com (3062)</li>
-<li>www.linkedin.com (2544)</li>
-<li>moodle.royalholloway.ac.uk (2176)</li>
+<li>chatgpt.com (3061)</li>
+<li>www.linkedin.com (2542)</li>
+<li>moodle.royalholloway.ac.uk (2175)</li>
 <li>login.microsoftonline.com (1820)</li>
 <li>calendar.google.com (1529)</li>
 <li>www.facebook.com (1490)</li>
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1213)</li>
-<li>gmail.com (1044)</li>
-<li>web.whatsapp.com (999)</li>
+<li>bsky.app (1210)</li>
+<li>gmail.com (1043)</li>
+<li>web.whatsapp.com (998)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (842)</li>
 <li>mail.rhul.ac.uk (801)</li>
@@ -108,7 +108,7 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li class='same'> 11:33 chatgpt.com</li>
+<ul><li> 11:33 chatgpt.com</li>
 <li class='same'> 11:29 chatgpt.com</li>
 <li> 11:29 chat.openai.com</li>
 <li> 11:24 mail.google.com</li>
@@ -123667,24 +123667,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 12:03 www.google.com</li>
 <li class='same'> 12:02 www.google.com</li>
 <li> 12:02 bsky.app</li>
-<li> 12:02 mail.google.com</li>
-<li class='same'> 12:00 mail.google.com</li>
-<li> 12:00 gmail.com</li>
-<li> 12:00 bsky.app</li>
-<li> 12:00 live.opayo.eu.elavon.com</li>
-<li class='same'> 11:59 live.opayo.eu.elavon.com</li>
-<li class='same'> 11:58 live.opayo.eu.elavon.com</li>
-<li> 11:58 bookings.orbitaltrampolinepark.co.uk</li>
-<li> 11:57 web.whatsapp.com</li>
-<li> 11:55 bookings.orbitaltrampolinepark.co.uk</li>
-<li> 11:55 www.orbitaltrampolinepark.co.uk</li>
-<li> 11:55 bookings.orbitaltrampolinepark.co.uk</li>
-<li> 11:55 www.orbitaltrampolinepark.co.uk</li>
-<li> 11:55 www.google.com</li>
-<li> 11:54 bsky.app</li>
-<li class='same'> 11:53 bsky.app</li>
-<li> 11:53 www.linkedin.com</li>
-<li class='same'> 11:52 www.linkedin.com</li>
-<li> 11:52 moodle.royalholloway.ac.uk</li>
-<li> 11:51 chatgpt.com</li>
 </ul>
