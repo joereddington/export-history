@@ -71,7 +71,7 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5999)</li>
 <li>mail.google.com (5016)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4175)</li>
+<li>www.google.com (4172)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3467)</li>
 <li>docs.google.com (3124)</li>
@@ -80,11 +80,11 @@ With number of accesses/minutes in parentheses
 <li>moodle.royalholloway.ac.uk (2175)</li>
 <li>login.microsoftonline.com (1820)</li>
 <li>calendar.google.com (1528)</li>
-<li>www.facebook.com (1481)</li>
+<li>www.facebook.com (1478)</li>
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1196)</li>
+<li>bsky.app (1185)</li>
 <li>gmail.com (1040)</li>
 <li>web.whatsapp.com (996)</li>
 <li>feedly.com (894)</li>
@@ -123577,21 +123577,4 @@ With number of accesses/minutes in parentheses
 <li> 16:31 bsky.app</li>
 <li class='same'> 16:30 bsky.app</li>
 <li class='same'> 16:29 bsky.app</li>
-<li class='same'> 16:28 bsky.app</li>
-<li> 16:28 www.google.com</li>
-<li> 16:27 bsky.app</li>
-<li class='same'> 16:26 bsky.app</li>
-<li> 16:26 www.facebook.com</li>
-<li class='same'> 16:23 www.facebook.com</li>
-<li> 16:23 www.google.com</li>
-<li> 16:21 bsky.app</li>
-<li class='same'> 16:20 bsky.app</li>
-<li class='same'> 16:16 bsky.app</li>
-<li class='same'> 16:13 bsky.app</li>
-<li class='same'> 16:10 bsky.app</li>
-<li class='same'> 16:09 bsky.app</li>
-<li> 16:07 www.facebook.com</li>
-<li> 16:05 bsky.app</li>
-<li> 16:03 www.google.com</li>
-<li> 16:03 bsky.app</li>
 </ul>
