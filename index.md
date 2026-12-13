@@ -69,11 +69,11 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5999)</li>
-<li>mail.google.com (5024)</li>
+<li>mail.google.com (5019)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4179)</li>
-<li>outlook.office.com (3615)</li>
-<li>outlook.office365.com (3468)</li>
+<li>www.google.com (4177)</li>
+<li>outlook.office.com (3613)</li>
+<li>outlook.office365.com (3467)</li>
 <li>docs.google.com (3124)</li>
 <li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2542)</li>
@@ -84,19 +84,19 @@ With number of accesses/minutes in parentheses
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1208)</li>
-<li>gmail.com (1042)</li>
-<li>web.whatsapp.com (997)</li>
+<li>bsky.app (1201)</li>
+<li>gmail.com (1041)</li>
+<li>web.whatsapp.com (996)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (842)</li>
-<li>mail.rhul.ac.uk (801)</li>
+<li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (733)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
 <li>m365.cloud.microsoft (562)</li>
 <li>adfs.herts.ac.uk (455)</li>
-<li>www.theguardian.com (446)</li>
+<li>www.theguardian.com (445)</li>
 <li>localhost:8443 (437)</li>
 
 
@@ -123617,25 +123617,4 @@ With number of accesses/minutes in parentheses
 
 <ul><li> 13:25 www.facebook.com</li>
 <li> 13:25 bsky.app</li>
-<li> 13:19 www.google.com</li>
-<li> 13:18 bsky.app</li>
-<li class='same'> 13:17 bsky.app</li>
-<li class='same'> 13:15 bsky.app</li>
-<li class='same'> 13:12 bsky.app</li>
-<li> 13:09 www.theguardian.com</li>
-<li> 13:04 www.google.com</li>
-<li> 12:57 mail.google.com</li>
-<li class='same'> 12:56 mail.google.com</li>
-<li class='same'> 12:55 mail.google.com</li>
-<li> 12:55 web.whatsapp.com</li>
-<li> 12:55 mail.google.com</li>
-<li class='same'> 12:54 mail.google.com</li>
-<li> 12:54 gmail.com</li>
-<li> 12:54 outlook.office.com</li>
-<li> 12:54 outlook.office365.com</li>
-<li> 12:54 outlook.office.com</li>
-<li> 12:54 mail.rhul.ac.uk</li>
-<li> 12:52 bsky.app</li>
-<li class='same'> 12:51 bsky.app</li>
-<li class='same'> 12:49 bsky.app</li>
 </ul>
