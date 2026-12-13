@@ -72,16 +72,16 @@ With number of accesses/minutes in parentheses
 <li>mail.google.com (5029)</li>
 <li>duckduckgo.com (4295)</li>
 <li>www.google.com (4185)</li>
-<li>outlook.office.com (3617)</li>
+<li>outlook.office.com (3615)</li>
 <li>outlook.office365.com (3468)</li>
 <li>docs.google.com (3125)</li>
 <li>chatgpt.com (3062)</li>
 <li>www.linkedin.com (2544)</li>
-<li>moodle.royalholloway.ac.uk (2177)</li>
+<li>moodle.royalholloway.ac.uk (2176)</li>
 <li>login.microsoftonline.com (1820)</li>
 <li>calendar.google.com (1529)</li>
 <li>www.facebook.com (1490)</li>
-<li>chat.openai.com (1397)</li>
+<li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1213)</li>
@@ -108,7 +108,7 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:33 chatgpt.com</li>
+<ul><li class='same'> 11:33 chatgpt.com</li>
 <li class='same'> 11:29 chatgpt.com</li>
 <li> 11:29 chat.openai.com</li>
 <li> 11:24 mail.google.com</li>
@@ -123687,8 +123687,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 11:52 www.linkedin.com</li>
 <li> 11:52 moodle.royalholloway.ac.uk</li>
 <li> 11:51 chatgpt.com</li>
-<li> 11:51 chat.openai.com</li>
-<li> 11:50 moodle.royalholloway.ac.uk</li>
-<li> 11:49 outlook.office.com</li>
-<li class='same'> 11:48 outlook.office.com</li>
 </ul>
