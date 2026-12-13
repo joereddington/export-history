@@ -69,24 +69,24 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5999)</li>
-<li>mail.google.com (5027)</li>
+<li>mail.google.com (5024)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4184)</li>
+<li>www.google.com (4179)</li>
 <li>outlook.office.com (3615)</li>
 <li>outlook.office365.com (3468)</li>
-<li>docs.google.com (3125)</li>
+<li>docs.google.com (3124)</li>
 <li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2542)</li>
 <li>moodle.royalholloway.ac.uk (2175)</li>
 <li>login.microsoftonline.com (1820)</li>
-<li>calendar.google.com (1529)</li>
-<li>www.facebook.com (1490)</li>
+<li>calendar.google.com (1528)</li>
+<li>www.facebook.com (1482)</li>
 <li>chat.openai.com (1396)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1210)</li>
-<li>gmail.com (1043)</li>
-<li>web.whatsapp.com (998)</li>
+<li>bsky.app (1208)</li>
+<li>gmail.com (1042)</li>
+<li>web.whatsapp.com (997)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (842)</li>
 <li>mail.rhul.ac.uk (801)</li>
@@ -123638,33 +123638,4 @@ With number of accesses/minutes in parentheses
 <li> 12:52 bsky.app</li>
 <li class='same'> 12:51 bsky.app</li>
 <li class='same'> 12:49 bsky.app</li>
-<li> 12:48 bluesky-thread-composer.pages.dev</li>
-<li> 12:46 www.facebook.com</li>
-<li class='same'> 12:45 www.facebook.com</li>
-<li> 12:45 bluesky-thread-composer.pages.dev</li>
-<li> 12:45 www.facebook.com</li>
-<li> 12:39 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 12:37 www.facebook.com</li>
-<li> 12:35 calendar.google.com</li>
-<li> 12:31 www.facebook.com</li>
-<li class='same'> 12:30 www.facebook.com</li>
-<li> 12:30 facebook.com</li>
-<li> 12:21 www.facebook.com</li>
-<li> 12:19 docs.google.com</li>
-<li> 12:14 www.facebook.com</li>
-<li> 12:13 <a href="https://joereddington.com/2024/12/13/gratitude.html">Gratitude | Joe Reddington</a></li>
-<li> 12:13 mail.google.com</li>
-<li class='same'> 12:12 mail.google.com</li>
-<li> 12:12 gmail.com</li>
-<li> 12:12 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 12:12 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 12:11 web.whatsapp.com</li>
-<li> 12:08 bsky.app</li>
-<li> 12:08 mail.google.com</li>
-<li> 12:07 www.google.com</li>
-<li class='same'> 12:06 www.google.com</li>
-<li class='same'> 12:04 www.google.com</li>
-<li class='same'> 12:03 www.google.com</li>
-<li class='same'> 12:02 www.google.com</li>
-<li> 12:02 bsky.app</li>
 </ul>
