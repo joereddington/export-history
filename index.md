@@ -68,26 +68,26 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5998)</li>
-<li>mail.google.com (5016)</li>
+<ol><li>www.reddit.com (5996)</li>
+<li>mail.google.com (5014)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4169)</li>
+<li>www.google.com (4158)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3467)</li>
-<li>docs.google.com (3124)</li>
+<li>docs.google.com (3121)</li>
 <li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2542)</li>
+<li>www.linkedin.com (2540)</li>
 <li>moodle.royalholloway.ac.uk (2175)</li>
 <li>login.microsoftonline.com (1820)</li>
 <li>calendar.google.com (1527)</li>
-<li>www.facebook.com (1474)</li>
+<li>www.facebook.com (1469)</li>
 <li>chat.openai.com (1396)</li>
-<li>www.amazon.co.uk (1337)</li>
+<li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1174)</li>
-<li>gmail.com (1040)</li>
-<li>web.whatsapp.com (994)</li>
-<li>feedly.com (893)</li>
+<li>bsky.app (1163)</li>
+<li>gmail.com (1039)</li>
+<li>web.whatsapp.com (992)</li>
+<li>feedly.com (892)</li>
 <li>tvtropes.org (842)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
@@ -123433,103 +123433,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 11:57 www.facebook.com</li>
 <li class='same'> 11:56 www.facebook.com</li>
 <li class='same'> 11:55 www.facebook.com</li>
-<li class='same'> 11:54 www.facebook.com</li>
-<li class='same'> 11:53 www.facebook.com</li>
-<li> 11:52 web.whatsapp.com</li>
-<li> 11:52 www.google.com</li>
-<li> 11:51 www.facebook.com</li>
-<li class='same'> 11:50 www.facebook.com</li>
-<li> 11:49 bsky.app</li>
-<li class='same'> 11:48 bsky.app</li>
-<li> 11:48 mail.google.com</li>
-<li> 11:47 www.parkrun.org.uk</li>
-<li class='same'> 11:46 www.parkrun.org.uk</li>
-<li class='same'> 11:21 www.parkrun.org.uk</li>
-<li> 11:20 mail.google.com</li>
-<li> 11:20 gmail.com</li>
-</ul>
-
-<br>
-
-<ul><li> 08:06 docs.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 07:01 www.google.com</li>
-</ul>
-
-<H3>Saturday, 21/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 21:12 bsky.app</li>
-<li> 21:10 www.tripadvisor.ie</li>
-<li> 21:10 plandisney.disney.go.com</li>
-<li> 21:10 www.tripadvisor.co.uk</li>
-<li> 21:09 web.whatsapp.com</li>
-<li> 21:09 plandisney.disney.go.com</li>
-<li> 21:09 www.reddit.com</li>
-<li> 21:06 www.google.com</li>
-<li> 21:04 bsky.app</li>
-<li> 21:03 www.easyjet.com</li>
-<li> 21:02 www.google.com</li>
-<li class='same'> 20:47 www.google.com</li>
-<li class='same'> 20:45 www.google.com</li>
-<li class='same'> 20:44 www.google.com</li>
-<li> 20:41 www.google.co.uk</li>
-<li> 20:41 www.google.com</li>
-<li> 20:41 www.leshuttle.com</li>
-<li> 20:41 www.google.com</li>
-<li> 20:37 docs.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 18:15 www.google.com</li>
-<li> 18:15 <a href="https://joereddington.com/gifts">Gifts I love | Joe Reddington</a></li>
-<li> 18:15 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 07:59 support.google.com</li>
-<li> 07:58 www.amazon.co.uk</li>
-<li> 07:58 docs.google.com</li>
-<li> 07:58 www.linkedin.com</li>
-<li class='same'> 07:57 www.linkedin.com</li>
-<li> 07:57 open.spotify.com</li>
-<li> 07:56 linktr.ee</li>
-<li> 07:56 bsky.app</li>
-<li class='same'> 07:55 bsky.app</li>
-<li class='same'> 07:53 bsky.app</li>
-<li class='same'> 07:52 bsky.app</li>
-<li class='same'> 07:51 bsky.app</li>
-<li> 07:44 <a href="https://www.youtube.com/watch?v=x4u40zmCEd8">Unveiling The Truth: Does Intermittent Fasting Really Deliver Results? - YouTube</a></li>
-<li> 07:43 <a href="https://www.youtube.com/results?search_query=mike+israetel+intermittent+fasting">(40) mike israetel intermittent fasting - YouTube</a></li>
-<li> 07:43 <a href="https://www.youtube.com/watch?v=4GuEj2ii-m4">(40) Why You Actually Aren&#x27;t Training To Failure (And You Shouldn&#x27;t) - YouTube</a></li>
-<li> 07:43 <a href="https://www.youtube.com/shorts/c7sl3xYE450">(40) You Can’t Do 38 Pull-Ups - YouTube</a></li>
-<li> 07:43 <a href="https://www.youtube.com/shorts/MJwSxjy3To0">(40) 3 Steps To More Pullups - YouTube</a></li>
-<li> 07:43 <a href="https://www.youtube.com/shorts/c7sl3xYE450">(40) You Can’t Do 38 Pull-Ups - YouTube</a></li>
-<li> 07:43 <a href="https://www.youtube.com/shorts/Ez-TKdrFWD0">(40) Maximizing Assisted Pull-Ups with Dr. Mike #fitness #workout #bodybuilding - YouTube</a></li>
-<li> 07:43 <a href="https://www.youtube.com/shorts/Oi3bW9nQmGI">(40) ✅ HOW to do CHIN UPS - YouTube</a></li>
-<li> 07:42 <a href="https://www.youtube.com/shorts/Ez-TKdrFWD0">(40) Maximizing Assisted Pull-Ups with Dr. Mike #fitness #workout #bodybuilding - YouTube</a></li>
-<li> 07:41 <a href="https://www.youtube.com/shorts/c7sl3xYE450">(40) You Can’t Do 38 Pull-Ups - YouTube</a></li>
-<li> 07:41 <a href="https://www.youtube.com/shorts/MJwSxjy3To0">(40) 3 Steps To More Pullups - YouTube</a></li>
-<li> 07:40 <a href="https://www.youtube.com/shorts/ZLGfThbM-dE">(40) The BEST Way to Do Pullups - YouTube</a></li>
-<li> 07:40 <a href="https://www.youtube.com/results?search_query=Israetel++chin+ups">(40) Israetel chin ups - YouTube</a></li>
-<li> 07:35 <a href="https://www.youtube.com/watch?v=5aRHy5ZPjwk">(40) Maximize Pushups FOR CHEST Growth | Targeting The Muscle - YouTube</a></li>
-<li> 07:34 <a href="https://www.youtube.com/results?search_query=Israetel+push+ups+chin+ups">(40) Israetel push ups chin ups - YouTube</a></li>
-<li> 07:28 bsky.app</li>
-<li> 07:19 www.reddit.com</li>
-<li> 07:19 reddit.com</li>
-<li> 07:19 bsky.app</li>
-<li> 07:11 <a href="https://www.youtube.com/watch?v=vKJrvuPBP1I">(40) Exercise Scientist Critiques Chris Pratt&#x27;s INSANE Transformation - YouTube</a></li>
-<li> 07:11 <a href="https://www.youtube.com/">(184) YouTube</a></li>
-<li> 07:11 www.facebook.com</li>
-<li> 07:11 feedly.com</li>
 </ul>
