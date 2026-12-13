@@ -69,11 +69,11 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5999)</li>
-<li>mail.google.com (5032)</li>
+<li>mail.google.com (5029)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4187)</li>
-<li>outlook.office.com (3627)</li>
-<li>outlook.office365.com (3469)</li>
+<li>www.google.com (4185)</li>
+<li>outlook.office.com (3617)</li>
+<li>outlook.office365.com (3468)</li>
 <li>docs.google.com (3125)</li>
 <li>chatgpt.com (3062)</li>
 <li>www.linkedin.com (2544)</li>
@@ -84,13 +84,13 @@ With number of accesses/minutes in parentheses
 <li>chat.openai.com (1397)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1214)</li>
+<li>bsky.app (1213)</li>
 <li>gmail.com (1044)</li>
-<li>web.whatsapp.com (1000)</li>
+<li>web.whatsapp.com (999)</li>
 <li>feedly.com (894)</li>
 <li>tvtropes.org (842)</li>
-<li>mail.rhul.ac.uk (802)</li>
-<li>rhul-my.sharepoint.com (762)</li>
+<li>mail.rhul.ac.uk (801)</li>
+<li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (733)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (597)</li>
@@ -13975,7 +13975,6 @@ With number of accesses/minutes in parentheses
 <li> 19:06 192.168.178.1</li>
 <li> 18:43 learningonscreen.ac.uk</li>
 <li class='same'> 18:42 learningonscreen.ac.uk</li>
-<li class='same'> 18:41 learningonscreen.ac.uk</li>
 <li> 18:30 www.parkrun.org.uk</li>
 <li> 18:30 <a href="https://en.wikipedia.org/wiki/Westfield_London">Westfield London - Wikipedia</a></li>
 </ul>
@@ -123692,27 +123691,4 @@ With number of accesses/minutes in parentheses
 <li> 11:50 moodle.royalholloway.ac.uk</li>
 <li> 11:49 outlook.office.com</li>
 <li class='same'> 11:48 outlook.office.com</li>
-<li> 11:44 www.google.com</li>
-<li> 11:41 web.whatsapp.com</li>
-<li> 11:41 outlook.office.com</li>
-<li class='same'> 11:39 outlook.office.com</li>
-<li> 11:37 rhul-my.sharepoint.com</li>
-<li> 11:37 outlook.office.com</li>
-<li class='same'> 11:36 outlook.office.com</li>
-<li class='same'> 11:31 outlook.office.com</li>
-<li> 11:30 projects.cs.rhul.ac.uk</li>
-<li> 11:22 outlook.office.com</li>
-<li class='same'> 11:06 outlook.office.com</li>
-<li class='same'> 11:05 outlook.office.com</li>
-<li class='same'> 11:04 outlook.office.com</li>
-<li> 11:04 outlook.office365.com</li>
-<li> 11:04 outlook.office.com</li>
-<li> 11:03 mail.rhul.ac.uk</li>
-<li> 11:03 mail.google.com</li>
-<li> 11:03 jamesplaces.us2.list-manage.com</li>
-<li> 11:03 mail.google.com</li>
-<li class='same'> 11:02 mail.google.com</li>
-<li> 11:02 bsky.app</li>
-<li> 10:45 www.google.com</li>
-<li> 10:42 www.tax.service.gov.uk</li>
 </ul>
