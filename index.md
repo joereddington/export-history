@@ -71,14 +71,14 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5014)</li>
 <li>duckduckgo.com (4295)</li>
-<li>www.google.com (4158)</li>
+<li>www.google.com (4156)</li>
 <li>outlook.office.com (3613)</li>
-<li>outlook.office365.com (3467)</li>
+<li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3121)</li>
 <li>chatgpt.com (3061)</li>
 <li>www.linkedin.com (2540)</li>
 <li>moodle.royalholloway.ac.uk (2175)</li>
-<li>login.microsoftonline.com (1820)</li>
+<li>login.microsoftonline.com (1817)</li>
 <li>calendar.google.com (1527)</li>
 <li>www.facebook.com (1469)</li>
 <li>chat.openai.com (1396)</li>
@@ -13683,8 +13683,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 18:02 outlook.office365.com</li>
 <li class='same'> 18:01 outlook.office365.com</li>
 <li class='same'> 18:00 outlook.office365.com</li>
-<li> 18:00 login.microsoftonline.com</li>
-<li> 18:00 outlook.office365.com</li>
 <li> 18:00 fast.com</li>
 </ul>
 
@@ -13693,7 +13691,6 @@ With number of accesses/minutes in parentheses
 <ul><li> 16:55 www.reddit.com</li>
 <li class='same'> 16:53 www.reddit.com</li>
 <li> 16:51 rhul.sharepoint.com</li>
-<li> 16:51 login.microsoftonline.com</li>
 <li> 16:51 device.login.microsoftonline.com</li>
 <li> 16:51 rhul.sharepoint.com</li>
 <li> 16:50 www.reddit.com</li>
@@ -13774,7 +13771,6 @@ With number of accesses/minutes in parentheses
 <li> 13:28 chat.openai.com</li>
 <li> 13:27 rhul.sharepoint.com</li>
 <li> 13:27 device.login.microsoftonline.com</li>
-<li> 13:27 login.microsoftonline.com</li>
 <li> 13:27 rhul.sharepoint.com</li>
 <li> 13:26 feedly.com</li>
 <li> 13:25 www.foxnews.com</li>
@@ -13810,7 +13806,6 @@ With number of accesses/minutes in parentheses
 <li> 11:13 www.reddit.com</li>
 <li> 11:13 www.o2.co.uk</li>
 <li> 11:13 oauth.virginmedia.com</li>
-<li> 11:13 www.google.com</li>
 <li> 11:13 auth.virginmediao2.co.uk</li>
 <li> 11:13 mail.google.com</li>
 <li> 11:12 www.o2.co.uk</li>
@@ -13829,7 +13824,6 @@ With number of accesses/minutes in parentheses
 <li> 10:49 oauth.virginmediao2.co.uk</li>
 <li> 10:49 accounts.o2.co.uk</li>
 <li> 10:49 www.o2.co.uk</li>
-<li> 10:49 www.google.com</li>
 <li> 10:49 clicks.notifications.o2.com</li>
 <li> 10:48 mail.google.com</li>
 <li class='same'> 10:47 mail.google.com</li>
