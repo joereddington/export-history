@@ -76,10 +76,10 @@ With number of accesses/minutes in parentheses
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3121)</li>
 <li>chatgpt.com (3063)</li>
-<li>www.linkedin.com (2547)</li>
+<li>www.linkedin.com (2549)</li>
 <li>moodle.royalholloway.ac.uk (2175)</li>
-<li>login.microsoftonline.com (1817)</li>
-<li>calendar.google.com (1529)</li>
+<li>login.microsoftonline.com (1818)</li>
+<li>calendar.google.com (1533)</li>
 <li>www.facebook.com (1469)</li>
 <li>chat.openai.com (1398)</li>
 <li>www.amazon.co.uk (1336)</li>
@@ -108,7 +108,19 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:59 calendar.google.com</li>
+<ul><li> 16:09 www.linkedin.com</li>
+<li class='same'> 16:07 www.linkedin.com</li>
+<li> 16:07 calendar.google.com</li>
+<li> 16:06 login.microsoftonline.com</li>
+<li> 16:06 device.login.microsoftonline.com</li>
+<li> 16:06 myview.rhul.zellis.com</li>
+<li> 16:06 calendar.google.com</li>
+<li class='same'> 16:05 calendar.google.com</li>
+<li> 16:05 www.giantitp.com</li>
+<li class='same'> 16:04 www.giantitp.com</li>
+<li class='same'> 16:03 www.giantitp.com</li>
+<li> 16:03 calendar.google.com</li>
+<li class='same'> 15:59 calendar.google.com</li>
 <li> 15:59 www.linkedin.com</li>
 <li class='same'> 15:58 www.linkedin.com</li>
 <li> 15:54 calendar.google.com</li>
