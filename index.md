@@ -70,18 +70,18 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5014)</li>
-<li>duckduckgo.com (4295)</li>
+<li>duckduckgo.com (4296)</li>
 <li>www.google.com (4156)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3121)</li>
-<li>chatgpt.com (3061)</li>
-<li>www.linkedin.com (2540)</li>
+<li>chatgpt.com (3063)</li>
+<li>www.linkedin.com (2547)</li>
 <li>moodle.royalholloway.ac.uk (2175)</li>
 <li>login.microsoftonline.com (1817)</li>
-<li>calendar.google.com (1527)</li>
+<li>calendar.google.com (1529)</li>
 <li>www.facebook.com (1469)</li>
-<li>chat.openai.com (1396)</li>
+<li>chat.openai.com (1398)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1163)</li>
@@ -104,7 +104,39 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Monday, 14/12/26</H3>
+
+<br>
+
+<ul><li> 15:59 calendar.google.com</li>
+<li> 15:59 www.linkedin.com</li>
+<li class='same'> 15:58 www.linkedin.com</li>
+<li> 15:54 calendar.google.com</li>
+<li> 15:52 www.linkedin.com</li>
+<li> 15:51 webtimetables.royalholloway.ac.uk</li>
+<li class='same'> 15:48 webtimetables.royalholloway.ac.uk</li>
+<li> 15:46 www.linkedin.com</li>
+<li class='same'> 15:44 www.linkedin.com</li>
+<li> 15:42 www.royalholloway.ac.uk</li>
+<li> 15:42 duckduckgo.com</li>
+<li> 15:40 chatgpt.com</li>
+<li> 15:40 chat.openai.com</li>
+<li> 15:40 chatgpt.com</li>
+<li> 15:40 chat.openai.com</li>
+<li> 15:37 www.linkedin.com</li>
+<li class='same'> 15:36 www.linkedin.com</li>
+</ul>
+
 <H3>Saturday, 12/12/26</H3>
+
+<br>
+
+<ul></ul>
+
+<br>
+
+<ul><li> 18:32 www.firefox.com</li>
+</ul>
 
 <br>
 
