@@ -70,15 +70,15 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5014)</li>
-<li>duckduckgo.com (4297)</li>
+<li>duckduckgo.com (4300)</li>
 <li>www.google.com (4156)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3121)</li>
 <li>chatgpt.com (3065)</li>
-<li>www.linkedin.com (2551)</li>
-<li>moodle.royalholloway.ac.uk (2175)</li>
-<li>login.microsoftonline.com (1816)</li>
+<li>www.linkedin.com (2553)</li>
+<li>moodle.royalholloway.ac.uk (2177)</li>
+<li>login.microsoftonline.com (1818)</li>
 <li>calendar.google.com (1533)</li>
 <li>www.facebook.com (1467)</li>
 <li>chat.openai.com (1399)</li>
@@ -108,7 +108,17 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:54 www.linkedin.com</li>
+<ul><li> 10:28 duckduckgo.com</li>
+<li class='same'> 10:27 duckduckgo.com</li>
+<li> 10:27 moodle.royalholloway.ac.uk</li>
+<li> 10:27 login.microsoftonline.com</li>
+<li> 10:27 moodle.royalholloway.ac.uk</li>
+<li> 10:27 login.microsoftonline.com</li>
+<li> 10:27 device.login.microsoftonline.com</li>
+<li> 10:03 duckduckgo.com</li>
+<li> 09:56 www.linkedin.com</li>
+<li class='same'> 09:55 www.linkedin.com</li>
+<li class='same'> 09:54 www.linkedin.com</li>
 <li> 09:54 widgetcanvas.net</li>
 <li> 09:54 www.linkedin.com</li>
 <li> 09:45 www.cs.rhul.ac.uk</li>
