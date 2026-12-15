@@ -69,23 +69,23 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
-<li>mail.google.com (5032)</li>
+<li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4303)</li>
 <li>www.google.com (4151)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
-<li>chatgpt.com (3066)</li>
+<li>chatgpt.com (3069)</li>
 <li>www.linkedin.com (2564)</li>
 <li>moodle.royalholloway.ac.uk (2182)</li>
-<li>login.microsoftonline.com (1821)</li>
+<li>login.microsoftonline.com (1823)</li>
 <li>calendar.google.com (1534)</li>
-<li>www.facebook.com (1458)</li>
-<li>chat.openai.com (1400)</li>
+<li>www.facebook.com (1459)</li>
+<li>chat.openai.com (1401)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1161)</li>
-<li>gmail.com (1041)</li>
+<li>gmail.com (1042)</li>
 <li>web.whatsapp.com (992)</li>
 <li>feedly.com (892)</li>
 <li>tvtropes.org (842)</li>
@@ -105,6 +105,38 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Tuesday, 15/12/26</H3>
+
+<br>
+
+<ul><li> 17:29 mail.google.com</li>
+<li> 17:29 gmail.com</li>
+<li> 17:29 learningonscreen.ac.uk</li>
+<li class='same'> 17:28 learningonscreen.ac.uk</li>
+<li class='same'> 17:27 learningonscreen.ac.uk</li>
+<li class='same'> 17:26 learningonscreen.ac.uk</li>
+<li> 17:26 login.learningonscreen.ac.uk</li>
+<li> 17:26 auth.learningonscreen.ac.uk</li>
+<li> 17:26 login.openathens.net</li>
+<li> 17:26 login.microsoftonline.com</li>
+<li> 17:26 connect.openathens.net</li>
+<li> 17:26 login.openathens.net</li>
+<li> 17:26 login.microsoftonline.com</li>
+<li> 17:26 device.login.microsoftonline.com</li>
+<li> 17:26 connect.openathens.net</li>
+<li> 17:26 auth.learningonscreen.ac.uk</li>
+<li> 17:26 login.learningonscreen.ac.uk</li>
+<li> 17:26 learningonscreen.ac.uk</li>
+<li> 17:26 auth.learningonscreen.ac.uk</li>
+<li> 17:26 learningonscreen.ac.uk</li>
+<li> 17:26 auth.learningonscreen.ac.uk</li>
+<li> 17:26 learningonscreen.ac.uk</li>
+<li> 17:26 chatgpt.com</li>
+<li> 17:26 www.facebook.com</li>
+<li> 17:26 facebook.com</li>
+<li> 17:26 chatgpt.com</li>
+<li class='same'> 17:25 chatgpt.com</li>
+<li> 17:25 chat.openai.com</li>
+</ul>
 
 <br>
 
