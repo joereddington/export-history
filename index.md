@@ -70,18 +70,18 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5014)</li>
-<li>duckduckgo.com (4296)</li>
+<li>duckduckgo.com (4297)</li>
 <li>www.google.com (4156)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3121)</li>
-<li>chatgpt.com (3063)</li>
+<li>chatgpt.com (3065)</li>
 <li>www.linkedin.com (2549)</li>
 <li>moodle.royalholloway.ac.uk (2175)</li>
-<li>login.microsoftonline.com (1818)</li>
+<li>login.microsoftonline.com (1816)</li>
 <li>calendar.google.com (1533)</li>
-<li>www.facebook.com (1469)</li>
-<li>chat.openai.com (1398)</li>
+<li>www.facebook.com (1467)</li>
+<li>chat.openai.com (1399)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1163)</li>
@@ -108,7 +108,15 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 08:59 192.168.178.1</li>
+<ul><li> 09:17 www.herts.ac.uk</li>
+<li> 09:17 duckduckgo.com</li>
+<li> 09:17 rhul.sharepoint.com</li>
+<li> 09:07 www.bis.org</li>
+<li> 09:07 chatgpt.com</li>
+<li class='same'> 09:03 chatgpt.com</li>
+<li> 09:03 chat.openai.com</li>
+<li> 09:02 <a href="https://joereddington.com/2024/07/12/references.html">References | Joe Reddington</a></li>
+<li> 08:59 192.168.178.1</li>
 </ul>
 
 <H3>Monday, 14/12/26</H3>
@@ -13382,11 +13390,8 @@ With number of accesses/minutes in parentheses
 <li> 17:22 <a href="https://en.wikipedia.org/wiki/Yasmin_Paige">Yasmin Paige - Wikipedia</a></li>
 <li> 17:22 <a href="https://en.wikipedia.org/wiki/The_Sarah_Jane_Adventures">The Sarah Jane Adventures - Wikipedia</a></li>
 <li> 17:22 learningonscreen.ac.uk</li>
-<li class='same'> 17:21 learningonscreen.ac.uk</li>
 <li> 17:21 <a href="https://en.wikipedia.org/wiki/List_of_The_Sarah_Jane_Adventures_serials">List of The Sarah Jane Adventures serials - Wikipedia</a></li>
 <li> 17:21 duckduckgo.com</li>
-<li> 17:20 learningonscreen.ac.uk</li>
-<li class='same'> 17:19 learningonscreen.ac.uk</li>
 <li> 17:19 chatgpt.com</li>
 <li class='same'> 17:18 chatgpt.com</li>
 <li> 17:18 chat.openai.com</li>
@@ -13464,10 +13469,8 @@ With number of accesses/minutes in parentheses
 <li> 15:14 find-and-update.company-information.service.gov.uk</li>
 <li> 15:14 www.gov.uk</li>
 <li> 15:14 ewf.companieshouse.gov.uk</li>
-<li> 15:14 api-payments.company-information.service.gov.uk</li>
 <li> 15:14 www.paypal.com</li>
 <li class='same'> 15:13 www.paypal.com</li>
-<li class='same'> 15:12 www.paypal.com</li>
 <li> 15:11 www.reddit.com</li>
 <li> 15:10 www.paypal.com</li>
 <li> 15:08 www.reddit.com</li>
@@ -13493,7 +13496,6 @@ With number of accesses/minutes in parentheses
 <li> 14:59 ewf.companieshouse.gov.uk</li>
 <li> 14:59 idam-ui.company-information.service.gov.uk</li>
 <li> 14:59 www.gov.uk</li>
-<li> 14:59 ads.google.com</li>
 <li> 14:57 signin.account.gov.uk</li>
 <li class='same'> 14:56 signin.account.gov.uk</li>
 <li> 14:56 oidc.account.gov.uk</li>
@@ -13510,7 +13512,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 14:21 analytics.google.com</li>
 <li> 14:21 marketingplatform.google.com</li>
 <li> 14:21 360suite.google.com</li>
-<li> 14:21 accounts.google.com</li>
 <li> 14:21 gds.google.com</li>
 <li> 14:21 accounts.google.com</li>
 <li> 14:21 360suite.google.com</li>
@@ -13543,13 +13544,11 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 11:08 chatgpt.com</li>
-<li> 11:07 rhul.sharepoint.com</li>
 <li> 11:06 www.reddit.com</li>
 <li class='same'> 11:04 www.reddit.com</li>
 <li class='same'> 11:03 www.reddit.com</li>
 <li> 11:02 rhul.sharepoint.com</li>
 <li> 11:02 device.login.microsoftonline.com</li>
-<li> 11:02 login.microsoftonline.com</li>
 <li> 11:02 www.reddit.com</li>
 <li> 11:02 rhul.sharepoint.com</li>
 <li> 11:02 duckduckgo.com</li>
@@ -13647,7 +13646,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 07:01 rhul.sharepoint.com</li>
 <li> 06:59 login.microsoftonline.com</li>
 <li> 06:59 device.login.microsoftonline.com</li>
-<li> 06:59 login.microsoftonline.com</li>
 <li> 06:59 rhul.sharepoint.com</li>
 <li> 06:58 calendar.google.com</li>
 <li> 06:46 login.microsoftonline.com</li>
@@ -123480,6 +123478,4 @@ With number of accesses/minutes in parentheses
 <li> 11:59 www.facebook.com</li>
 <li class='same'> 11:58 www.facebook.com</li>
 <li class='same'> 11:57 www.facebook.com</li>
-<li class='same'> 11:56 www.facebook.com</li>
-<li class='same'> 11:55 www.facebook.com</li>
 </ul>
