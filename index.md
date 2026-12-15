@@ -78,7 +78,7 @@ With number of accesses/minutes in parentheses
 <li>chatgpt.com (3065)</li>
 <li>www.linkedin.com (2554)</li>
 <li>moodle.royalholloway.ac.uk (2177)</li>
-<li>login.microsoftonline.com (1818)</li>
+<li>login.microsoftonline.com (1819)</li>
 <li>calendar.google.com (1533)</li>
 <li>www.facebook.com (1467)</li>
 <li>chat.openai.com (1399)</li>
@@ -97,7 +97,7 @@ With number of accesses/minutes in parentheses
 <li>m365.cloud.microsoft (562)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (444)</li>
-<li>localhost:8443 (437)</li>
+<li>localhost:8443 (440)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -105,6 +105,22 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Tuesday, 15/12/26</H3>
+
+<br>
+
+<ul><li> 13:54 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 13:53 fyp.cs.rhul.ac.uk</li>
+<li> 13:43 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 13:42 localhost:8443</li>
+<li class='same'> 13:40 localhost:8443</li>
+<li class='same'> 13:39 localhost:8443</li>
+<li> 13:37 dashboards.rhul.ac.uk</li>
+<li> 13:34 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 13:34 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 13:34 login.microsoftonline.com</li>
+<li> 13:34 device.login.microsoftonline.com</li>
+<li> 13:34 generalssb-prod.ec.royalholloway.ac.uk</li>
+</ul>
 
 <br>
 
