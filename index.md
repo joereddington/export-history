@@ -71,18 +71,18 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5032)</li>
 <li>duckduckgo.com (4303)</li>
-<li>www.google.com (4155)</li>
+<li>www.google.com (4151)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
 <li>chatgpt.com (3066)</li>
-<li>www.linkedin.com (2563)</li>
+<li>www.linkedin.com (2564)</li>
 <li>moodle.royalholloway.ac.uk (2182)</li>
 <li>login.microsoftonline.com (1821)</li>
 <li>calendar.google.com (1534)</li>
-<li>www.facebook.com (1456)</li>
+<li>www.facebook.com (1458)</li>
 <li>chat.openai.com (1400)</li>
-<li>www.amazon.co.uk (1334)</li>
+<li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1161)</li>
 <li>gmail.com (1041)</li>
@@ -108,7 +108,14 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:47 www.monicavinader.com</li>
+<ul><li> 16:07 www.facebook.com</li>
+<li class='same'> 16:06 www.facebook.com</li>
+<li> 16:06 facebook.com</li>
+<li> 16:06 www.linkedin.com</li>
+<li> 16:06 www.amazon.co.uk</li>
+<li class='same'> 16:05 www.amazon.co.uk</li>
+<li class='same'> 16:04 www.amazon.co.uk</li>
+<li> 15:47 www.monicavinader.com</li>
 <li class='same'> 15:46 www.monicavinader.com</li>
 <li class='same'> 15:45 www.monicavinader.com</li>
 <li> 15:44 www.linkedin.com</li>
@@ -123551,14 +123558,4 @@ With number of accesses/minutes in parentheses
 <ul><li class='same'> 20:10 lovingitvegan.com</li>
 <li> 20:10 www.google.com</li>
 <li class='same'> 19:54 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 18:47 www.google.com</li>
-<li> 18:47 www.amazon.co.uk</li>
-<li> 18:47 www.google.com</li>
-<li class='same'> 18:46 www.google.com</li>
-<li> 18:46 groceries.asda.com</li>
-<li> 18:46 www.google.com</li>
 </ul>
