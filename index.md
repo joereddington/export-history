@@ -80,11 +80,11 @@ With number of accesses/minutes in parentheses
 <li>moodle.royalholloway.ac.uk (2177)</li>
 <li>login.microsoftonline.com (1819)</li>
 <li>calendar.google.com (1533)</li>
-<li>www.facebook.com (1467)</li>
+<li>www.facebook.com (1462)</li>
 <li>chat.openai.com (1399)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1163)</li>
+<li>bsky.app (1161)</li>
 <li>gmail.com (1039)</li>
 <li>web.whatsapp.com (992)</li>
 <li>feedly.com (892)</li>
@@ -108,7 +108,20 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 13:54 fyp.cs.rhul.ac.uk</li>
+<ul><li> 14:25 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:24 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:23 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:22 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:21 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:20 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:19 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:17 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:16 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:15 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:14 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:13 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 14:12 fyp.cs.rhul.ac.uk</li>
+<li class='same'> 13:54 fyp.cs.rhul.ac.uk</li>
 <li class='same'> 13:53 fyp.cs.rhul.ac.uk</li>
 <li> 13:43 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 13:42 localhost:8443</li>
@@ -123508,15 +123521,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 13:48 www.facebook.com</li>
 <li class='same'> 13:47 www.facebook.com</li>
 <li class='same'> 13:46 www.facebook.com</li>
-<li class='same'> 13:45 www.facebook.com</li>
-<li class='same'> 13:38 www.facebook.com</li>
-<li> 13:37 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 12:00 bsky.app</li>
-<li> 11:59 www.facebook.com</li>
-<li class='same'> 11:58 www.facebook.com</li>
-<li class='same'> 11:57 www.facebook.com</li>
 </ul>
