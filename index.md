@@ -123576,22 +123576,3 @@ With number of accesses/minutes in parentheses
 <li class='same'> 06:26 www.google.com</li>
 <li class='same'> 06:25 www.google.com</li>
 </ul>
-
-<H3>Sunday, 22/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 20:42 <a href="https://joereddington.com/2024/06/10/bike.html">ViciousCycle: Cadence sensors in games | Joe Reddington</a></li>
-<li> 20:42 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 20:42 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 20:42 lovingitvegan.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 20:10 lovingitvegan.com</li>
-</ul>
