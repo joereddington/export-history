@@ -69,14 +69,14 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
-<li>mail.google.com (5028)</li>
+<li>mail.google.com (5032)</li>
 <li>duckduckgo.com (4303)</li>
-<li>www.google.com (4156)</li>
+<li>www.google.com (4155)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
 <li>chatgpt.com (3066)</li>
-<li>www.linkedin.com (2557)</li>
+<li>www.linkedin.com (2563)</li>
 <li>moodle.royalholloway.ac.uk (2182)</li>
 <li>login.microsoftonline.com (1821)</li>
 <li>calendar.google.com (1534)</li>
@@ -85,7 +85,7 @@ With number of accesses/minutes in parentheses
 <li>www.amazon.co.uk (1334)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1161)</li>
-<li>gmail.com (1040)</li>
+<li>gmail.com (1041)</li>
 <li>web.whatsapp.com (992)</li>
 <li>feedly.com (892)</li>
 <li>tvtropes.org (842)</li>
@@ -108,7 +108,25 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:25 moodle.royalholloway.ac.uk</li>
+<ul><li> 15:47 www.monicavinader.com</li>
+<li class='same'> 15:46 www.monicavinader.com</li>
+<li class='same'> 15:45 www.monicavinader.com</li>
+<li> 15:44 www.linkedin.com</li>
+<li class='same'> 15:43 www.linkedin.com</li>
+<li class='same'> 15:42 www.linkedin.com</li>
+<li> 15:42 <a href="https://www.youtube.com/watch?v=sMqR0ANOSVM">(188) Super star destroyer crash and death star destroy - YouTube</a></li>
+<li> 15:41 mail.google.com</li>
+<li class='same'> 15:40 mail.google.com</li>
+<li> 15:40 gmail.com</li>
+<li> 15:38 www.thenec.co.uk</li>
+<li class='same'> 15:37 www.thenec.co.uk</li>
+<li class='same'> 15:33 www.thenec.co.uk</li>
+<li> 15:32 www.linkedin.com</li>
+<li> 15:31 mail.google.com</li>
+<li> 15:31 www.linkedin.com</li>
+<li> 15:31 mail.google.com</li>
+<li> 15:31 www.linkedin.com</li>
+<li> 15:25 moodle.royalholloway.ac.uk</li>
 <li> 15:25 duckduckgo.com</li>
 <li> 15:25 moodle.royalholloway.ac.uk</li>
 <li class='same'> 15:24 moodle.royalholloway.ac.uk</li>
@@ -123543,9 +123561,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 18:46 www.google.com</li>
 <li> 18:46 groceries.asda.com</li>
 <li> 18:46 www.google.com</li>
-<li> 18:46 groceries.asda.com</li>
-<li class='same'> 18:45 groceries.asda.com</li>
-<li> 18:45 www.google.com</li>
-<li> 18:45 groceries.asda.com</li>
-<li class='same'> 18:44 groceries.asda.com</li>
 </ul>
