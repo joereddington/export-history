@@ -71,14 +71,14 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5032)</li>
 <li>duckduckgo.com (4304)</li>
-<li>www.google.com (4137)</li>
+<li>www.google.com (4136)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
 <li>chatgpt.com (3069)</li>
 <li>www.linkedin.com (2567)</li>
 <li>moodle.royalholloway.ac.uk (2182)</li>
-<li>login.microsoftonline.com (1822)</li>
+<li>login.microsoftonline.com (1824)</li>
 <li>calendar.google.com (1534)</li>
 <li>www.facebook.com (1452)</li>
 <li>chat.openai.com (1401)</li>
@@ -108,7 +108,15 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 11:42 ads.google.com</li>
+<ul><li> 12:06 ads.google.com</li>
+<li class='same'> 12:05 ads.google.com</li>
+<li> 12:05 login.microsoftonline.com</li>
+<li> 12:05 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 12:05 eis-prod.ec.royalholloway.ac.uk</li>
+<li> 12:05 device.login.microsoftonline.com</li>
+<li> 12:05 login.microsoftonline.com</li>
+<li> 12:05 generalssb-prod.ec.royalholloway.ac.uk</li>
+<li> 11:42 ads.google.com</li>
 <li> 11:41 www.linkedin.com</li>
 <li> 11:36 ads.google.com</li>
 <li> 11:31 www.google.com</li>
@@ -123522,7 +123530,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 11:31 bsky.app</li>
 <li> 11:31 mail.google.com</li>
 <li> 11:15 plantagreenhouses.com</li>
-<li> 11:15 www.google.com</li>
-<li> 11:06 us05web.zoom.us</li>
-<li class='same'> 11:01 us05web.zoom.us</li>
 </ul>
