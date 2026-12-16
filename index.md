@@ -78,8 +78,8 @@ With number of accesses/minutes in parentheses
 <li>chatgpt.com (3069)</li>
 <li>www.linkedin.com (2567)</li>
 <li>moodle.royalholloway.ac.uk (2182)</li>
-<li>login.microsoftonline.com (1824)</li>
-<li>calendar.google.com (1534)</li>
+<li>login.microsoftonline.com (1826)</li>
+<li>calendar.google.com (1535)</li>
 <li>www.facebook.com (1452)</li>
 <li>chat.openai.com (1401)</li>
 <li>www.amazon.co.uk (1336)</li>
@@ -108,7 +108,21 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 12:31 ads.google.com</li>
+<ul><li> 13:52 ads.google.com</li>
+<li> 13:51 myview.rhul.zellis.com</li>
+<li class='same'> 13:50 myview.rhul.zellis.com</li>
+<li> 13:50 login.microsoftonline.com</li>
+<li> 13:50 device.login.microsoftonline.com</li>
+<li> 13:50 myview.rhul.zellis.com</li>
+<li> 13:50 login.microsoftonline.com</li>
+<li> 13:50 myview.rhul.zellis.com</li>
+<li> 13:49 calendar.google.com</li>
+</ul>
+
+<br>
+
+<ul><li> 12:32 ads.google.com</li>
+<li class='same'> 12:31 ads.google.com</li>
 <li class='same'> 12:06 ads.google.com</li>
 <li class='same'> 12:05 ads.google.com</li>
 <li> 12:05 login.microsoftonline.com</li>
