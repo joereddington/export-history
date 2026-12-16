@@ -69,26 +69,26 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
-<li>mail.google.com (5032)</li>
+<li>mail.google.com (5031)</li>
 <li>duckduckgo.com (4304)</li>
-<li>www.google.com (4136)</li>
+<li>www.google.com (4132)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
-<li>chatgpt.com (3069)</li>
+<li>chatgpt.com (3067)</li>
 <li>www.linkedin.com (2567)</li>
 <li>moodle.royalholloway.ac.uk (2182)</li>
 <li>login.microsoftonline.com (1826)</li>
 <li>calendar.google.com (1535)</li>
-<li>www.facebook.com (1452)</li>
-<li>chat.openai.com (1401)</li>
+<li>www.facebook.com (1451)</li>
+<li>chat.openai.com (1400)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1157)</li>
+<li>bsky.app (1155)</li>
 <li>gmail.com (1041)</li>
 <li>web.whatsapp.com (991)</li>
 <li>feedly.com (892)</li>
-<li>tvtropes.org (842)</li>
+<li>tvtropes.org (841)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (733)</li>
@@ -123526,23 +123526,4 @@ With number of accesses/minutes in parentheses
 <ul><li class='same'> 20:40 lotr.fandom.com</li>
 <li class='same'> 20:38 lotr.fandom.com</li>
 <li> 20:37 www.google.com</li>
-<li class='same'> 20:27 www.google.com</li>
-<li> 19:59 tvtropes.org</li>
-<li> 19:59 www.google.com</li>
-<li> 19:59 plantagreenhouses.com</li>
-<li> 19:44 www.google.com</li>
-<li> 19:42 genius.com</li>
-<li> 19:42 www.google.com</li>
-<li> 19:41 chatgpt.com</li>
-<li class='same'> 19:40 chatgpt.com</li>
-<li> 19:40 chat.openai.com</li>
-</ul>
-
-<br>
-
-<ul><li> 11:35 www.facebook.com</li>
-<li> 11:32 bsky.app</li>
-<li class='same'> 11:31 bsky.app</li>
-<li> 11:31 mail.google.com</li>
-<li> 11:15 plantagreenhouses.com</li>
 </ul>
