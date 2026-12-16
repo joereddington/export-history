@@ -71,7 +71,7 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4303)</li>
-<li>www.google.com (4145)</li>
+<li>www.google.com (4142)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
@@ -80,7 +80,7 @@ With number of accesses/minutes in parentheses
 <li>moodle.royalholloway.ac.uk (2182)</li>
 <li>login.microsoftonline.com (1823)</li>
 <li>calendar.google.com (1534)</li>
-<li>www.facebook.com (1458)</li>
+<li>www.facebook.com (1454)</li>
 <li>chat.openai.com (1401)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
@@ -123544,21 +123544,4 @@ With number of accesses/minutes in parentheses
 
 <ul><li class='same'> 20:37 www.google.com</li>
 <li class='same'> 20:36 www.google.com</li>
-<li class='same'> 20:15 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 17:01 www.google.com</li>
-<li> 17:01 <a href="https://joereddington.com/2024/06/10/bike.html">ViciousCycle: Cadence sensors in games | Joe Reddington</a></li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 14:10 <a href="https://joereddington.com/2024/06/10/bike.html">ViciousCycle: Cadence sensors in games | Joe Reddington</a></li>
-<li> 14:04 www.google.com</li>
-<li> 13:48 www.facebook.com</li>
-<li class='same'> 13:47 www.facebook.com</li>
-<li class='same'> 13:46 www.facebook.com</li>
-<li class='same'> 13:45 www.facebook.com</li>
 </ul>
