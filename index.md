@@ -69,24 +69,24 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
-<li>mail.google.com (5033)</li>
-<li>duckduckgo.com (4303)</li>
-<li>www.google.com (4142)</li>
+<li>mail.google.com (5032)</li>
+<li>duckduckgo.com (4304)</li>
+<li>www.google.com (4137)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
 <li>chatgpt.com (3069)</li>
-<li>www.linkedin.com (2566)</li>
+<li>www.linkedin.com (2567)</li>
 <li>moodle.royalholloway.ac.uk (2182)</li>
-<li>login.microsoftonline.com (1823)</li>
+<li>login.microsoftonline.com (1822)</li>
 <li>calendar.google.com (1534)</li>
-<li>www.facebook.com (1454)</li>
+<li>www.facebook.com (1452)</li>
 <li>chat.openai.com (1401)</li>
 <li>www.amazon.co.uk (1336)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1160)</li>
-<li>gmail.com (1042)</li>
-<li>web.whatsapp.com (992)</li>
+<li>bsky.app (1157)</li>
+<li>gmail.com (1041)</li>
+<li>web.whatsapp.com (991)</li>
 <li>feedly.com (892)</li>
 <li>tvtropes.org (842)</li>
 <li>mail.rhul.ac.uk (800)</li>
@@ -104,7 +104,24 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Wednesday, 16/12/26</H3>
+
+<br>
+
+<ul><li> 11:42 ads.google.com</li>
+<li> 11:41 www.linkedin.com</li>
+<li> 11:36 ads.google.com</li>
+<li> 11:31 www.google.com</li>
+<li> 11:31 takeout.google.com</li>
+<li> 11:31 accounts.google.com</li>
+<li> 11:31 duckduckgo.com</li>
+</ul>
+
 <H3>Tuesday, 15/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -13392,7 +13409,6 @@ With number of accesses/minutes in parentheses
 <li> 17:54 192.168.178.1</li>
 <li class='same'> 17:53 192.168.178.1</li>
 <li> 17:36 learningonscreen.ac.uk</li>
-<li class='same'> 17:35 learningonscreen.ac.uk</li>
 <li> 17:21 login.learningonscreen.ac.uk</li>
 <li> 17:21 learningonscreen.ac.uk</li>
 <li> 17:21 login.openathens.net</li>
@@ -13420,7 +13436,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 16:52 duckduckgo.com</li>
 <li> 16:52 www.amazon.co.uk</li>
 <li class='same'> 16:51 www.amazon.co.uk</li>
-<li> 16:45 intranet.royalholloway.ac.uk</li>
 <li> 16:38 <a href="https://joereddington.com/export-history/">Joe’s Public Internet history | Joe’s Public Internet History</a></li>
 <li> 16:30 calendar.google.com</li>
 <li> 16:17 <a href="https://en.wikipedia.org/wiki/Great_and_Unfortunate_Things">Great and Unfortunate Things - Wikipedia</a></li>
@@ -13465,8 +13480,7 @@ With number of accesses/minutes in parentheses
 <li> 15:06 rhul-my.sharepoint.com</li>
 <li> 15:06 rhul.sharepoint.com</li>
 <li class='same'> 15:05 rhul.sharepoint.com</li>
-<li> 15:04 euc-excel.officeapps.live.com</li>
-<li> 15:02 rhul.sharepoint.com</li>
+<li class='same'> 15:02 rhul.sharepoint.com</li>
 <li> 14:51 casper.cs.rhul.ac.uk</li>
 <li class='same'> 14:48 casper.cs.rhul.ac.uk</li>
 <li> 14:31 rhul.sharepoint.com</li>
@@ -13499,7 +13513,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 11:17 calendar.google.com</li>
 <li> 11:17 rhul.sharepoint.com</li>
 <li> 11:17 device.login.microsoftonline.com</li>
-<li> 11:17 login.microsoftonline.com</li>
 <li> 11:17 rhul.sharepoint.com</li>
 </ul>
 
@@ -123512,36 +123525,4 @@ With number of accesses/minutes in parentheses
 <li> 11:15 www.google.com</li>
 <li> 11:06 us05web.zoom.us</li>
 <li class='same'> 11:01 us05web.zoom.us</li>
-<li> 11:01 www.google.com</li>
-<li> 11:01 us05web.zoom.us</li>
-<li> 11:01 mail.google.com</li>
-<li> 11:01 gmail.com</li>
-<li> 10:35 agacottages.co.uk</li>
-<li class='same'> 10:33 agacottages.co.uk</li>
-<li> 10:33 www.google.com</li>
-<li> 10:33 agacottages.co.uk</li>
-<li> 10:32 www.google.com</li>
-<li> 10:18 www.facebook.com</li>
-<li class='same'> 10:17 www.facebook.com</li>
-<li> 10:15 bsky.app</li>
-<li class='same'> 10:14 bsky.app</li>
-<li> 10:12 web.whatsapp.com</li>
-<li> 10:12 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li> 07:27 www.google.com</li>
-</ul>
-
-<H3>Monday, 23/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li class='same'> 20:37 www.google.com</li>
-<li class='same'> 20:36 www.google.com</li>
 </ul>
