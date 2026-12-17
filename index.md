@@ -70,15 +70,15 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5031)</li>
-<li>duckduckgo.com (4305)</li>
-<li>www.google.com (4132)</li>
+<li>duckduckgo.com (4311)</li>
+<li>www.google.com (4128)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
 <li>chatgpt.com (3067)</li>
 <li>www.linkedin.com (2568)</li>
 <li>moodle.royalholloway.ac.uk (2182)</li>
-<li>login.microsoftonline.com (1826)</li>
+<li>login.microsoftonline.com (1828)</li>
 <li>calendar.google.com (1535)</li>
 <li>www.facebook.com (1451)</li>
 <li>chat.openai.com (1400)</li>
@@ -93,7 +93,7 @@ With number of accesses/minutes in parentheses
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (733)</li>
 <li>forms.office.com (721)</li>
-<li>fritz.box (597)</li>
+<li>fritz.box (598)</li>
 <li>m365.cloud.microsoft (562)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (444)</li>
@@ -104,7 +104,55 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Thursday, 17/12/26</H3>
+
+<br>
+
+<ul><li> 19:19 vanguardmodels.co.uk</li>
+<li> 19:19 duckduckgo.com</li>
+<li class='same'> 19:18 duckduckgo.com</li>
+<li> 19:11 learningonscreen.ac.uk</li>
+<li class='same'> 19:10 learningonscreen.ac.uk</li>
+<li> 19:10 <a href="https://www.youtube.com/shorts/Bs8NBQa0EoU">(191) Where Does the Giant Drill Go When the Tunnel Is Done? #Shorts | #animation #3danimation - YouTube</a></li>
+<li> 19:10 <a href="https://www.youtube.com/shorts/RCjPRHtKGyc">(191) Never call him an elf! 😡 #shorts - YouTube</a></li>
+<li> 19:10 <a href="https://www.youtube.com/shorts/JW3NdJlnRRQ">(191) I Bought Amazon Blacksmithing Tools #DamascusSteel #Blacksmith #KnifeMaking #Forging #Metalworking p - YouTube</a></li>
+<li> 19:10 <a href="https://www.youtube.com/shorts/6OdxIG_aNR8">(191) Gingerbread House Glue - YouTube</a></li>
+<li> 19:09 <a href="https://www.youtube.com/shorts/StiU4-sHIww">(191) 3 tips for building a gingerbread house! #cookiedesign #christmas #icing #gingerbread #royalicing - YouTube</a></li>
+<li> 19:08 <a href="https://www.youtube.com/shorts/_uIbc0oDrIc">(191) How to build a gingerbread house for Christmas 🎄 #christmas #christmasfood #gingerbread #food #cake - YouTube</a></li>
+<li> 19:08 <a href="https://www.youtube.com/results?sp=mAEB&amp;search_query=gingerbread+house+construction">(191) gingerbread house construction - YouTube</a></li>
+<li> 19:07 <a href="https://www.youtube.com/watch?v=srV10IWa8uY">(191) How Can You Build a Gingerbread House That Stays Up? - YouTube</a></li>
+<li> 19:07 duckduckgo.com</li>
+<li class='same'> 19:06 duckduckgo.com</li>
+<li class='same'> 19:05 duckduckgo.com</li>
+<li class='same'> 19:04 duckduckgo.com</li>
+<li> 19:04 learningonscreen.ac.uk</li>
+<li class='same'> 19:03 learningonscreen.ac.uk</li>
+<li> 19:03 login.learningonscreen.ac.uk</li>
+<li> 19:03 auth.learningonscreen.ac.uk</li>
+<li> 19:03 connect.openathens.net</li>
+<li> 19:03 login.openathens.net</li>
+<li> 19:03 login.microsoftonline.com</li>
+<li> 19:03 device.login.microsoftonline.com</li>
+<li> 19:03 login.openathens.net</li>
+<li> 19:03 login.microsoftonline.com</li>
+<li> 19:03 connect.openathens.net</li>
+<li> 19:03 auth.learningonscreen.ac.uk</li>
+<li> 19:03 login.learningonscreen.ac.uk</li>
+<li> 19:03 learningonscreen.ac.uk</li>
+<li> 19:03 auth.learningonscreen.ac.uk</li>
+<li> 19:03 learningonscreen.ac.uk</li>
+<li> 19:03 auth.learningonscreen.ac.uk</li>
+<li> 19:03 192.168.178.1</li>
+<li class='same'> 19:02 192.168.178.1</li>
+<li> 19:02 fritz.box</li>
+<li> 19:02 firefox-portal-detection.com</li>
+</ul>
+
 <H3>Wednesday, 16/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -13253,12 +13301,8 @@ With number of accesses/minutes in parentheses
 <li> 13:30 account.student-finance.service.gov.uk</li>
 <li> 13:30 paymentportal.bjadojo.co.uk</li>
 <li> 13:27 mail.google.com</li>
-<li> 13:24 confirmation.disneylandparisandyou.com</li>
-<li> 13:24 www.google.com</li>
 <li> 13:24 disneylandparismail.com</li>
 <li> 13:24 mail.google.com</li>
-<li> 13:20 confirmation.disneylandparisandyou.com</li>
-<li> 13:20 www.google.com</li>
 <li> 13:20 disneylandparismail.com</li>
 <li> 13:20 mail.google.com</li>
 <li class='same'> 13:19 mail.google.com</li>
@@ -13306,7 +13350,6 @@ With number of accesses/minutes in parentheses
 <li> 13:01 www.student-finance.service.gov.uk</li>
 <li> 13:01 logon.slc.co.uk</li>
 <li> 13:01 www.gov.uk</li>
-<li> 13:01 www.google.com</li>
 <li> 13:01 gov.uk</li>
 <li> 13:00 mail.google.com</li>
 <li> 12:38 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
@@ -13315,14 +13358,12 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 11:53 mail.google.com</li>
-<li> 11:53 accounts.google.com</li>
-<li> 11:49 mail.google.com</li>
+<li class='same'> 11:49 mail.google.com</li>
 <li> 11:49 192.168.178.1</li>
 <li class='same'> 11:48 192.168.178.1</li>
 <li> 11:48 fritz.box</li>
 <li> 11:48 firefox-portal-detection.com</li>
 <li> 11:30 gov.uk</li>
-<li> 11:30 www.google.com</li>
 <li> 11:29 mail.google.com</li>
 <li> 11:29 gmail.com</li>
 <li> 11:27 www.royalholloway.ac.uk</li>
@@ -13359,8 +13400,6 @@ With number of accesses/minutes in parentheses
 <li> 10:30 facebook.com</li>
 <li> 10:29 chatgpt.com</li>
 <li> 10:21 <a href="https://joereddington.com/2026/09/15/promotion.html">Promotion | Joe Reddington</a></li>
-<li> 10:21 <a href="https://joereddington.com/assets/promotion%20application.docx">promotion application(1).docx</a></li>
-<li> 10:21 <a href="https://joereddington.com/2026/09/15/promotion.html">Promotion | Joe Reddington</a></li>
 <li> 10:21 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
 <li> 10:21 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
 <li> 10:20 docs.google.com</li>
@@ -13373,9 +13412,7 @@ With number of accesses/minutes in parentheses
 <li> 10:18 chatgpt.com</li>
 <li class='same'> 10:17 chatgpt.com</li>
 <li> 10:17 musoublack.co.uk</li>
-<li> 10:17 www.paypal.com</li>
-<li class='same'> 10:16 www.paypal.com</li>
-<li> 10:16 musoublack.co.uk</li>
+<li> 10:16 www.paypal.com</li>
 <li> 10:16 shop.app</li>
 <li> 10:14 chatgpt.com</li>
 <li> 10:13 shop.app</li>
