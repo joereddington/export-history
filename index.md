@@ -70,13 +70,13 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5031)</li>
-<li>duckduckgo.com (4304)</li>
+<li>duckduckgo.com (4305)</li>
 <li>www.google.com (4132)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
 <li>chatgpt.com (3067)</li>
-<li>www.linkedin.com (2567)</li>
+<li>www.linkedin.com (2568)</li>
 <li>moodle.royalholloway.ac.uk (2182)</li>
 <li>login.microsoftonline.com (1826)</li>
 <li>calendar.google.com (1535)</li>
@@ -105,6 +105,12 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Wednesday, 16/12/26</H3>
+
+<br>
+
+<ul><li> 21:07 www.linkedin.com</li>
+<li> 21:07 duckduckgo.com</li>
+</ul>
 
 <br>
 
