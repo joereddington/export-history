@@ -69,7 +69,7 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
-<li>mail.google.com (5032)</li>
+<li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4312)</li>
 <li>www.google.com (4128)</li>
 <li>outlook.office.com (3613)</li>
@@ -126,6 +126,19 @@ With number of accesses/minutes in parentheses
 <li class='same'> 13:14 www.linkedin.com</li>
 <li> 13:14 mail.google.com</li>
 <li> 13:14 gmail.com</li>
+</ul>
+
+<br>
+
+<ul><li> 10:12 takeout.google.com</li>
+<li> 10:10 accounts.google.com</li>
+<li> 10:10 takeout.google.com</li>
+<li> 10:10 mail.google.com</li>
+<li> 10:01 raw.githubusercontent.com</li>
+<li> 10:01 github.com</li>
+<li> 10:01 adblockplus.org</li>
+<li> 10:00 github.com</li>
+<li> 09:59 <a href="https://joereddington.com/todo.txt/">Joe’s Todo List</a></li>
 </ul>
 
 <H3>Thursday, 17/12/26</H3>
