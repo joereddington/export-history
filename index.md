@@ -70,18 +70,18 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5033)</li>
-<li>duckduckgo.com (4312)</li>
+<li>duckduckgo.com (4313)</li>
 <li>www.google.com (4128)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
-<li>chatgpt.com (3070)</li>
-<li>www.linkedin.com (2570)</li>
-<li>moodle.royalholloway.ac.uk (2182)</li>
-<li>login.microsoftonline.com (1828)</li>
+<li>chatgpt.com (3071)</li>
+<li>www.linkedin.com (2571)</li>
+<li>moodle.royalholloway.ac.uk (2183)</li>
+<li>login.microsoftonline.com (1830)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1451)</li>
-<li>chat.openai.com (1401)</li>
+<li>chat.openai.com (1402)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1155)</li>
@@ -91,7 +91,7 @@ With number of accesses/minutes in parentheses
 <li>tvtropes.org (841)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
-<li>rhul.sharepoint.com (733)</li>
+<li>rhul.sharepoint.com (734)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (598)</li>
 <li>m365.cloud.microsoft (562)</li>
@@ -105,6 +105,28 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Friday, 18/12/26</H3>
+
+<br>
+
+<ul><li> 15:54 chatgpt.com</li>
+<li> 15:54 chat.openai.com</li>
+<li> 15:49 rhul.sharepoint.com</li>
+<li> 15:48 royalholloway.akarisoftware.com</li>
+<li class='same'> 15:47 royalholloway.akarisoftware.com</li>
+<li class='same'> 15:46 royalholloway.akarisoftware.com</li>
+<li class='same'> 15:45 royalholloway.akarisoftware.com</li>
+<li> 15:45 login.microsoftonline.com</li>
+<li> 15:45 royalholloway.akarisoftware.com</li>
+<li> 15:45 login.microsoftonline.com</li>
+<li> 15:45 device.login.microsoftonline.com</li>
+<li> 15:45 royalholloway.akarisoftware.com</li>
+<li> 15:45 moodle.royalholloway.ac.uk</li>
+<li> 15:33 x.com</li>
+<li> 15:33 duckduckgo.com</li>
+<li> 15:33 www.giantitp.com</li>
+<li> 15:32 www.linkedin.com</li>
+<li> 15:31 www.royalholloway.ac.uk</li>
+</ul>
 
 <br>
 
