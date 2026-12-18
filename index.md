@@ -76,8 +76,8 @@ With number of accesses/minutes in parentheses
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
 <li>chatgpt.com (3072)</li>
-<li>www.linkedin.com (2574)</li>
-<li>moodle.royalholloway.ac.uk (2187)</li>
+<li>www.linkedin.com (2575)</li>
+<li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1831)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1462)</li>
@@ -108,7 +108,9 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:55 www.linkedin.com</li>
+<ul><li> 17:12 moodle.royalholloway.ac.uk</li>
+<li> 17:08 www.linkedin.com</li>
+<li class='same'> 16:55 www.linkedin.com</li>
 <li class='same'> 16:37 www.linkedin.com</li>
 <li class='same'> 16:35 www.linkedin.com</li>
 <li> 16:32 www.facebook.com</li>
