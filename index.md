@@ -75,13 +75,13 @@ With number of accesses/minutes in parentheses
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
-<li>chatgpt.com (3072)</li>
+<li>chatgpt.com (3074)</li>
 <li>www.linkedin.com (2577)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1832)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1462)</li>
-<li>chat.openai.com (1402)</li>
+<li>chat.openai.com (1403)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1155)</li>
@@ -105,6 +105,13 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Saturday, 19/12/26</H3>
+
+<br>
+
+<ul><li> 14:48 chatgpt.com</li>
+<li class='same'> 14:47 chatgpt.com</li>
+<li> 14:47 chat.openai.com</li>
+</ul>
 
 <br>
 
