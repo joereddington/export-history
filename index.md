@@ -71,14 +71,14 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5035)</li>
 <li>duckduckgo.com (4314)</li>
-<li>www.google.com (4128)</li>
+<li>www.google.com (4125)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
 <li>chatgpt.com (3072)</li>
 <li>www.linkedin.com (2577)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
-<li>login.microsoftonline.com (1831)</li>
+<li>login.microsoftonline.com (1832)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1462)</li>
 <li>chat.openai.com (1402)</li>
@@ -88,7 +88,7 @@ With number of accesses/minutes in parentheses
 <li>gmail.com (1042)</li>
 <li>web.whatsapp.com (991)</li>
 <li>feedly.com (896)</li>
-<li>tvtropes.org (841)</li>
+<li>tvtropes.org (840)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (734)</li>
@@ -108,7 +108,33 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 13:58 www.instagram.com</li>
+<ul><li> 14:13 learningonscreen.ac.uk</li>
+<li> 14:13 login.learningonscreen.ac.uk</li>
+<li> 14:13 auth.learningonscreen.ac.uk</li>
+<li> 14:13 login.openathens.net</li>
+<li> 14:13 connect.openathens.net</li>
+<li> 14:13 login.microsoftonline.com</li>
+<li> 14:13 device.login.microsoftonline.com</li>
+<li> 14:13 login.openathens.net</li>
+<li> 14:13 connect.openathens.net</li>
+<li> 14:13 auth.learningonscreen.ac.uk</li>
+<li> 14:13 login.learningonscreen.ac.uk</li>
+<li> 14:13 learningonscreen.ac.uk</li>
+<li> 14:13 auth.learningonscreen.ac.uk</li>
+<li> 14:13 learningonscreen.ac.uk</li>
+<li> 14:13 auth.learningonscreen.ac.uk</li>
+<li> 14:11 www.instagram.com</li>
+<li class='same'> 14:09 www.instagram.com</li>
+<li class='same'> 14:08 www.instagram.com</li>
+<li class='same'> 14:07 www.instagram.com</li>
+<li class='same'> 14:06 www.instagram.com</li>
+<li class='same'> 14:05 www.instagram.com</li>
+<li class='same'> 14:04 www.instagram.com</li>
+<li class='same'> 14:03 www.instagram.com</li>
+<li class='same'> 14:02 www.instagram.com</li>
+<li class='same'> 14:01 www.instagram.com</li>
+<li class='same'> 14:00 www.instagram.com</li>
+<li class='same'> 13:58 www.instagram.com</li>
 <li class='same'> 13:57 www.instagram.com</li>
 <li class='same'> 13:56 www.instagram.com</li>
 <li class='same'> 13:54 www.instagram.com</li>
@@ -13180,10 +13206,7 @@ With number of accesses/minutes in parentheses
 <li> 14:46 www.coupert.com</li>
 <li> 14:46 welcome.adblockplus.org</li>
 <li> 14:46 about.downthemall.org</li>
-<li> 14:46 accounts.firefox.com</li>
 <li> 14:46 mail.google.com</li>
-<li> 14:46 accounts.firefox.com</li>
-<li class='same'> 14:45 accounts.firefox.com</li>
 <li> 14:39 www.facebook.com</li>
 <li class='same'> 14:36 www.facebook.com</li>
 <li class='same'> 14:34 www.facebook.com</li>
@@ -13222,7 +13245,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 12:53 chatgpt.com</li>
 <li> 12:52 www.onthemarket.com</li>
 <li class='same'> 12:51 www.onthemarket.com</li>
-<li> 12:51 www.google.com</li>
 <li> 12:48 www.rightmove.co.uk</li>
 <li> 12:48 chatgpt.com</li>
 <li class='same'> 12:47 chatgpt.com</li>
@@ -13270,7 +13292,6 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 10:10 docs.google.com</li>
-<li> 10:07 drive.usercontent.google.com</li>
 <li> 10:07 www.feynmanlectures.caltech.edu</li>
 <li> 10:06 drive.google.com</li>
 <li> 10:06 duckduckgo.com</li>
@@ -123666,15 +123687,4 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li class='same'> 21:46 www.google.com</li>
-<li> 21:46 tvtropes.org</li>
-<li> 21:45 www.google.com</li>
-<li> 21:45 reductress.com</li>
-<li> 21:45 lotr.fandom.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 20:40 lotr.fandom.com</li>
-<li class='same'> 20:38 lotr.fandom.com</li>
-<li> 20:37 www.google.com</li>
 </ul>
