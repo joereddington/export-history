@@ -69,14 +69,14 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
-<li>mail.google.com (5033)</li>
-<li>duckduckgo.com (4313)</li>
+<li>mail.google.com (5035)</li>
+<li>duckduckgo.com (4314)</li>
 <li>www.google.com (4128)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
 <li>chatgpt.com (3072)</li>
-<li>www.linkedin.com (2575)</li>
+<li>www.linkedin.com (2577)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1831)</li>
 <li>calendar.google.com (1536)</li>
@@ -104,7 +104,23 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Saturday, 19/12/26</H3>
+
+<br>
+
+<ul><li> 13:26 www.instagram.com</li>
+<li> 13:21 www.etymonline.com</li>
+<li> 13:21 duckduckgo.com</li>
+<li> 13:14 www.linkedin.com</li>
+<li class='same'> 13:13 www.linkedin.com</li>
+<li> 13:13 mail.google.com</li>
+</ul>
+
 <H3>Friday, 18/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -180,6 +196,7 @@ With number of accesses/minutes in parentheses
 <li> 10:10 accounts.google.com</li>
 <li> 10:10 takeout.google.com</li>
 <li> 10:10 mail.google.com</li>
+<li class='same'> 10:09 mail.google.com</li>
 <li> 10:01 raw.githubusercontent.com</li>
 <li> 10:01 github.com</li>
 <li> 10:01 adblockplus.org</li>
