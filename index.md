@@ -70,17 +70,17 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5996)</li>
 <li>mail.google.com (5035)</li>
-<li>duckduckgo.com (4314)</li>
-<li>www.google.com (4125)</li>
+<li>duckduckgo.com (4318)</li>
+<li>www.google.com (4122)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3122)</li>
-<li>chatgpt.com (3074)</li>
+<li>chatgpt.com (3076)</li>
 <li>www.linkedin.com (2577)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1832)</li>
 <li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1462)</li>
+<li>www.facebook.com (1483)</li>
 <li>chat.openai.com (1403)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
@@ -108,7 +108,40 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 14:48 chatgpt.com</li>
+<ul><li> 15:29 www.facebook.com</li>
+<li class='same'> 15:28 www.facebook.com</li>
+<li class='same'> 15:27 www.facebook.com</li>
+<li class='same'> 15:26 www.facebook.com</li>
+<li class='same'> 15:25 www.facebook.com</li>
+<li class='same'> 15:24 www.facebook.com</li>
+<li class='same'> 15:23 www.facebook.com</li>
+<li class='same'> 15:22 www.facebook.com</li>
+<li class='same'> 15:21 www.facebook.com</li>
+<li class='same'> 15:20 www.facebook.com</li>
+<li class='same'> 15:19 www.facebook.com</li>
+<li class='same'> 15:18 www.facebook.com</li>
+<li class='same'> 15:17 www.facebook.com</li>
+<li class='same'> 15:16 www.facebook.com</li>
+<li class='same'> 15:15 www.facebook.com</li>
+<li class='same'> 15:12 www.facebook.com</li>
+<li> 15:12 facebook.com</li>
+<li> 15:12 duckduckgo.com</li>
+<li class='same'> 15:11 duckduckgo.com</li>
+<li> 15:10 fabricatedcloset.com</li>
+<li> 15:10 duckduckgo.com</li>
+<li> 15:09 crosswordpuzzles-printable.com</li>
+<li> 15:09 freeprintableshq.org</li>
+<li> 15:09 duckduckgo.com</li>
+<li> 15:09 www.facebook.com</li>
+<li class='same'> 15:08 www.facebook.com</li>
+<li class='same'> 15:07 www.facebook.com</li>
+<li class='same'> 15:06 www.facebook.com</li>
+<li> 15:05 chatgpt.com</li>
+<li class='same'> 15:04 chatgpt.com</li>
+<li> 15:02 www.facebook.com</li>
+<li> 15:02 facebook.com</li>
+<li> 15:01 www.instagram.com</li>
+<li> 14:48 chatgpt.com</li>
 <li class='same'> 14:47 chatgpt.com</li>
 <li> 14:47 chat.openai.com</li>
 </ul>
@@ -123680,18 +123713,4 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li class='same'> 07:06 m.youtube.com</li>
-<li> 07:05 www.google.com</li>
-<li> 07:05 www.tiktok.com</li>
-<li> 07:05 www.google.com</li>
-</ul>
-
-<H3>Tuesday, 24/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li class='same'> 21:46 www.google.com</li>
 </ul>
