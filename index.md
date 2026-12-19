@@ -108,7 +108,11 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 13:26 www.instagram.com</li>
+<ul><li> 13:58 www.instagram.com</li>
+<li class='same'> 13:57 www.instagram.com</li>
+<li class='same'> 13:56 www.instagram.com</li>
+<li class='same'> 13:54 www.instagram.com</li>
+<li class='same'> 13:26 www.instagram.com</li>
 <li> 13:21 www.etymonline.com</li>
 <li> 13:21 duckduckgo.com</li>
 <li> 13:14 www.linkedin.com</li>
