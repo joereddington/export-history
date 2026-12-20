@@ -71,7 +71,7 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5993)</li>
 <li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4318)</li>
-<li>www.google.com (4109)</li>
+<li>www.google.com (4106)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3145)</li>
@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:06 learningonscreen.ac.uk</li>
+<ul><li> 10:32 learningonscreen.ac.uk</li>
+<li class='same'> 10:06 learningonscreen.ac.uk</li>
 <li> 10:06 auth.learningonscreen.ac.uk</li>
 <li> 10:02 www.scarecrowscience.co.uk</li>
 </ul>
@@ -13008,7 +13009,6 @@ With number of accesses/minutes in parentheses
 
 <ul><li class='same'> 08:29 book.moilondon.uk</li>
 <li class='same'> 08:28 book.moilondon.uk</li>
-<li> 08:28 www.google.com</li>
 <li> 08:28 moilondon.uk</li>
 <li> 08:28 www.google.com</li>
 </ul>
@@ -13048,7 +13048,6 @@ With number of accesses/minutes in parentheses
 <ul><li> 20:00 www.itv.com</li>
 <li class='same'> 19:59 www.itv.com</li>
 <li> 19:59 kratos.prd.user.itv.com</li>
-<li> 19:59 accounts.google.com</li>
 <li> 19:59 duckduckgo.com</li>
 <li> 19:58 accounts.google.com</li>
 <li> 19:58 www.itv.com</li>
@@ -123716,7 +123715,4 @@ With number of accesses/minutes in parentheses
 <li> 06:06 www.google.com</li>
 <li> 05:59 www.amazon.co.uk</li>
 <li> 05:59 www.google.com</li>
-<li> 05:56 amp.theguardian.com</li>
-<li> 05:55 www.google.com</li>
-<li class='same'> 05:53 www.google.com</li>
 </ul>
