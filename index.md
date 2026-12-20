@@ -71,18 +71,18 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5993)</li>
 <li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4318)</li>
-<li>www.google.com (4106)</li>
+<li>www.google.com (4104)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3145)</li>
 <li>chatgpt.com (3083)</li>
-<li>www.linkedin.com (2579)</li>
+<li>www.linkedin.com (2583)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1832)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1498)</li>
 <li>chat.openai.com (1405)</li>
-<li>www.amazon.co.uk (1338)</li>
+<li>www.amazon.co.uk (1337)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1154)</li>
 <li>gmail.com (1042)</li>
@@ -91,7 +91,7 @@ With number of accesses/minutes in parentheses
 <li>tvtropes.org (840)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
-<li>rhul.sharepoint.com (734)</li>
+<li>rhul.sharepoint.com (736)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (598)</li>
 <li>m365.cloud.microsoft (562)</li>
@@ -105,6 +105,21 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Sunday, 20/12/26</H3>
+
+<br>
+
+<ul><li> 15:30 www.linkedin.com</li>
+<li class='same'> 15:29 www.linkedin.com</li>
+<li> 15:29 rhul.sharepoint.com</li>
+<li> 15:28 www.linkedin.com</li>
+<li class='same'> 15:27 www.linkedin.com</li>
+</ul>
+
+<br>
+
+<ul><li> 14:47 rhul.sharepoint.com</li>
+<li> 14:44 <a href="https://joereddington.com/2024/07/12/references.html">References | Joe Reddington</a></li>
+</ul>
 
 <br>
 
@@ -123704,15 +123719,4 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li class='same'> 07:26 www.google.com</li>
-<li> 07:26 scholar.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 06:08 scholar.google.com</li>
-<li class='same'> 06:07 scholar.google.com</li>
-<li class='same'> 06:06 scholar.google.com</li>
-<li> 06:06 www.google.com</li>
-<li> 05:59 www.amazon.co.uk</li>
-<li> 05:59 www.google.com</li>
 </ul>
