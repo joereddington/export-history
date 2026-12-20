@@ -68,23 +68,23 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5996)</li>
-<li>mail.google.com (5035)</li>
+<ol><li>www.reddit.com (5993)</li>
+<li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4318)</li>
-<li>www.google.com (4122)</li>
+<li>www.google.com (4109)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3122)</li>
-<li>chatgpt.com (3076)</li>
-<li>www.linkedin.com (2577)</li>
+<li>docs.google.com (3145)</li>
+<li>chatgpt.com (3083)</li>
+<li>www.linkedin.com (2579)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1832)</li>
 <li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1483)</li>
-<li>chat.openai.com (1403)</li>
+<li>www.facebook.com (1498)</li>
+<li>chat.openai.com (1405)</li>
 <li>www.amazon.co.uk (1338)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1155)</li>
+<li>bsky.app (1154)</li>
 <li>gmail.com (1042)</li>
 <li>web.whatsapp.com (991)</li>
 <li>feedly.com (896)</li>
@@ -96,7 +96,7 @@ With number of accesses/minutes in parentheses
 <li>fritz.box (598)</li>
 <li>m365.cloud.microsoft (562)</li>
 <li>adfs.herts.ac.uk (455)</li>
-<li>www.theguardian.com (444)</li>
+<li>www.theguardian.com (441)</li>
 <li>localhost:8443 (440)</li>
 
 
@@ -104,11 +104,92 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Sunday, 20/12/26</H3>
+
+<br>
+
+<ul><li> 10:06 learningonscreen.ac.uk</li>
+<li> 10:06 auth.learningonscreen.ac.uk</li>
+<li> 10:02 www.scarecrowscience.co.uk</li>
+</ul>
+
 <H3>Saturday, 19/12/26</H3>
 
 <br>
 
-<ul><li> 15:29 www.facebook.com</li>
+<ul></ul>
+
+<br>
+
+<ul><li class='same'> 22:43 www.scarecrowscience.co.uk</li>
+<li> 22:43 chatgpt.com</li>
+<li class='same'> 22:42 chatgpt.com</li>
+<li> 22:39 www.facebook.com</li>
+<li class='same'> 22:34 www.facebook.com</li>
+<li> 22:34 facebook.com</li>
+<li> 22:32 docs.google.com</li>
+<li class='same'> 22:31 docs.google.com</li>
+<li class='same'> 22:28 docs.google.com</li>
+<li class='same'> 22:27 docs.google.com</li>
+<li class='same'> 22:26 docs.google.com</li>
+<li class='same'> 22:25 docs.google.com</li>
+<li class='same'> 22:24 docs.google.com</li>
+<li class='same'> 22:23 docs.google.com</li>
+<li class='same'> 22:10 docs.google.com</li>
+<li> 22:09 192.168.178.1</li>
+<li> 22:07 docs.google.com</li>
+<li class='same'> 22:04 docs.google.com</li>
+<li class='same'> 22:03 docs.google.com</li>
+<li class='same'> 22:01 docs.google.com</li>
+<li class='same'> 22:00 docs.google.com</li>
+<li class='same'> 21:58 docs.google.com</li>
+<li class='same'> 21:54 docs.google.com</li>
+<li class='same'> 21:51 docs.google.com</li>
+<li> 21:51 drive.google.com</li>
+<li> 21:51 chatgpt.com</li>
+<li class='same'> 21:50 chatgpt.com</li>
+<li> 21:50 docs.google.com</li>
+<li class='same'> 21:49 docs.google.com</li>
+<li class='same'> 21:48 docs.google.com</li>
+<li class='same'> 21:47 docs.google.com</li>
+<li class='same'> 21:46 docs.google.com</li>
+<li class='same'> 21:45 docs.google.com</li>
+<li> 21:45 192.168.178.1</li>
+</ul>
+
+<br>
+
+<ul><li> 20:23 molecular.chriswest.tech</li>
+<li> 20:21 app.molview.com</li>
+<li> 20:21 molview.org</li>
+<li> 20:16 phet.colorado.edu</li>
+<li> 20:15 chatgpt.com</li>
+<li> 20:15 chat.openai.com</li>
+<li> 20:15 192.168.178.1</li>
+</ul>
+
+<br>
+
+<ul><li> 16:01 chatgpt.com</li>
+<li class='same'> 15:57 chatgpt.com</li>
+<li> 15:57 chat.openai.com</li>
+<li> 15:53 www.linkedin.com</li>
+<li class='same'> 15:52 www.linkedin.com</li>
+<li> 15:43 www.facebook.com</li>
+<li class='same'> 15:42 www.facebook.com</li>
+<li class='same'> 15:41 www.facebook.com</li>
+<li class='same'> 15:40 www.facebook.com</li>
+<li class='same'> 15:39 www.facebook.com</li>
+<li class='same'> 15:38 www.facebook.com</li>
+<li class='same'> 15:37 www.facebook.com</li>
+<li class='same'> 15:36 www.facebook.com</li>
+<li class='same'> 15:35 www.facebook.com</li>
+<li class='same'> 15:34 www.facebook.com</li>
+<li class='same'> 15:33 www.facebook.com</li>
+<li class='same'> 15:32 www.facebook.com</li>
+<li class='same'> 15:31 www.facebook.com</li>
+<li class='same'> 15:30 www.facebook.com</li>
+<li class='same'> 15:29 www.facebook.com</li>
 <li class='same'> 15:28 www.facebook.com</li>
 <li class='same'> 15:27 www.facebook.com</li>
 <li class='same'> 15:26 www.facebook.com</li>
@@ -12978,7 +13059,6 @@ With number of accesses/minutes in parentheses
 <li> 19:54 duckduckgo.com</li>
 <li> 19:53 learningonscreen.ac.uk</li>
 <li class='same'> 19:52 learningonscreen.ac.uk</li>
-<li class='same'> 19:51 learningonscreen.ac.uk</li>
 <li> 19:34 yalehome.co.uk</li>
 <li> 19:29 192.168.178.1</li>
 <li> 19:29 www.amazon.co.uk</li>
@@ -13077,7 +13157,6 @@ With number of accesses/minutes in parentheses
 <li> 13:36 mail.google.com</li>
 <li class='same'> 13:35 mail.google.com</li>
 <li> 13:35 www.parkrun.org.uk</li>
-<li> 13:35 www.google.com</li>
 <li> 13:34 mail.google.com</li>
 <li> 13:34 gmail.com</li>
 </ul>
@@ -13090,8 +13169,6 @@ With number of accesses/minutes in parentheses
 <li> 10:50 chat.openai.com</li>
 <li> 10:46 chatgpt.com</li>
 <li> 10:46 www.google.co.uk</li>
-<li class='same'> 10:45 www.google.co.uk</li>
-<li class='same'> 10:44 www.google.co.uk</li>
 <li class='same'> 10:43 www.google.co.uk</li>
 <li> 10:43 consent.google.co.uk</li>
 <li> 10:43 chatgpt.com</li>
@@ -123642,75 +123719,4 @@ With number of accesses/minutes in parentheses
 <li> 05:56 amp.theguardian.com</li>
 <li> 05:55 www.google.com</li>
 <li class='same'> 05:53 www.google.com</li>
-</ul>
-
-<H3>Wednesday, 25/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li class='same'> 21:06 www.google.com</li>
-<li class='same'> 21:00 www.google.com</li>
-<li> 21:00 www.gettyimages.co.uk</li>
-<li> 21:00 www.google.com</li>
-<li> 21:00 www.reddit.com</li>
-<li> 20:59 www.google.com</li>
-<li class='same'> 20:47 www.google.com</li>
-<li> 20:47 www.reddit.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 18:22 www.reddit.com</li>
-<li> 18:22 www.google.com</li>
-<li> 18:20 www.todaysparent.com</li>
-<li class='same'> 18:19 www.todaysparent.com</li>
-<li> 18:19 www.google.com</li>
-<li> 18:03 www.buzzfeed.com</li>
-<li class='same'> 17:51 www.buzzfeed.com</li>
-<li class='same'> 17:50 www.buzzfeed.com</li>
-<li class='same'> 17:47 www.buzzfeed.com</li>
-<li class='same'> 17:44 www.buzzfeed.com</li>
-<li> 17:42 theonion.com</li>
-<li> 17:41 newsthump.com</li>
-<li> 17:29 www.theguardian.com</li>
-<li class='same'> 17:01 www.theguardian.com</li>
-<li class='same'> 16:59 www.theguardian.com</li>
-<li> 16:58 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 13:26 www.google.com</li>
-<li> 13:26 volunteer.parkrun.com</li>
-</ul>
-
-<br>
-
-<ul><li> 11:37 bsky.app</li>
-<li> 11:37 mail.google.com</li>
-<li> 11:35 www.facebook.com</li>
-<li> 11:32 mail.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 08:40 volunteer.parkrun.com</li>
-<li> 08:40 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 08:01 www.google.com</li>
-<li> 08:01 www.artofmanliness.com</li>
-<li> 08:01 www.google.com</li>
-<li> 08:00 m.youtube.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 07:06 m.youtube.com</li>
 </ul>
