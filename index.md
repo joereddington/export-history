@@ -71,23 +71,23 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5993)</li>
 <li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4318)</li>
-<li>www.google.com (4104)</li>
+<li>www.google.com (4090)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3145)</li>
-<li>chatgpt.com (3083)</li>
-<li>www.linkedin.com (2583)</li>
+<li>docs.google.com (3144)</li>
+<li>chatgpt.com (3082)</li>
+<li>www.linkedin.com (2584)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
-<li>login.microsoftonline.com (1832)</li>
+<li>login.microsoftonline.com (1834)</li>
 <li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1498)</li>
+<li>www.facebook.com (1497)</li>
 <li>chat.openai.com (1405)</li>
-<li>www.amazon.co.uk (1337)</li>
+<li>www.amazon.co.uk (1328)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1154)</li>
+<li>bsky.app (1152)</li>
 <li>gmail.com (1042)</li>
 <li>web.whatsapp.com (991)</li>
-<li>feedly.com (896)</li>
+<li>feedly.com (898)</li>
 <li>tvtropes.org (840)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
@@ -108,7 +108,33 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 15:30 www.linkedin.com</li>
+<ul><li> 17:21 learningonscreen.ac.uk</li>
+<li> 17:21 login.learningonscreen.ac.uk</li>
+<li> 17:21 auth.learningonscreen.ac.uk</li>
+<li> 17:21 login.openathens.net</li>
+<li> 17:21 login.microsoftonline.com</li>
+<li> 17:21 connect.openathens.net</li>
+<li> 17:21 login.openathens.net</li>
+<li> 17:21 login.microsoftonline.com</li>
+<li> 17:21 device.login.microsoftonline.com</li>
+<li> 17:21 connect.openathens.net</li>
+<li> 17:21 auth.learningonscreen.ac.uk</li>
+<li> 17:20 login.learningonscreen.ac.uk</li>
+<li> 17:20 learningonscreen.ac.uk</li>
+<li> 17:20 auth.learningonscreen.ac.uk</li>
+<li> 17:20 learningonscreen.ac.uk</li>
+<li> 17:20 auth.learningonscreen.ac.uk</li>
+<li> 17:20 feedly.com</li>
+</ul>
+
+<br>
+
+<ul><li> 15:37 fullfact.org</li>
+<li> 15:33 feedly.com</li>
+<li> 15:33 www.giantitp.com</li>
+<li> 15:33 ico.org.uk</li>
+<li> 15:32 www.linkedin.com</li>
+<li class='same'> 15:30 www.linkedin.com</li>
 <li class='same'> 15:29 www.linkedin.com</li>
 <li> 15:29 rhul.sharepoint.com</li>
 <li> 15:28 www.linkedin.com</li>
@@ -123674,49 +123700,4 @@ With number of accesses/minutes in parentheses
 <li> 17:20 www.google.com</li>
 <li> 17:18 docs.google.com</li>
 <li> 17:10 www.google.com</li>
-<li> 17:10 www.whatshalfway.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 13:51 www.whatshalfway.com</li>
-<li> 13:51 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 09:55 www.facebook.com</li>
-<li> 09:51 bsky.app</li>
-<li> 09:50 <a href="https://en.wikipedia.org/wiki/The_Body_Keeps_the_Score">The Body Keeps the Score - Wikipedia</a></li>
-<li> 09:50 www.google.com</li>
-<li class='same'> 09:48 www.google.com</li>
-<li class='same'> 09:47 www.google.com</li>
-<li> 09:45 bsky.app</li>
-<li> 09:37 www.tatler.com</li>
-<li> 09:37 www.google.com</li>
-<li class='same'> 09:36 www.google.com</li>
-<li> 09:34 www.amazon.co.uk</li>
-<li class='same'> 09:30 www.amazon.co.uk</li>
-<li> 09:30 www.google.com</li>
-<li class='same'> 09:29 www.google.com</li>
-<li> 09:27 www.amazon.co.uk</li>
-<li class='same'> 09:26 www.amazon.co.uk</li>
-<li class='same'> 09:25 www.amazon.co.uk</li>
-<li class='same'> 09:24 www.amazon.co.uk</li>
-<li> 09:19 www.google.com</li>
-<li class='same'> 09:18 www.google.com</li>
-<li> 09:18 www.amazon.co.uk</li>
-<li> 09:13 www.google.com</li>
-<li class='same'> 09:10 www.google.com</li>
-<li> 09:10 www.amazon.co.uk</li>
-<li> 09:09 script.google.com</li>
-<li> 09:06 chatgpt.com</li>
-<li> 08:58 docs.google.com</li>
-<li> 08:58 www.amazon.co.uk</li>
-<li> 08:58 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 07:26 www.google.com</li>
 </ul>
