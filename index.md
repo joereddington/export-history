@@ -76,9 +76,9 @@ With number of accesses/minutes in parentheses
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3142)</li>
 <li>chatgpt.com (3084)</li>
-<li>www.linkedin.com (2585)</li>
+<li>www.linkedin.com (2586)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
-<li>login.microsoftonline.com (1830)</li>
+<li>login.microsoftonline.com (1832)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1497)</li>
 <li>chat.openai.com (1406)</li>
@@ -94,7 +94,7 @@ With number of accesses/minutes in parentheses
 <li>rhul.sharepoint.com (736)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (598)</li>
-<li>m365.cloud.microsoft (562)</li>
+<li>m365.cloud.microsoft (563)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (441)</li>
 <li>localhost:8443 (440)</li>
@@ -105,6 +105,20 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Monday, 21/12/26</H3>
+
+<br>
+
+<ul><li> 13:22 copilot.cloud.microsoft</li>
+<li> 13:22 login.microsoftonline.com</li>
+<li> 13:22 device.login.microsoftonline.com</li>
+<li> 13:22 copilot.cloud.microsoft</li>
+<li> 13:22 www.office.com</li>
+<li> 13:22 m365.cloud.microsoft</li>
+<li> 13:22 login.microsoftonline.com</li>
+<li> 13:22 device.login.microsoftonline.com</li>
+<li> 13:20 www.linkedin.com</li>
+<li> 13:18 www.cs.rhul.ac.uk</li>
+</ul>
 
 <br>
 
