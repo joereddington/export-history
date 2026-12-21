@@ -69,29 +69,29 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5991)</li>
-<li>mail.google.com (5033)</li>
+<li>mail.google.com (5035)</li>
 <li>duckduckgo.com (4320)</li>
-<li>www.google.com (4074)</li>
+<li>www.google.com (4068)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3132)</li>
+<li>docs.google.com (3131)</li>
 <li>chatgpt.com (3083)</li>
-<li>www.linkedin.com (2586)</li>
+<li>www.linkedin.com (2589)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1832)</li>
-<li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1471)</li>
+<li>calendar.google.com (1537)</li>
+<li>www.facebook.com (1469)</li>
 <li>chat.openai.com (1405)</li>
-<li>www.amazon.co.uk (1314)</li>
+<li>www.amazon.co.uk (1313)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1138)</li>
-<li>gmail.com (1042)</li>
-<li>web.whatsapp.com (991)</li>
+<li>bsky.app (1137)</li>
+<li>gmail.com (1043)</li>
+<li>web.whatsapp.com (990)</li>
 <li>feedly.com (900)</li>
 <li>tvtropes.org (840)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
-<li>rhul.sharepoint.com (737)</li>
+<li>rhul.sharepoint.com (739)</li>
 <li>forms.office.com (721)</li>
 <li>fritz.box (598)</li>
 <li>m365.cloud.microsoft (563)</li>
@@ -108,7 +108,22 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 14:17 rhul.sharepoint.com</li>
+<ul><li> 14:59 www.linkedin.com</li>
+<li> 14:59 mail.google.com</li>
+<li class='same'> 14:58 mail.google.com</li>
+<li> 14:58 gmail.com</li>
+<li> 14:57 rhul.sharepoint.com</li>
+<li> 14:53 webtimetables.royalholloway.ac.uk</li>
+<li> 14:52 <a href="https://joereddington.com/2024/06/10/attendance.html">CASPER: Improvements to Attendance Tracking | Joe Reddington</a></li>
+<li> 14:45 www.linkedin.com</li>
+<li class='same'> 14:43 www.linkedin.com</li>
+<li> 14:39 calendar.google.com</li>
+<li> 14:39 rhul.sharepoint.com</li>
+<li> 14:37 casper.cs.rhul.ac.uk</li>
+<li class='same'> 14:34 casper.cs.rhul.ac.uk</li>
+<li class='same'> 14:33 casper.cs.rhul.ac.uk</li>
+<li class='same'> 14:29 casper.cs.rhul.ac.uk</li>
+<li> 14:17 rhul.sharepoint.com</li>
 <li> 14:10 webtimetables.royalholloway.ac.uk</li>
 <li> 14:10 dashboards.rhul.ac.uk</li>
 <li class='same'> 14:05 dashboards.rhul.ac.uk</li>
@@ -123608,28 +123623,4 @@ With number of accesses/minutes in parentheses
 <ul><li> 20:28 www.poetryfoundation.org</li>
 <li> 20:27 www.google.com</li>
 <li class='same'> 20:15 www.google.com</li>
-<li> 20:14 www.tolkiensociety.org</li>
-<li class='same'> 20:13 www.tolkiensociety.org</li>
-<li> 20:13 www.google.com</li>
-<li class='same'> 20:10 www.google.com</li>
-<li class='same'> 20:07 www.google.com</li>
-<li> 19:49 www.amazon.co.uk</li>
-<li> 19:48 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 13:13 www.google.com</li>
-<li> 13:13 www.redbubble.com</li>
-<li> 13:13 www.google.com</li>
-<li> 13:13 rot13.com</li>
-</ul>
-
-<br>
-
-<ul><li> 09:03 web.whatsapp.com</li>
-<li> 09:03 docs.google.com</li>
-<li> 09:03 www.facebook.com</li>
-<li> 09:03 bsky.app</li>
-<li> 08:37 www.facebook.com</li>
 </ul>
