@@ -68,26 +68,26 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5993)</li>
+<ol><li>www.reddit.com (5991)</li>
 <li>mail.google.com (5033)</li>
-<li>duckduckgo.com (4318)</li>
-<li>www.google.com (4090)</li>
+<li>duckduckgo.com (4320)</li>
+<li>www.google.com (4080)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3144)</li>
+<li>docs.google.com (3142)</li>
 <li>chatgpt.com (3082)</li>
-<li>www.linkedin.com (2584)</li>
+<li>www.linkedin.com (2585)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
-<li>login.microsoftonline.com (1834)</li>
+<li>login.microsoftonline.com (1830)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1497)</li>
 <li>chat.openai.com (1405)</li>
-<li>www.amazon.co.uk (1328)</li>
+<li>www.amazon.co.uk (1316)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1152)</li>
 <li>gmail.com (1042)</li>
 <li>web.whatsapp.com (991)</li>
-<li>feedly.com (898)</li>
+<li>feedly.com (900)</li>
 <li>tvtropes.org (840)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
@@ -104,7 +104,37 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Monday, 21/12/26</H3>
+
+<br>
+
+<ul><li> 09:43 www.disneyplus.com</li>
+<li> 09:42 duckduckgo.com</li>
+<li> 09:19 www.disneyplus.com</li>
+<li class='same'> 09:18 www.disneyplus.com</li>
+<li class='same'> 09:16 www.disneyplus.com</li>
+<li class='same'> 09:15 www.disneyplus.com</li>
+<li class='same'> 09:14 www.disneyplus.com</li>
+<li class='same'> 09:13 www.disneyplus.com</li>
+<li class='same'> 09:11 www.disneyplus.com</li>
+<li class='same'> 09:10 www.disneyplus.com</li>
+<li class='same'> 09:09 www.disneyplus.com</li>
+<li> 09:09 disneyplus.com</li>
+<li> 09:09 feedly.com</li>
+<li class='same'> 09:08 feedly.com</li>
+<li> 09:07 www.linkedin.com</li>
+<li> 09:06 www.disneyplus.com</li>
+<li> 09:06 www.paypal.com</li>
+<li> 09:06 www.disneyplus.com</li>
+<li class='same'> 09:05 www.disneyplus.com</li>
+<li> 09:05 duckduckgo.com</li>
+</ul>
+
 <H3>Sunday, 20/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -12676,7 +12706,6 @@ With number of accesses/minutes in parentheses
 <ul><li class='same'> 17:44 www.crowdfunder.co.uk</li>
 <li class='same'> 17:43 www.crowdfunder.co.uk</li>
 <li> 17:39 www.google.com</li>
-<li> 17:36 login.microsoftonline.com</li>
 <li> 17:36 outlook.office365.com</li>
 <li> 17:36 www.reddit.com</li>
 <li class='same'> 17:35 www.reddit.com</li>
@@ -12697,7 +12726,6 @@ With number of accesses/minutes in parentheses
 <li> 16:10 fast.com</li>
 <li> 15:58 cyberleaderschallenge.com</li>
 <li> 15:58 duckduckgo.com</li>
-<li> 15:56 eur03.safelinks.protection.outlook.com</li>
 <li> 15:56 cyberleaderschallenge.com</li>
 <li> 15:55 calendar.google.com</li>
 <li class='same'> 15:54 calendar.google.com</li>
@@ -12707,7 +12735,6 @@ With number of accesses/minutes in parentheses
 <li> 15:50 login.microsoftonline.com</li>
 <li> 15:50 eis-prod.ec.royalholloway.ac.uk</li>
 <li> 15:50 device.login.microsoftonline.com</li>
-<li> 15:50 login.microsoftonline.com</li>
 <li> 15:50 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 15:50 casper.cs.rhul.ac.uk</li>
 <li> 15:47 calendar.google.com</li>
@@ -12722,8 +12749,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 15:39 www.linkedin.com</li>
 <li> 15:35 cyberleaderschallenge.com</li>
 <li class='same'> 15:33 cyberleaderschallenge.com</li>
-<li> 15:33 www.cyberleaderschallenge.com</li>
-<li> 15:33 eur03.safelinks.protection.outlook.com</li>
 <li> 15:33 www.cyberleaderschallenge.com</li>
 <li> 15:27 chatgpt.com</li>
 <li class='same'> 15:25 chatgpt.com</li>
@@ -12768,7 +12793,6 @@ With number of accesses/minutes in parentheses
 <li> 13:23 dash.cloudflare.com</li>
 <li class='same'> 13:22 dash.cloudflare.com</li>
 <li> 13:20 mail.google.com</li>
-<li> 13:16 dashboards.rhul.ac.uk</li>
 <li> 13:13 www.linkedin.com</li>
 <li> 13:12 mail.google.com</li>
 <li class='same'> 13:11 mail.google.com</li>
@@ -12777,8 +12801,7 @@ With number of accesses/minutes in parentheses
 <li class='same'> 13:07 chatgpt.com</li>
 <li class='same'> 13:05 chatgpt.com</li>
 <li> 13:05 chat.openai.com</li>
-<li> 12:59 dashboards.rhul.ac.uk</li>
-<li class='same'> 12:58 dashboards.rhul.ac.uk</li>
+<li> 12:58 dashboards.rhul.ac.uk</li>
 <li> 12:57 www.linkedin.com</li>
 <li class='same'> 12:56 www.linkedin.com</li>
 <li class='same'> 12:52 www.linkedin.com</li>
@@ -12787,11 +12810,9 @@ With number of accesses/minutes in parentheses
 <li> 12:40 mail.google.com</li>
 <li class='same'> 12:39 mail.google.com</li>
 <li> 12:38 www.reddit.com</li>
-<li> 12:38 www.google.com</li>
 <li> 12:38 click.redditmail.com</li>
 <li> 12:38 mail.google.com</li>
 <li> 12:36 www.ukat.ac.uk</li>
-<li> 12:36 eur03.safelinks.protection.outlook.com</li>
 <li> 12:35 rhul.sharepoint.com</li>
 <li class='same'> 12:34 rhul.sharepoint.com</li>
 <li> 12:33 intranet.royalholloway.ac.uk</li>
@@ -12803,7 +12824,6 @@ With number of accesses/minutes in parentheses
 <li> 12:24 challengeworks.org</li>
 <li> 12:15 rhul.sharepoint.com</li>
 <li> 12:15 device.login.microsoftonline.com</li>
-<li> 12:15 login.microsoftonline.com</li>
 <li> 12:14 rhul.sharepoint.com</li>
 <li> 12:08 outlook.cloud.microsoft</li>
 <li> 11:47 moodle.royalholloway.ac.uk</li>
@@ -12839,13 +12859,10 @@ With number of accesses/minutes in parentheses
 <li class='same'> 10:37 outlook.cloud.microsoft</li>
 <li> 10:35 mail.google.com</li>
 <li> 10:35 dashboard.nameshift.com</li>
-<li> 10:35 www.google.com</li>
-<li> 10:35 dashboard.nameshift.com</li>
 <li> 10:35 mail.google.com</li>
 <li> 10:33 192.168.178.1</li>
 <li> 10:33 device.login.microsoftonline.com</li>
 <li> 10:33 192.168.178.1</li>
-<li> 10:32 login.microsoftonline.com</li>
 <li> 10:32 outlook.office365.com</li>
 <li> 10:32 outlook.cloud.microsoft</li>
 <li> 10:32 mail.rhul.ac.uk</li>
@@ -12854,8 +12871,7 @@ With number of accesses/minutes in parentheses
 <li> 09:54 192.168.178.1</li>
 <li> 09:50 www.reddit.com</li>
 <li> 09:50 chatgpt.com</li>
-<li> 09:49 euc-word-edit.officeapps.live.com</li>
-<li> 09:49 chatgpt.com</li>
+<li class='same'> 09:49 chatgpt.com</li>
 <li> 09:49 chat.openai.com</li>
 <li> 09:48 rhul.sharepoint.com</li>
 <li class='same'> 09:46 rhul.sharepoint.com</li>
@@ -12864,13 +12880,11 @@ With number of accesses/minutes in parentheses
 <li> 09:41 forms.cloud.microsoft</li>
 <li> 09:41 device.login.microsoftonline.com</li>
 <li> 09:41 login.microsoftonline.com</li>
-<li> 09:41 forms.cloud.microsoft</li>
-<li class='same'> 09:40 forms.cloud.microsoft</li>
+<li> 09:40 forms.cloud.microsoft</li>
 <li> 09:40 eur03.safelinks.protection.outlook.com</li>
 <li> 09:40 mail.google.com</li>
 <li> 09:40 cda.cseconnect.org</li>
 <li class='same'> 09:39 cda.cseconnect.org</li>
-<li> 09:39 eur03.safelinks.protection.outlook.com</li>
 <li> 09:38 mail.google.com</li>
 <li> 09:38 gmail.com</li>
 <li> 09:36 forms.cloud.microsoft</li>
@@ -12901,7 +12915,6 @@ With number of accesses/minutes in parentheses
 <li> 07:36 login.microsoftonline.com</li>
 <li> 07:36 device.login.microsoftonline.com</li>
 <li> 07:36 moodle.royalholloway.ac.uk</li>
-<li> 07:34 intranet.royalholloway.ac.uk</li>
 <li> 07:25 <a href="https://en.wikipedia.org/wiki/Weasel">Weasel - Wikipedia</a></li>
 <li> 07:25 duckduckgo.com</li>
 <li> 07:23 rhul.sharepoint.com</li>
@@ -123670,34 +123683,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 19:22 claywithcarole.co.uk</li>
 <li class='same'> 19:21 claywithcarole.co.uk</li>
 <li> 19:20 www.google.com</li>
-<li> 19:19 www.kilnshare.com</li>
-<li> 19:19 www.google.com</li>
-<li> 19:18 www.reddit.com</li>
-<li> 19:18 www.google.com</li>
-<li> 19:15 edu.rsc.org</li>
-<li> 19:15 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 17:50 www.amazon.co.uk</li>
-<li> 17:50 www.google.com</li>
-<li> 17:50 www.amazon.co.uk</li>
-<li> 17:45 www.reddit.com</li>
-<li> 17:45 www.google.com</li>
-<li> 17:40 www.amazon.co.uk</li>
-<li> 17:37 docs.google.com</li>
-<li> 17:29 www.amazon.co.uk</li>
-<li class='same'> 17:28 www.amazon.co.uk</li>
-<li class='same'> 17:26 www.amazon.co.uk</li>
-<li class='same'> 17:25 www.amazon.co.uk</li>
-<li class='same'> 17:24 www.amazon.co.uk</li>
-<li> 17:24 www.google.com</li>
-<li> 17:24 www.amazon.co.uk</li>
-<li class='same'> 17:23 www.amazon.co.uk</li>
-<li class='same'> 17:21 www.amazon.co.uk</li>
-<li class='same'> 17:20 www.amazon.co.uk</li>
-<li> 17:20 www.google.com</li>
-<li> 17:18 docs.google.com</li>
-<li> 17:10 www.google.com</li>
 </ul>
