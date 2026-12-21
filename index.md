@@ -71,7 +71,7 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5991)</li>
 <li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4320)</li>
-<li>www.google.com (4079)</li>
+<li>www.google.com (4078)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3142)</li>
@@ -123685,7 +123685,4 @@ With number of accesses/minutes in parentheses
 <li> 19:56 docs.google.com</li>
 <li> 19:42 rot13.com</li>
 <li> 19:42 www.google.com</li>
-<li class='same'> 19:29 www.google.com</li>
-<li> 19:23 claywithcarole.co.uk</li>
-<li class='same'> 19:22 claywithcarole.co.uk</li>
 </ul>
