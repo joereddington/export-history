@@ -74,11 +74,11 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4067)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3129)</li>
+<li>docs.google.com (3128)</li>
 <li>chatgpt.com (3084)</li>
 <li>www.linkedin.com (2588)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
-<li>login.microsoftonline.com (1832)</li>
+<li>login.microsoftonline.com (1834)</li>
 <li>calendar.google.com (1537)</li>
 <li>www.facebook.com (1468)</li>
 <li>chat.openai.com (1405)</li>
@@ -86,14 +86,14 @@ With number of accesses/minutes in parentheses
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1135)</li>
 <li>gmail.com (1043)</li>
-<li>web.whatsapp.com (990)</li>
+<li>web.whatsapp.com (989)</li>
 <li>feedly.com (900)</li>
 <li>tvtropes.org (840)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (739)</li>
 <li>forms.office.com (721)</li>
-<li>fritz.box (598)</li>
+<li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (563)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>www.theguardian.com (441)</li>
@@ -105,6 +105,30 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Monday, 21/12/26</H3>
+
+<br>
+
+<ul><li> 19:22 learningonscreen.ac.uk</li>
+<li class='same'> 19:21 learningonscreen.ac.uk</li>
+<li> 19:21 login.learningonscreen.ac.uk</li>
+<li> 19:21 connect.openathens.net</li>
+<li> 19:21 auth.learningonscreen.ac.uk</li>
+<li> 19:21 login.openathens.net</li>
+<li> 19:21 login.microsoftonline.com</li>
+<li> 19:21 login.openathens.net</li>
+<li> 19:21 login.microsoftonline.com</li>
+<li> 19:21 device.login.microsoftonline.com</li>
+<li> 19:21 connect.openathens.net</li>
+<li> 19:21 auth.learningonscreen.ac.uk</li>
+<li> 19:21 login.learningonscreen.ac.uk</li>
+<li> 19:21 learningonscreen.ac.uk</li>
+<li> 19:21 auth.learningonscreen.ac.uk</li>
+<li> 19:21 learningonscreen.ac.uk</li>
+<li> 19:21 auth.learningonscreen.ac.uk</li>
+<li> 19:20 192.168.178.1</li>
+<li> 19:20 fritz.box</li>
+<li> 19:20 firefox-portal-detection.com</li>
+</ul>
 
 <br>
 
@@ -123601,6 +123625,4 @@ With number of accesses/minutes in parentheses
 <li> 08:21 www.linkedin.com</li>
 <li> 08:19 www.facebook.com</li>
 <li class='same'> 08:13 www.facebook.com</li>
-<li> 08:13 web.whatsapp.com</li>
-<li> 08:12 docs.google.com</li>
 </ul>
