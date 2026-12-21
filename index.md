@@ -71,17 +71,17 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5991)</li>
 <li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4320)</li>
-<li>www.google.com (4080)</li>
+<li>www.google.com (4079)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3142)</li>
-<li>chatgpt.com (3082)</li>
+<li>chatgpt.com (3084)</li>
 <li>www.linkedin.com (2585)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1830)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1497)</li>
-<li>chat.openai.com (1405)</li>
+<li>chat.openai.com (1406)</li>
 <li>www.amazon.co.uk (1316)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1152)</li>
@@ -105,6 +105,13 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Monday, 21/12/26</H3>
+
+<br>
+
+<ul><li> 11:16 chatgpt.com</li>
+<li class='same'> 11:15 chatgpt.com</li>
+<li> 11:15 chat.openai.com</li>
+</ul>
 
 <br>
 
@@ -123681,6 +123688,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 19:29 www.google.com</li>
 <li> 19:23 claywithcarole.co.uk</li>
 <li class='same'> 19:22 claywithcarole.co.uk</li>
-<li class='same'> 19:21 claywithcarole.co.uk</li>
-<li> 19:20 www.google.com</li>
 </ul>
