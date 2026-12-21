@@ -71,20 +71,20 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5991)</li>
 <li>mail.google.com (5033)</li>
 <li>duckduckgo.com (4320)</li>
-<li>www.google.com (4078)</li>
+<li>www.google.com (4075)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3142)</li>
-<li>chatgpt.com (3084)</li>
-<li>www.linkedin.com (2586)</li>
+<li>docs.google.com (3137)</li>
+<li>chatgpt.com (3083)</li>
+<li>www.linkedin.com (2585)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1832)</li>
 <li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1497)</li>
-<li>chat.openai.com (1406)</li>
-<li>www.amazon.co.uk (1316)</li>
+<li>www.facebook.com (1494)</li>
+<li>chat.openai.com (1405)</li>
+<li>www.amazon.co.uk (1314)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1152)</li>
+<li>bsky.app (1147)</li>
 <li>gmail.com (1042)</li>
 <li>web.whatsapp.com (991)</li>
 <li>feedly.com (900)</li>
@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 13:22 copilot.cloud.microsoft</li>
+<ul><li> 13:34 www.cs.rhul.ac.uk</li>
+<li> 13:22 copilot.cloud.microsoft</li>
 <li> 13:22 login.microsoftonline.com</li>
 <li> 13:22 device.login.microsoftonline.com</li>
 <li> 13:22 copilot.cloud.microsoft</li>
@@ -123661,42 +123662,4 @@ With number of accesses/minutes in parentheses
 <li> 07:31 bsky.app</li>
 <li class='same'> 07:30 bsky.app</li>
 <li> 07:28 www.google.com</li>
-<li> 07:27 bsky.app</li>
-<li class='same'> 07:26 bsky.app</li>
-<li class='same'> 07:25 bsky.app</li>
-<li> 07:09 www.amazon.co.uk</li>
-<li class='same'> 07:08 www.amazon.co.uk</li>
-<li> 07:08 www.google.com</li>
-<li> 07:08 claywithcarole.co.uk</li>
-</ul>
-
-<H3>Thursday, 26/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 20:15 bsky.app</li>
-<li> 20:13 bluesky-thread-composer.pages.dev</li>
-<li> 20:13 bsky.app</li>
-<li> 20:13 blueskydirectory.com</li>
-<li> 20:13 www.facebook.com</li>
-<li class='same'> 20:12 www.facebook.com</li>
-<li> 20:11 www.linkedin.com</li>
-<li> 20:10 chatgpt.com</li>
-<li> 20:10 chat.openai.com</li>
-<li> 20:08 www.google.com</li>
-<li> 20:04 www.facebook.com</li>
-<li> 20:02 docs.google.com</li>
-<li class='same'> 20:00 docs.google.com</li>
-<li class='same'> 19:59 docs.google.com</li>
-<li class='same'> 19:58 docs.google.com</li>
-<li> 19:57 <a href="https://joereddington.com/2023/12/19/10-000-pages.html">10,000 pages | Joe Reddington</a></li>
-<li> 19:57 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 19:56 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 19:56 docs.google.com</li>
-<li> 19:42 rot13.com</li>
-<li> 19:42 www.google.com</li>
 </ul>
