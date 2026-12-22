@@ -68,25 +68,25 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5991)</li>
-<li>mail.google.com (5040)</li>
+<ol><li>www.reddit.com (5985)</li>
+<li>mail.google.com (5034)</li>
 <li>duckduckgo.com (4320)</li>
-<li>www.google.com (4067)</li>
+<li>www.google.com (4059)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3128)</li>
-<li>chatgpt.com (3084)</li>
-<li>www.linkedin.com (2588)</li>
+<li>docs.google.com (3125)</li>
+<li>chatgpt.com (3083)</li>
+<li>www.linkedin.com (2587)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1834)</li>
-<li>calendar.google.com (1537)</li>
-<li>www.facebook.com (1468)</li>
-<li>chat.openai.com (1405)</li>
+<li>calendar.google.com (1536)</li>
+<li>www.facebook.com (1462)</li>
+<li>chat.openai.com (1404)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1135)</li>
-<li>gmail.com (1043)</li>
-<li>web.whatsapp.com (989)</li>
+<li>bsky.app (1125)</li>
+<li>gmail.com (1042)</li>
+<li>web.whatsapp.com (987)</li>
 <li>feedly.com (900)</li>
 <li>tvtropes.org (840)</li>
 <li>mail.rhul.ac.uk (800)</li>
@@ -96,8 +96,8 @@ With number of accesses/minutes in parentheses
 <li>fritz.box (599)</li>
 <li>m365.cloud.microsoft (563)</li>
 <li>adfs.herts.ac.uk (455)</li>
-<li>www.theguardian.com (441)</li>
 <li>localhost:8443 (440)</li>
+<li>www.theguardian.com (432)</li>
 
 
 </ol><H2> Sites and times</H2>
@@ -123494,135 +123494,4 @@ With number of accesses/minutes in parentheses
 <li> 16:39 docs.google.com</li>
 <li> 16:38 bsky.app</li>
 <li> 16:36 docs.google.com</li>
-<li class='same'> 16:35 docs.google.com</li>
-<li class='same'> 16:34 docs.google.com</li>
-<li> 16:32 www.tesco.com</li>
-<li> 16:32 bsky.app</li>
-<li> 16:32 www.google.com</li>
-<li> 16:32 blueskydirectory.com</li>
-<li> 16:32 www.ebay.co.uk</li>
-<li> 16:30 www.tesco.com</li>
-<li class='same'> 16:29 www.tesco.com</li>
-<li> 16:26 www.sainsburys.co.uk</li>
-<li class='same'> 16:25 www.sainsburys.co.uk</li>
-<li> 16:25 www.google.com</li>
-<li> 16:24 www.tesco.com</li>
-<li class='same'> 16:20 www.tesco.com</li>
-<li> 16:20 www.google.com</li>
-<li> 16:19 chatgpt.com</li>
-<li> 16:19 chat.openai.com</li>
-<li> 16:16 docs.google.com</li>
-<li> 16:15 drive.google.com</li>
-<li> 16:15 signin.ebay.co.uk</li>
-<li> 16:14 www.ebay.co.uk</li>
-<li> 16:14 mail.google.com</li>
-<li> 16:14 www.ebay.co.uk</li>
-<li> 16:14 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li> 13:34 www.google.com</li>
-<li class='same'> 13:33 www.google.com</li>
-<li> 13:32 mail.google.com</li>
-<li> 13:31 www.parkrun.org.uk</li>
-<li class='same'> 13:30 www.parkrun.org.uk</li>
-<li> 13:30 web.whatsapp.com</li>
-<li> 13:30 calendar.google.com</li>
-<li> 13:29 www.parkrun.org.uk</li>
-<li> 13:29 www.parkrun.com</li>
-<li> 13:29 mail.google.com</li>
-<li class='same'> 13:28 mail.google.com</li>
-<li> 13:28 gmail.com</li>
-</ul>
-
-<br>
-
-<ul><li> 12:18 www.reddit.com</li>
-<li> 12:18 www.google.com</li>
-<li> 12:18 www.reddit.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 07:46 www.reddit.com</li>
-<li> 07:46 www.google.com</li>
-</ul>
-
-<H3>Saturday, 28/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li class='same'> 18:47 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 16:06 www.theguardian.com</li>
-<li class='same'> 16:04 www.theguardian.com</li>
-<li> 16:03 www.goodhousekeeping.com</li>
-</ul>
-
-<br>
-
-<ul><li> 15:15 bsky.app</li>
-<li> 15:14 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 15:08 <a href="https://joereddington.com/2021/01/02/mynameis.html">Hello, my name is Joe! | Joe Reddington</a></li>
-<li> 15:06 <a href="https://joereddington.com/2024/01/02/hello-my-name-is-joe.html">Hello, My name is Joe! | Joe Reddington</a></li>
-<li> 15:06 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 15:04 <a href="https://joereddington.com/2023/02/28/bike.html">Exercise bike setup | Joe Reddington</a></li>
-<li> 15:04 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 15:04 www.facebook.com</li>
-<li> 15:04 mail.google.com</li>
-<li class='same'> 15:03 mail.google.com</li>
-<li> 15:03 <a href="https://xkcd.com/3025/">xkcd: Phase Change</a></li>
-<li> 15:03 <a href="https://xkcd.com/3026/">xkcd: Linear Sort</a></li>
-<li> 15:03 <a href="https://xkcd.com/3027/">xkcd: Exclusion Principle</a></li>
-<li> 15:03 <a href="https://xkcd.com/3028/">xkcd: D Roll</a></li>
-<li> 15:02 <a href="https://xkcd.com/3029/">xkcd: Sun Avoidance</a></li>
-<li> 15:02 <a href="https://xkcd.com/">xkcd: Stargazing 5</a></li>
-<li> 15:02 www.giantitp.com</li>
-<li> 15:01 www.ebay.co.uk</li>
-<li> 15:00 bsky.app</li>
-<li> 15:00 blueskydirectory.com</li>
-<li> 15:00 www.facebook.com</li>
-<li> 14:46 bsky.app</li>
-<li> 14:45 eve.gd</li>
-<li> 14:43 www.theverge.com</li>
-<li> 14:42 bsky.app</li>
-<li> 14:42 www.instagram.com</li>
-<li> 14:41 bsky.app</li>
-<li> 14:41 www.facebook.com</li>
-</ul>
-
-<br>
-
-<ul><li> 10:19 www.theguardian.com</li>
-<li> 10:19 www.reddit.com</li>
-<li class='same'> 10:17 www.reddit.com</li>
-<li class='same'> 10:14 www.reddit.com</li>
-<li> 10:09 www.theguardian.com</li>
-<li class='same'> 10:08 www.theguardian.com</li>
-<li class='same'> 10:06 www.theguardian.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 08:59 www.theguardian.com</li>
-<li class='same'> 08:56 www.theguardian.com</li>
-<li class='same'> 08:53 www.theguardian.com</li>
-<li> 08:43 www.goodhousekeeping.com</li>
-<li> 08:32 bsky.app</li>
-<li class='same'> 08:29 bsky.app</li>
-<li> 08:27 web.whatsapp.com</li>
-<li> 08:23 www.facebook.com</li>
-<li> 08:22 www.instagram.com</li>
-<li> 08:21 bsky.app</li>
-<li> 08:21 www.linkedin.com</li>
-<li> 08:19 www.facebook.com</li>
-<li class='same'> 08:13 www.facebook.com</li>
 </ul>
