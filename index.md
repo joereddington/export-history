@@ -68,24 +68,24 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5986)</li>
-<li>mail.google.com (5034)</li>
-<li>duckduckgo.com (4320)</li>
-<li>www.google.com (4059)</li>
+<ol><li>www.reddit.com (5989)</li>
+<li>mail.google.com (5039)</li>
+<li>duckduckgo.com (4325)</li>
+<li>www.google.com (4056)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3125)</li>
-<li>chatgpt.com (3083)</li>
+<li>docs.google.com (3122)</li>
+<li>chatgpt.com (3085)</li>
 <li>www.linkedin.com (2587)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
-<li>login.microsoftonline.com (1834)</li>
+<li>login.microsoftonline.com (1836)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1462)</li>
 <li>chat.openai.com (1404)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1125)</li>
-<li>gmail.com (1042)</li>
+<li>bsky.app (1122)</li>
+<li>gmail.com (1043)</li>
 <li>web.whatsapp.com (987)</li>
 <li>feedly.com (900)</li>
 <li>tvtropes.org (840)</li>
@@ -104,11 +104,111 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Wednesday, 23/12/26</H3>
+
+<br>
+
+<ul><li> 19:27 duckduckgo.com</li>
+<li class='same'> 19:26 duckduckgo.com</li>
+<li class='same'> 19:25 duckduckgo.com</li>
+<li class='same'> 19:24 duckduckgo.com</li>
+<li> 19:16 learningonscreen.ac.uk</li>
+<li> 19:16 login.learningonscreen.ac.uk</li>
+<li> 19:16 auth.learningonscreen.ac.uk</li>
+<li> 19:16 connect.openathens.net</li>
+<li> 19:15 login.openathens.net</li>
+<li> 19:15 login.microsoftonline.com</li>
+<li> 19:15 login.openathens.net</li>
+<li> 19:15 login.microsoftonline.com</li>
+<li> 19:15 device.login.microsoftonline.com</li>
+<li> 19:15 connect.openathens.net</li>
+<li> 19:15 auth.learningonscreen.ac.uk</li>
+<li> 19:15 login.learningonscreen.ac.uk</li>
+<li> 19:15 learningonscreen.ac.uk</li>
+<li> 19:15 auth.learningonscreen.ac.uk</li>
+<li> 19:15 learningonscreen.ac.uk</li>
+<li> 19:15 auth.learningonscreen.ac.uk</li>
+</ul>
+
 <H3>Tuesday, 22/12/26</H3>
 
 <br>
 
-<ul><li> 17:25 <a href="https://www.youtube.com/watch?v=5MP1avSRRdc"></a></li>
+<ul></ul>
+
+<br>
+
+<ul><li> 22:27 mail.google.com</li>
+<li> 22:27 myaccount.admiral.com</li>
+<li> 22:27 api.auth.admiral.com</li>
+<li> 22:27 myaccount.admiral.com</li>
+<li class='same'> 22:26 myaccount.admiral.com</li>
+<li> 22:26 auth.admiral.com</li>
+<li> 22:26 api.auth.admiral.com</li>
+<li> 22:26 auth.admiral.com</li>
+<li> 22:26 api.auth.admiral.com</li>
+<li> 22:26 www.google.com</li>
+<li> 22:26 myaccount.admiral.com</li>
+<li> 22:26 mail.google.com</li>
+<li> 22:26 myaccount.admiral.com</li>
+<li> 22:26 auth.admiral.com</li>
+<li> 22:26 mail.google.com</li>
+<li class='same'> 22:25 mail.google.com</li>
+<li> 22:25 auth.admiral.com</li>
+<li> 22:25 api.auth.admiral.com</li>
+<li> 22:25 myaccount.admiral.com</li>
+<li> 22:25 www.admiral.com</li>
+<li> 22:25 admiral.com</li>
+<li> 22:24 quote.admiral.com</li>
+<li> 22:24 chatgpt.com</li>
+<li> 22:23 www.reddit.com</li>
+<li class='same'> 22:17 www.reddit.com</li>
+<li class='same'> 22:16 www.reddit.com</li>
+<li class='same'> 22:15 www.reddit.com</li>
+<li> 22:15 mail.google.com</li>
+<li> 22:15 www.linkedin.com</li>
+<li class='same'> 22:14 www.linkedin.com</li>
+<li> 22:14 mail.google.com</li>
+<li> 22:12 quote.admiral.com</li>
+<li class='same'> 22:11 quote.admiral.com</li>
+<li class='same'> 22:10 quote.admiral.com</li>
+<li class='same'> 22:09 quote.admiral.com</li>
+<li class='same'> 22:08 quote.admiral.com</li>
+<li class='same'> 22:07 quote.admiral.com</li>
+<li> 22:07 gateway.comparethemarket.com</li>
+<li class='same'> 22:04 gateway.comparethemarket.com</li>
+<li class='same'> 22:03 gateway.comparethemarket.com</li>
+<li> 22:03 chatgpt.com</li>
+<li> 22:02 gateway.comparethemarket.com</li>
+</ul>
+
+<br>
+
+<ul><li class='same'> 21:16 gateway.comparethemarket.com</li>
+<li class='same'> 21:14 gateway.comparethemarket.com</li>
+<li class='same'> 21:13 gateway.comparethemarket.com</li>
+<li class='same'> 21:12 gateway.comparethemarket.com</li>
+<li class='same'> 21:11 gateway.comparethemarket.com</li>
+<li class='same'> 21:09 gateway.comparethemarket.com</li>
+<li class='same'> 21:08 gateway.comparethemarket.com</li>
+<li class='same'> 21:07 gateway.comparethemarket.com</li>
+<li> 21:07 idp.comparethemarket.com</li>
+<li> 21:07 gateway.comparethemarket.com</li>
+<li> 21:07 myctm.comparethemarket.com</li>
+<li> 21:07 idp.comparethemarket.com</li>
+<li> 21:07 mail.google.com</li>
+<li> 21:07 gmail.com</li>
+<li> 21:07 identity2.comparethemarket.com</li>
+<li> 21:07 myctm.comparethemarket.com</li>
+<li> 21:07 idp.comparethemarket.com</li>
+<li> 21:07 identity2.comparethemarket.com</li>
+<li> 21:07 www.comparethemarket.com</li>
+<li> 21:07 duckduckgo.com</li>
+</ul>
+
+<br>
+
+<ul><li> 17:25 <a href="https://www.youtube.com/watch?v=5MP1avSRRdc">(198) How To Replace a Peugeot 308 Battery (2010 Peugeot 308sw 1.6 hdi) - YouTube</a></li>
 <li> 17:24 <a href="https://www.youtube.com/watch?v=FBG870izcLw">(198) remove battery pug 308 - YouTube</a></li>
 <li> 17:15 <a href="https://www.youtube.com/watch?v=EMiKfhEOT5s">(198) Peugeot 3008 Battery Replacement How To Change DIY - YouTube</a></li>
 <li> 17:15 <a href="https://www.youtube.com/results?search_query=peugeot+308+diesel+2012.+sw+battery+replacement">(198) remove battery pug 308 - YouTube</a></li>
@@ -12410,8 +12510,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 19:19 www.reddit.com</li>
 <li> 19:19 mail.google.com</li>
 <li> 19:19 hs-147132234.s.hubspotemail-eu1.net</li>
-<li> 19:19 www.google.com</li>
-<li> 19:19 hs-147132234.s.hubspotemail-eu1.net</li>
 <li> 19:18 mail.google.com</li>
 <li> 19:18 www.linkedin.com</li>
 <li> 19:12 houseprices.anna.ps</li>
@@ -12476,7 +12574,6 @@ With number of accesses/minutes in parentheses
 <li> 09:10 www.linkedin.com</li>
 <li> 09:09 www.giantitp.com</li>
 <li> 09:06 www.nature.com</li>
-<li> 09:06 idp.nature.com</li>
 <li> 09:00 feedly.com</li>
 <li> 08:59 www.linkedin.com</li>
 <li> 08:59 fast.com</li>
@@ -12555,8 +12652,7 @@ With number of accesses/minutes in parentheses
 <li class='same'> 17:35 webtimetables.royalholloway.ac.uk</li>
 <li class='same'> 17:34 webtimetables.royalholloway.ac.uk</li>
 <li> 17:31 rhul.sharepoint.com</li>
-<li> 17:28 royalholloway.akarisoftware.com</li>
-<li class='same'> 17:27 royalholloway.akarisoftware.com</li>
+<li> 17:27 royalholloway.akarisoftware.com</li>
 <li> 17:27 moodle.royalholloway.ac.uk</li>
 <li> 17:26 chatgpt.com</li>
 <li> 17:26 chat.openai.com</li>
@@ -12592,15 +12688,12 @@ With number of accesses/minutes in parentheses
 
 <ul><li> 15:04 www.google.co.uk</li>
 <li> 15:02 www.google.com</li>
-<li> 15:02 uk.gomotionapp.com</li>
-<li> 15:02 www.marksandspencer.com</li>
 <li> 15:02 mail.google.com</li>
 <li> 15:01 www.marksandspencer.com</li>
 <li> 15:01 mail.google.com</li>
 <li class='same'> 15:00 mail.google.com</li>
 <li> 15:00 www.marksandspencer.com</li>
-<li> 14:59 bridge.ciam.marksandspencer.com</li>
-<li> 14:59 www.marksandspencer.com</li>
+<li class='same'> 14:59 www.marksandspencer.com</li>
 <li> 14:59 duckduckgo.com</li>
 <li> 14:59 mail.google.com</li>
 <li class='same'> 14:58 mail.google.com</li>
@@ -12609,9 +12702,7 @@ With number of accesses/minutes in parentheses
 <li class='same'> 14:57 www.marksandspencer.com</li>
 <li> 14:57 duckduckgo.com</li>
 <li> 14:28 www.marksandspencer.com</li>
-<li> 14:28 bridge.ciam.marksandspencer.com</li>
-<li> 14:27 www.marksandspencer.com</li>
-<li class='same'> 14:26 www.marksandspencer.com</li>
+<li class='same'> 14:27 www.marksandspencer.com</li>
 <li class='same'> 14:25 www.marksandspencer.com</li>
 <li class='same'> 14:24 www.marksandspencer.com</li>
 <li class='same'> 14:23 www.marksandspencer.com</li>
@@ -12631,7 +12722,6 @@ With number of accesses/minutes in parentheses
 <li> 13:41 oauth.virginmedia.com</li>
 <li> 13:41 www.o2.co.uk</li>
 <li> 13:41 oauth.virginmedia.com</li>
-<li> 13:41 mymobile2.o2.co.uk</li>
 <li> 13:41 www.o2.co.uk</li>
 <li> 13:41 mymobile2.o2.co.uk</li>
 <li> 13:41 identity.o2.co.uk</li>
@@ -12673,12 +12763,8 @@ With number of accesses/minutes in parentheses
 <li> 12:20 login.microsoftonline.com</li>
 <li> 12:20 rhul.sharepoint.com</li>
 <li> 12:17 equalitytime.co.uk</li>
-<li> 12:17 www.google.com</li>
-<li> 12:17 equalitytime.co.uk</li>
 <li> 12:17 mail.google.com</li>
 <li class='same'> 12:16 mail.google.com</li>
-<li> 12:16 accounts.google.com</li>
-<li> 12:16 mail.google.com</li>
 <li> 12:16 gmail.com</li>
 <li> 12:16 accounts.google.com</li>
 <li> 12:16 mail.google.com</li>
@@ -12706,8 +12792,7 @@ With number of accesses/minutes in parentheses
 <li> 10:59 <a href="https://xkcd.com/3301">xkcd: Stargazing 5</a></li>
 <li> 10:59 <a href="https://xkcd.com/">xkcd: Stargazing 5</a></li>
 <li> 10:53 fast.com</li>
-<li> 10:53 www.google.co.uk</li>
-<li class='same'> 10:52 www.google.co.uk</li>
+<li> 10:52 www.google.co.uk</li>
 <li> 10:52 duckduckgo.com</li>
 </ul>
 
@@ -123490,28 +123575,4 @@ With number of accesses/minutes in parentheses
 <li> 20:23 docs.google.com</li>
 <li> 20:22 chatgpt.com</li>
 <li> 20:22 chat.openai.com</li>
-<li> 20:21 www.yahoo.com</li>
-<li> 20:20 docs.google.com</li>
-<li> 20:20 www.instagram.com</li>
-<li> 20:20 www.google.com</li>
-<li> 19:54 www.instagram.com</li>
-<li class='same'> 19:53 www.instagram.com</li>
-<li> 19:52 www.eatingwell.com</li>
-<li class='same'> 19:51 www.eatingwell.com</li>
-<li> 19:51 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 16:42 bsky.app</li>
-<li> 16:42 pay.ebay.co.uk</li>
-<li> 16:42 www.ebay.co.uk</li>
-<li> 16:41 mail.google.com</li>
-<li> 16:41 www.reddit.com</li>
-<li> 16:41 www.linkedin.com</li>
-<li class='same'> 16:40 www.linkedin.com</li>
-<li> 16:39 bsky.app</li>
-<li> 16:39 docs.google.com</li>
-<li> 16:38 bsky.app</li>
-<li> 16:36 docs.google.com</li>
 </ul>
