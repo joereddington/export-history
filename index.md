@@ -70,25 +70,25 @@ With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5989)</li>
 <li>mail.google.com (5039)</li>
-<li>duckduckgo.com (4325)</li>
-<li>www.google.com (4056)</li>
+<li>duckduckgo.com (4327)</li>
+<li>www.google.com (4049)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3122)</li>
-<li>chatgpt.com (3085)</li>
-<li>www.linkedin.com (2587)</li>
+<li>docs.google.com (3099)</li>
+<li>chatgpt.com (3086)</li>
+<li>www.linkedin.com (2584)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
-<li>login.microsoftonline.com (1836)</li>
+<li>login.microsoftonline.com (1834)</li>
 <li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1462)</li>
+<li>www.facebook.com (1446)</li>
 <li>chat.openai.com (1404)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1122)</li>
+<li>bsky.app (1115)</li>
 <li>gmail.com (1043)</li>
 <li>web.whatsapp.com (987)</li>
 <li>feedly.com (900)</li>
-<li>tvtropes.org (840)</li>
+<li>tvtropes.org (839)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (739)</li>
@@ -104,11 +104,59 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Friday, 25/12/26</H3>
+
+<br>
+
+<ul><li> 16:18 photos.google.com</li>
+<li> 16:17 docs.google.com</li>
+<li class='same'> 16:16 docs.google.com</li>
+<li> 16:16 photos.google.com</li>
+<li> 16:16 docs.google.com</li>
+<li> 16:11 photos.google.com</li>
+<li class='same'> 16:10 photos.google.com</li>
+<li class='same'> 16:09 photos.google.com</li>
+<li class='same'> 16:08 photos.google.com</li>
+<li class='same'> 16:07 photos.google.com</li>
+<li> 16:07 docs.google.com</li>
+<li class='same'> 16:05 docs.google.com</li>
+<li class='same'> 16:04 docs.google.com</li>
+<li> 16:03 chatgpt.com</li>
+<li class='same'> 16:02 chatgpt.com</li>
+<li> 16:02 chat.openai.com</li>
+</ul>
+
+<br>
+
+<ul><li> 12:44 docs.google.com</li>
+<li class='same'> 12:43 docs.google.com</li>
+<li> 12:43 www.jamieoliver.com</li>
+<li> 12:43 duckduckgo.com</li>
+<li> 12:42 docs.google.com</li>
+<li class='same'> 12:41 docs.google.com</li>
+<li> 12:41 drive.google.com</li>
+<li> 12:15 libbyapp.com</li>
+<li class='same'> 12:14 libbyapp.com</li>
+<li> 12:13 www.goodreads.com</li>
+<li> 12:13 duckduckgo.com</li>
+<li> 12:12 docs.google.com</li>
+</ul>
+
 <H3>Wednesday, 23/12/26</H3>
 
 <br>
 
-<ul><li> 19:27 duckduckgo.com</li>
+<ul></ul>
+
+<br>
+
+<ul><li> 19:52 www.giantitp.com</li>
+<li> 19:52 mail.google.com</li>
+<li> 19:50 www.facebook.com</li>
+<li> 19:43 myaccount.admiral.com</li>
+<li> 19:43 auth.admiral.com</li>
+<li> 19:43 api.auth.admiral.com</li>
+<li> 19:27 duckduckgo.com</li>
 <li class='same'> 19:26 duckduckgo.com</li>
 <li class='same'> 19:25 duckduckgo.com</li>
 <li class='same'> 19:24 duckduckgo.com</li>
@@ -12137,7 +12185,6 @@ With number of accesses/minutes in parentheses
 <li> 17:55 learningonscreen.ac.uk</li>
 <li class='same'> 17:54 learningonscreen.ac.uk</li>
 <li class='same'> 17:53 learningonscreen.ac.uk</li>
-<li class='same'> 17:52 learningonscreen.ac.uk</li>
 <li class='same'> 17:51 learningonscreen.ac.uk</li>
 <li> 17:51 login.learningonscreen.ac.uk</li>
 <li> 17:51 learningonscreen.ac.uk</li>
@@ -12200,7 +12247,6 @@ With number of accesses/minutes in parentheses
 <li> 15:28 research.edgehill.ac.uk</li>
 <li> 15:27 chatgpt.com</li>
 <li> 15:15 rhul.sharepoint.com</li>
-<li> 15:15 login.microsoftonline.com</li>
 <li> 15:15 device.login.microsoftonline.com</li>
 <li> 15:15 rhul.sharepoint.com</li>
 <li> 15:15 intranet.royalholloway.ac.uk</li>
@@ -12238,7 +12284,6 @@ With number of accesses/minutes in parentheses
 
 <ul><li> 12:56 outlook.cloud.microsoft</li>
 <li> 12:56 device.login.microsoftonline.com</li>
-<li> 12:56 login.microsoftonline.com</li>
 <li> 12:56 outlook.office365.com</li>
 <li> 12:56 outlook.cloud.microsoft</li>
 <li> 12:56 mail.rhul.ac.uk</li>
@@ -12293,7 +12338,6 @@ With number of accesses/minutes in parentheses
 <li> 09:21 www.diy.com</li>
 <li class='same'> 09:18 www.diy.com</li>
 <li class='same'> 09:17 www.diy.com</li>
-<li class='same'> 09:16 www.diy.com</li>
 <li class='same'> 09:14 www.diy.com</li>
 <li class='same'> 09:13 www.diy.com</li>
 <li class='same'> 09:09 www.diy.com</li>
@@ -12360,7 +12404,6 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 19:34 www.zoom.com</li>
-<li> 19:34 us06web.zoom.us</li>
 <li> 19:30 mail.google.com</li>
 <li> 19:29 us06web.zoom.us</li>
 <li> 19:29 www.google.com</li>
@@ -12433,7 +12476,6 @@ With number of accesses/minutes in parentheses
 <li> 12:08 moodle.royalholloway.ac.uk</li>
 <li class='same'> 12:06 moodle.royalholloway.ac.uk</li>
 <li> 11:57 <a href="https://www.youtube.com/watch?v=2BQ-QxN5X9A">(87) FYP demo video - YouTube</a></li>
-<li> 11:57 eur03.safelinks.protection.outlook.com</li>
 <li> 11:53 chatgpt.com</li>
 <li class='same'> 11:52 chatgpt.com</li>
 <li> 11:52 chat.openai.com</li>
@@ -123474,105 +123516,4 @@ With number of accesses/minutes in parentheses
 <li> 08:53 www.google.com</li>
 <li> 08:49 tvtropes.org</li>
 <li class='same'> 08:48 tvtropes.org</li>
-<li> 08:44 www.linkedin.com</li>
-<li> 08:41 www.facebook.com</li>
-<li> 08:40 bsky.app</li>
-<li class='same'> 08:39 bsky.app</li>
-<li> 08:36 www.facebook.com</li>
-<li> 08:35 docs.google.com</li>
-<li class='same'> 08:34 docs.google.com</li>
-<li class='same'> 08:33 docs.google.com</li>
-<li class='same'> 08:32 docs.google.com</li>
-<li class='same'> 08:30 docs.google.com</li>
-<li> 08:29 www.google.com</li>
-<li> 08:29 www.tesco.com</li>
-<li class='same'> 08:27 www.tesco.com</li>
-<li class='same'> 08:26 www.tesco.com</li>
-<li class='same'> 08:24 www.tesco.com</li>
-<li> 08:24 www.google.com</li>
-<li> 08:21 docs.google.com</li>
-<li class='same'> 08:20 docs.google.com</li>
-<li class='same'> 08:03 docs.google.com</li>
-<li> 08:03 www.facebook.com</li>
-<li class='same'> 08:02 www.facebook.com</li>
-<li class='same'> 08:01 www.facebook.com</li>
-<li class='same'> 08:00 www.facebook.com</li>
-<li class='same'> 07:58 www.facebook.com</li>
-<li class='same'> 07:57 www.facebook.com</li>
-<li class='same'> 07:56 www.facebook.com</li>
-<li class='same'> 07:54 www.facebook.com</li>
-<li class='same'> 07:53 www.facebook.com</li>
-<li class='same'> 07:52 www.facebook.com</li>
-<li class='same'> 07:47 www.facebook.com</li>
-<li> 07:45 docs.google.com</li>
-<li> 07:43 <a href="https://en.wikipedia.org/wiki/Blood_sugar_level">Blood sugar level - Wikipedia</a></li>
-<li> 07:43 www.google.com</li>
-<li> 07:41 docs.google.com</li>
-<li class='same'> 07:40 docs.google.com</li>
-<li class='same'> 07:39 docs.google.com</li>
-<li class='same'> 07:38 docs.google.com</li>
-<li class='same'> 07:23 docs.google.com</li>
-<li class='same'> 07:18 docs.google.com</li>
-<li> 07:15 www.facebook.com</li>
-<li> 07:14 docs.google.com</li>
-<li class='same'> 07:13 docs.google.com</li>
-<li class='same'> 07:12 docs.google.com</li>
-<li class='same'> 07:11 docs.google.com</li>
-<li> 07:10 www.tesco.com</li>
-<li> 07:10 www.google.com</li>
-<li> 07:10 docs.google.com</li>
-<li class='same'> 07:09 docs.google.com</li>
-<li class='same'> 07:08 docs.google.com</li>
-<li class='same'> 07:07 docs.google.com</li>
-<li class='same'> 07:06 docs.google.com</li>
-<li class='same'> 07:05 docs.google.com</li>
-<li> 07:03 www.tesco.com</li>
-<li> 07:02 www.google.com</li>
-<li> 07:02 docs.google.com</li>
-<li class='same'> 07:01 docs.google.com</li>
-<li class='same'> 07:00 docs.google.com</li>
-<li class='same'> 06:58 docs.google.com</li>
-<li class='same'> 06:57 docs.google.com</li>
-<li> 06:57 www.ocado.com</li>
-<li> 06:57 q.ocado.com</li>
-<li> 06:57 docs.google.com</li>
-<li> 06:56 www.facebook.com</li>
-<li> 06:44 tvtropes.org</li>
-<li> 06:44 www.google.com</li>
-<li> 06:44 www.instagram.com</li>
-<li> 06:41 www.facebook.com</li>
-<li> 06:40 docs.google.com</li>
-<li> 06:37 bsky.app</li>
-<li class='same'> 06:35 bsky.app</li>
-<li class='same'> 06:34 bsky.app</li>
-<li> 06:33 <a href="https://xkcd.com/">xkcd: Stargazing 5</a></li>
-<li> 06:33 www.giantitp.com</li>
-<li> 06:33 www.linkedin.com</li>
-<li class='same'> 06:32 www.linkedin.com</li>
-<li> 06:32 www.facebook.com</li>
-<li> 06:31 bsky.app</li>
-<li> 06:31 mail.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 05:19 docs.google.com</li>
-</ul>
-
-<H3>Sunday, 29/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 20:25 bsky.app</li>
-<li> 20:24 www.ocado.com</li>
-<li> 20:24 q.ocado.com</li>
-<li> 20:24 ad.doubleclick.net</li>
-<li> 20:24 www.google.com</li>
-<li> 20:23 docs.google.com</li>
-<li> 20:22 chatgpt.com</li>
-<li> 20:22 chat.openai.com</li>
 </ul>
