@@ -71,7 +71,7 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5989)</li>
 <li>mail.google.com (5039)</li>
 <li>duckduckgo.com (4327)</li>
-<li>www.google.com (4049)</li>
+<li>www.google.com (4048)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>docs.google.com (3099)</li>
@@ -87,8 +87,8 @@ With number of accesses/minutes in parentheses
 <li>bsky.app (1115)</li>
 <li>gmail.com (1043)</li>
 <li>web.whatsapp.com (987)</li>
-<li>feedly.com (900)</li>
-<li>tvtropes.org (839)</li>
+<li>feedly.com (902)</li>
+<li>tvtropes.org (838)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (739)</li>
@@ -108,7 +108,11 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 16:18 photos.google.com</li>
+<ul><li> 16:47 <a href="https://www.youtube.com/watch?v=UC4ci-t5M60&amp;t=978s">(202) Brother Sewing Machine - Instruction Video - YouTube</a></li>
+<li> 16:32 www.giantitp.com</li>
+<li> 16:32 feedly.com</li>
+<li class='same'> 16:31 feedly.com</li>
+<li> 16:18 photos.google.com</li>
 <li> 16:17 docs.google.com</li>
 <li class='same'> 16:16 docs.google.com</li>
 <li> 16:16 photos.google.com</li>
@@ -1391,7 +1395,7 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 20:35 <a href="https://www.youtube.com/watch?v=UC4ci-t5M60&amp;t=978s">(181) Brother Sewing Machine - Instruction Video - YouTube</a></li>
+<ul><li> 20:35 <a href="https://www.youtube.com/watch?v=UC4ci-t5M60&amp;t=978s">(202) Brother Sewing Machine - Instruction Video - YouTube</a></li>
 <li> 20:35 <a href="https://www.youtube.com/results?search_query=brother+fs40">(181) brother fs40 - YouTube</a></li>
 <li> 20:35 192.168.178.1</li>
 <li class='same'> 20:34 192.168.178.1</li>
@@ -12079,7 +12083,6 @@ With number of accesses/minutes in parentheses
 <li> 09:53 www.google.com</li>
 <li class='same'> 09:52 www.google.com</li>
 <li> 09:51 www.reddit.com</li>
-<li> 09:41 l.facebook.com</li>
 <li> 09:41 climbersgift.com</li>
 <li> 09:39 www.facebook.com</li>
 <li> 09:39 facebook.com</li>
@@ -12102,8 +12105,6 @@ With number of accesses/minutes in parentheses
 <li> 08:26 duckduckgo.com</li>
 <li> 08:26 mail.google.com</li>
 <li> 08:24 docs.google.com</li>
-<li> 08:21 uk.gomotionapp.com</li>
-<li> 08:21 www.google.com</li>
 <li> 08:21 uk.gomotionapp.com</li>
 <li> 08:21 mail.google.com</li>
 <li class='same'> 08:19 mail.google.com</li>
@@ -123515,5 +123516,4 @@ With number of accesses/minutes in parentheses
 <li> 08:53 officeofadamthede.com</li>
 <li> 08:53 www.google.com</li>
 <li> 08:49 tvtropes.org</li>
-<li class='same'> 08:48 tvtropes.org</li>
 </ul>
