@@ -68,15 +68,15 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5989)</li>
-<li>mail.google.com (5039)</li>
+<ol><li>www.reddit.com (5994)</li>
+<li>mail.google.com (5040)</li>
 <li>duckduckgo.com (4327)</li>
-<li>www.google.com (4048)</li>
+<li>www.google.com (4049)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3099)</li>
+<li>docs.google.com (3100)</li>
 <li>chatgpt.com (3086)</li>
-<li>www.linkedin.com (2584)</li>
+<li>www.linkedin.com (2586)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
 <li>login.microsoftonline.com (1834)</li>
 <li>calendar.google.com (1536)</li>
@@ -104,11 +104,65 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Sunday, 27/12/26</H3>
+
+<br>
+
+<ul><li> 23:03 www.reddit.com</li>
+<li> 23:02 photos.google.com</li>
+<li> 23:00 www.reddit.com</li>
+<li class='same'> 22:57 www.reddit.com</li>
+<li> 22:56 photos.google.com</li>
+<li class='same'> 22:55 photos.google.com</li>
+<li class='same'> 22:54 photos.google.com</li>
+<li> 22:52 www.reddit.com</li>
+<li class='same'> 22:51 www.reddit.com</li>
+<li> 22:51 photos.google.com</li>
+<li> 22:50 mail.google.com</li>
+</ul>
+
+<br>
+
+<ul><li> 21:12 photos.google.com</li>
+<li class='same'> 21:11 photos.google.com</li>
+<li class='same'> 21:07 photos.google.com</li>
+<li class='same'> 21:03 photos.google.com</li>
+<li class='same'> 21:01 photos.google.com</li>
+<li class='same'> 21:00 photos.google.com</li>
+<li class='same'> 20:59 photos.google.com</li>
+<li> 20:59 accounts.google.com</li>
+<li> 20:59 photos.google.com</li>
+<li class='same'> 20:58 photos.google.com</li>
+<li class='same'> 20:57 photos.google.com</li>
+<li class='same'> 20:52 photos.google.com</li>
+<li> 20:51 www.starbucks.co.uk</li>
+<li> 20:51 www.google.com</li>
+<li> 20:51 photos.google.com</li>
+<li class='same'> 20:49 photos.google.com</li>
+<li class='same'> 20:47 photos.google.com</li>
+<li class='same'> 20:43 photos.google.com</li>
+<li class='same'> 20:38 photos.google.com</li>
+<li class='same'> 20:26 photos.google.com</li>
+<li class='same'> 20:25 photos.google.com</li>
+<li> 20:25 www.linkedin.com</li>
+<li> 20:25 www.google.com</li>
+</ul>
+
+<br>
+
+<ul><li> 12:46 www.linkedin.com</li>
+<li> 12:45 docs.google.com</li>
+</ul>
+
 <H3>Friday, 25/12/26</H3>
 
 <br>
 
-<ul><li> 16:47 <a href="https://www.youtube.com/watch?v=UC4ci-t5M60&amp;t=978s">(202) Brother Sewing Machine - Instruction Video - YouTube</a></li>
+<ul></ul>
+
+<br>
+
+<ul><li> 16:47 <a href="https://www.youtube.com/watch?v=UC4ci-t5M60&amp;t=978s">(205) Brother Sewing Machine - Instruction Video - YouTube</a></li>
 <li> 16:32 www.giantitp.com</li>
 <li> 16:32 feedly.com</li>
 <li class='same'> 16:31 feedly.com</li>
@@ -1395,7 +1449,7 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 20:35 <a href="https://www.youtube.com/watch?v=UC4ci-t5M60&amp;t=978s">(202) Brother Sewing Machine - Instruction Video - YouTube</a></li>
+<ul><li> 20:35 <a href="https://www.youtube.com/watch?v=UC4ci-t5M60&amp;t=978s">(205) Brother Sewing Machine - Instruction Video - YouTube</a></li>
 <li> 20:35 <a href="https://www.youtube.com/results?search_query=brother+fs40">(181) brother fs40 - YouTube</a></li>
 <li> 20:35 192.168.178.1</li>
 <li class='same'> 20:34 192.168.178.1</li>
@@ -11989,11 +12043,9 @@ With number of accesses/minutes in parentheses
 <li> 16:08 www.reddit.com</li>
 <li class='same'> 16:07 www.reddit.com</li>
 <li> 16:05 pscopenmeetresults.co.uk</li>
-<li> 16:04 www.google.com</li>
-<li> 16:04 pscopenmeetresults.co.uk</li>
+<li class='same'> 16:04 pscopenmeetresults.co.uk</li>
 <li> 16:04 mail.google.com</li>
 <li> 16:04 www.google.com</li>
-<li> 16:04 uk.gomotionapp.com</li>
 <li> 16:04 mail.google.com</li>
 <li class='same'> 16:03 mail.google.com</li>
 <li> 16:00 www.reddit.com</li>
@@ -12067,8 +12119,7 @@ With number of accesses/minutes in parentheses
 
 <ul><li> 12:51 localhost:8000</li>
 <li> 12:39 <a href="https://www.bbc.co.uk/news">Home - BBC News</a></li>
-<li> 12:39 <a href="https://www.bbc.co.uk/sounds/play/m00316yg?at_mid=ccAc2K8tLT&amp;at_campaign=Im_Not_A_Monster_Where_Is_Austin_Tice&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=sounds&amp;at_brand=p08yblkf&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=Im_Not_A_Monster_Where_Is_Austin_Tice&amp;at_bbc_team=BBC&amp;at_creation=News">Home - BBC News</a></li>
-<li> 12:38 <a href="https://www.bbc.co.uk/news">Home - BBC News</a></li>
+<li class='same'> 12:38 <a href="https://www.bbc.co.uk/news">Home - BBC News</a></li>
 <li> 12:31 127.0.0.1:8000</li>
 <li class='same'> 12:08 127.0.0.1:8000</li>
 <li> 11:39 www.google.com</li>
