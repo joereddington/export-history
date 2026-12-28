@@ -69,12 +69,12 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5994)</li>
-<li>mail.google.com (5040)</li>
-<li>duckduckgo.com (4327)</li>
-<li>www.google.com (4049)</li>
+<li>mail.google.com (5042)</li>
+<li>duckduckgo.com (4330)</li>
+<li>www.google.com (4047)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3100)</li>
+<li>docs.google.com (3099)</li>
 <li>chatgpt.com (3086)</li>
 <li>www.linkedin.com (2586)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
@@ -85,10 +85,10 @@ With number of accesses/minutes in parentheses
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1115)</li>
-<li>gmail.com (1043)</li>
+<li>gmail.com (1044)</li>
 <li>web.whatsapp.com (987)</li>
 <li>feedly.com (902)</li>
-<li>tvtropes.org (838)</li>
+<li>tvtropes.org (837)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (739)</li>
@@ -104,7 +104,46 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Monday, 28/12/26</H3>
+
+<br>
+
+<ul><li> 09:38 www.bricklink.com</li>
+<li> 09:36 v2.bricklink.com</li>
+<li class='same'> 09:35 v2.bricklink.com</li>
+<li> 09:35 www.bricklink.com</li>
+<li> 09:35 v2.bricklink.com</li>
+<li> 09:35 www.bricklink.com</li>
+<li> 09:35 v2.bricklink.com</li>
+<li> 09:35 identity.lego.com</li>
+<li> 09:35 www.bricklink.com</li>
+<li> 09:34 v2.bricklink.com</li>
+<li> 09:34 www.bricklink.com</li>
+<li class='same'> 09:33 www.bricklink.com</li>
+<li> 09:33 duckduckgo.com</li>
+<li> 09:33 v2.bricklink.com</li>
+<li> 09:33 identity.lego.com</li>
+<li> 09:33 auth.preview.v2.bricklink.com</li>
+<li> 09:33 v2.bricklink.com</li>
+<li> 09:33 identity.lego.com</li>
+<li> 09:33 auth.preview.v2.bricklink.com</li>
+<li> 09:33 identity.lego.com</li>
+<li> 09:33 mail.google.com</li>
+<li class='same'> 09:32 mail.google.com</li>
+<li> 09:32 gmail.com</li>
+<li> 09:32 identity.lego.com</li>
+<li> 09:32 v2.bricklink.com</li>
+<li> 09:32 identity.lego.com</li>
+<li> 09:32 www.bricklink.com</li>
+<li> 09:32 duckduckgo.com</li>
+<li class='same'> 09:31 duckduckgo.com</li>
+</ul>
+
 <H3>Sunday, 27/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -123562,9 +123601,4 @@ With number of accesses/minutes in parentheses
 <li> 08:58 www.vidrate.com</li>
 <li> 08:58 www.google.com</li>
 <li> 08:57 www.tesco.com</li>
-<li> 08:57 docs.google.com</li>
-<li> 08:53 www.google.com</li>
-<li> 08:53 officeofadamthede.com</li>
-<li> 08:53 www.google.com</li>
-<li> 08:49 tvtropes.org</li>
 </ul>
