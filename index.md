@@ -71,11 +71,11 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5987)</li>
 <li>mail.google.com (5042)</li>
 <li>duckduckgo.com (4330)</li>
-<li>www.google.com (4025)</li>
+<li>www.google.com (4023)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>chatgpt.com (3088)</li>
-<li>docs.google.com (3035)</li>
+<li>docs.google.com (3032)</li>
 <li>www.linkedin.com (2584)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1833)</li>
@@ -123428,12 +123428,4 @@ With number of accesses/minutes in parentheses
 <li> 09:30 www.google.com</li>
 <li> 09:29 docs.google.com</li>
 <li> 09:29 www.tesco.com</li>
-<li> 09:28 docs.google.com</li>
-<li class='same'> 09:27 docs.google.com</li>
-<li class='same'> 09:26 docs.google.com</li>
-<li> 09:26 www.google.com</li>
-<li> 09:26 www.tesco.com</li>
-<li class='same'> 09:25 www.tesco.com</li>
-<li> 09:25 www.google.com</li>
-<li> 09:24 www.tesco.com</li>
 </ul>
