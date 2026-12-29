@@ -78,7 +78,7 @@ With number of accesses/minutes in parentheses
 <li>docs.google.com (3084)</li>
 <li>www.linkedin.com (2586)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
-<li>login.microsoftonline.com (1831)</li>
+<li>login.microsoftonline.com (1833)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1446)</li>
 <li>chat.openai.com (1405)</li>
@@ -105,6 +105,26 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Tuesday, 29/12/26</H3>
+
+<br>
+
+<ul><li> 14:28 learningonscreen.ac.uk</li>
+<li class='same'> 14:27 learningonscreen.ac.uk</li>
+<li> 14:27 login.learningonscreen.ac.uk</li>
+<li> 14:27 auth.learningonscreen.ac.uk</li>
+<li> 14:27 connect.openathens.net</li>
+<li> 14:27 login.openathens.net</li>
+<li> 14:27 login.microsoftonline.com</li>
+<li> 14:27 device.login.microsoftonline.com</li>
+<li> 14:27 login.openathens.net</li>
+<li> 14:27 login.microsoftonline.com</li>
+<li> 14:27 connect.openathens.net</li>
+<li> 14:27 auth.learningonscreen.ac.uk</li>
+<li> 14:27 login.learningonscreen.ac.uk</li>
+<li> 14:27 auth.learningonscreen.ac.uk</li>
+<li> 14:27 learningonscreen.ac.uk</li>
+<li> 14:27 auth.learningonscreen.ac.uk</li>
+</ul>
 
 <br>
 
