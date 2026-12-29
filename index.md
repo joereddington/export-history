@@ -68,27 +68,27 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5993)</li>
+<ol><li>www.reddit.com (5989)</li>
 <li>mail.google.com (5042)</li>
 <li>duckduckgo.com (4330)</li>
-<li>www.google.com (4043)</li>
+<li>www.google.com (4026)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>chatgpt.com (3089)</li>
-<li>docs.google.com (3077)</li>
-<li>www.linkedin.com (2586)</li>
+<li>chatgpt.com (3088)</li>
+<li>docs.google.com (3041)</li>
+<li>www.linkedin.com (2584)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1833)</li>
-<li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1444)</li>
-<li>chat.openai.com (1406)</li>
+<li>calendar.google.com (1534)</li>
+<li>www.facebook.com (1437)</li>
+<li>chat.openai.com (1405)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1112)</li>
+<li>bsky.app (1103)</li>
 <li>gmail.com (1044)</li>
-<li>web.whatsapp.com (986)</li>
+<li>web.whatsapp.com (984)</li>
 <li>feedly.com (902)</li>
-<li>tvtropes.org (837)</li>
+<li>tvtropes.org (836)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (739)</li>
@@ -123448,147 +123448,4 @@ With number of accesses/minutes in parentheses
 <li> 09:12 www.google.com</li>
 <li> 09:11 bsky.app</li>
 <li> 09:10 mainemapleproducers.com</li>
-<li> 09:10 www.google.com</li>
-<li> 09:10 docs.google.com</li>
-<li> 09:01 bsky.app</li>
-<li> 09:00 docs.google.com</li>
-<li> 09:00 chatgpt.com</li>
-<li> 09:00 chat.openai.com</li>
-<li> 09:00 www.theppk.com</li>
-<li> 09:00 www.google.com</li>
-<li> 08:59 docs.google.com</li>
-<li> 08:58 www.facebook.com</li>
-<li class='same'> 08:57 www.facebook.com</li>
-<li class='same'> 08:56 www.facebook.com</li>
-</ul>
-
-<br>
-
-<ul><li> 06:56 calendar.google.com</li>
-</ul>
-
-<H3>Monday, 30/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 21:42 www.linkedin.com</li>
-<li> 21:41 www.acdwyer.co.uk</li>
-<li> 21:41 www.linkedin.com</li>
-<li> 21:40 www.reddit.com</li>
-<li> 21:38 www.facebook.com</li>
-<li> 21:38 bsky.app</li>
-<li class='same'> 21:37 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li> 20:09 onedaytests.com</li>
-<li> 20:08 www.google.com</li>
-<li> 20:07 www.reddit.com</li>
-<li class='same'> 20:06 www.reddit.com</li>
-<li class='same'> 20:05 www.reddit.com</li>
-<li> 20:02 bsky.app</li>
-<li class='same'> 19:59 bsky.app</li>
-<li class='same'> 19:57 bsky.app</li>
-<li> 19:52 docs.google.com</li>
-<li class='same'> 19:51 docs.google.com</li>
-<li class='same'> 19:50 docs.google.com</li>
-<li> 19:50 www.sainsburys.co.uk</li>
-<li> 19:50 ad.doubleclick.net</li>
-<li> 19:50 www.google.com</li>
-<li> 19:50 docs.google.com</li>
-<li class='same'> 19:49 docs.google.com</li>
-<li> 19:48 www.nutritionix.com</li>
-<li> 19:48 www.google.com</li>
-<li> 19:48 docs.google.com</li>
-<li class='same'> 19:47 docs.google.com</li>
-<li> 19:46 www.tesco.com</li>
-<li> 19:46 docs.google.com</li>
-<li> 19:46 www.tesco.com</li>
-<li> 19:46 www.google.com</li>
-<li> 19:45 www.facebook.com</li>
-<li> 19:45 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li> 18:57 bookings.freshcarvaleting.com</li>
-<li class='same'> 18:56 bookings.freshcarvaleting.com</li>
-<li class='same'> 18:54 bookings.freshcarvaleting.com</li>
-<li class='same'> 18:53 bookings.freshcarvaleting.com</li>
-<li> 18:52 www.freshcar.co.uk</li>
-<li class='same'> 18:50 www.freshcar.co.uk</li>
-<li> 18:50 www.google.com</li>
-<li class='same'> 18:49 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 17:55 www.google.com</li>
-<li> 17:55 tvtropes.org</li>
-</ul>
-
-<br>
-
-<ul><li> 16:46 docs.google.com</li>
-<li class='same'> 16:44 docs.google.com</li>
-<li class='same'> 16:43 docs.google.com</li>
-<li class='same'> 16:42 docs.google.com</li>
-<li class='same'> 16:41 docs.google.com</li>
-<li class='same'> 16:40 docs.google.com</li>
-<li class='same'> 16:39 docs.google.com</li>
-<li class='same'> 16:38 docs.google.com</li>
-<li class='same'> 16:37 docs.google.com</li>
-<li> 16:37 www.google.com</li>
-<li> 16:35 docs.google.com</li>
-<li> 16:35 www.google.com</li>
-<li> 16:33 web.whatsapp.com</li>
-<li> 16:29 www.facebook.com</li>
-<li> 16:29 docs.google.com</li>
-<li class='same'> 16:28 docs.google.com</li>
-<li class='same'> 16:27 docs.google.com</li>
-<li class='same'> 16:24 docs.google.com</li>
-<li> 16:24 <a href="https://en.wikipedia.org/wiki/Dopamine">Dopamine - Wikipedia</a></li>
-<li> 16:24 www.google.com</li>
-<li> 16:23 papers.ssrn.com</li>
-<li> 16:23 bsky.app</li>
-<li> 16:21 calendar.google.com</li>
-<li> 16:20 www.facebook.com</li>
-<li> 16:19 docs.google.com</li>
-<li class='same'> 16:17 docs.google.com</li>
-<li class='same'> 16:16 docs.google.com</li>
-<li class='same'> 16:14 docs.google.com</li>
-<li> 16:14 ad.doubleclick.net</li>
-<li> 16:14 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 15:33 web.whatsapp.com</li>
-<li> 15:32 bsky.app</li>
-<li> 15:31 docs.google.com</li>
-<li> 15:30 www.nutritionix.com</li>
-</ul>
-
-<br>
-
-<ul><li> 12:35 docs.google.com</li>
-<li class='same'> 12:34 docs.google.com</li>
-<li class='same'> 12:33 docs.google.com</li>
-<li> 12:32 www.google.com</li>
-<li> 12:32 www.nutritionix.com</li>
-<li> 12:32 www.google.com</li>
-<li> 12:32 www.tesco.com</li>
-<li> 12:32 docs.google.com</li>
-<li> 12:31 www.tesco.com</li>
-<li> 12:30 www.google.com</li>
-<li> 12:27 docs.google.com</li>
-<li> 12:27 www.tesco.com</li>
-<li class='same'> 12:26 www.tesco.com</li>
-<li> 12:26 www.google.com</li>
-<li> 12:26 docs.google.com</li>
 </ul>
