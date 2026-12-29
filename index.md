@@ -75,9 +75,9 @@ With number of accesses/minutes in parentheses
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>chatgpt.com (3088)</li>
-<li>docs.google.com (3085)</li>
+<li>docs.google.com (3084)</li>
 <li>www.linkedin.com (2586)</li>
-<li>moodle.royalholloway.ac.uk (2188)</li>
+<li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1831)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1446)</li>
@@ -108,7 +108,8 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:40 www.goodreads.com</li>
+<ul><li> 10:01 docs.google.com</li>
+<li> 09:40 www.goodreads.com</li>
 <li class='same'> 09:39 www.goodreads.com</li>
 <li> 09:38 libbyapp.com</li>
 <li> 09:38 www.goodreads.com</li>
@@ -11648,7 +11649,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 16:19 rhul.hosted.panopto.com</li>
 <li class='same'> 16:18 rhul.hosted.panopto.com</li>
 <li class='same'> 16:17 rhul.hosted.panopto.com</li>
-<li> 16:17 moodle.royalholloway.ac.uk</li>
 <li> 16:17 login.microsoftonline.com</li>
 <li> 16:17 device.login.microsoftonline.com</li>
 <li> 16:17 rhul.hosted.panopto.com</li>
@@ -123588,6 +123588,4 @@ With number of accesses/minutes in parentheses
 <li> 09:46 bsky.app</li>
 <li> 09:43 docs.google.com</li>
 <li> 09:43 drive.google.com</li>
-<li> 09:41 docs.google.com</li>
-<li class='same'> 09:40 docs.google.com</li>
 </ul>
