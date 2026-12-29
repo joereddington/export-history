@@ -68,25 +68,25 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5994)</li>
+<ol><li>www.reddit.com (5993)</li>
 <li>mail.google.com (5042)</li>
 <li>duckduckgo.com (4330)</li>
-<li>www.google.com (4044)</li>
+<li>www.google.com (4043)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>chatgpt.com (3088)</li>
-<li>docs.google.com (3084)</li>
+<li>chatgpt.com (3089)</li>
+<li>docs.google.com (3077)</li>
 <li>www.linkedin.com (2586)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1833)</li>
 <li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1446)</li>
-<li>chat.openai.com (1405)</li>
+<li>www.facebook.com (1444)</li>
+<li>chat.openai.com (1406)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1115)</li>
+<li>bsky.app (1112)</li>
 <li>gmail.com (1044)</li>
-<li>web.whatsapp.com (987)</li>
+<li>web.whatsapp.com (986)</li>
 <li>feedly.com (902)</li>
 <li>tvtropes.org (837)</li>
 <li>mail.rhul.ac.uk (800)</li>
@@ -108,7 +108,16 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 14:28 learningonscreen.ac.uk</li>
+<ul><li> 14:55 www.instagram.com</li>
+<li class='same'> 14:54 www.instagram.com</li>
+<li class='same'> 14:53 www.instagram.com</li>
+<li class='same'> 14:52 www.instagram.com</li>
+<li class='same'> 14:51 www.instagram.com</li>
+<li class='same'> 14:50 www.instagram.com</li>
+<li> 14:50 chatgpt.com</li>
+<li> 14:50 chat.openai.com</li>
+<li> 14:50 www.instagram.com</li>
+<li> 14:28 learningonscreen.ac.uk</li>
 <li class='same'> 14:27 learningonscreen.ac.uk</li>
 <li> 14:27 login.learningonscreen.ac.uk</li>
 <li> 14:27 auth.learningonscreen.ac.uk</li>
@@ -11619,8 +11628,7 @@ With number of accesses/minutes in parentheses
 <li> 18:47 mail.google.com</li>
 <li class='same'> 18:46 mail.google.com</li>
 <li class='same'> 18:45 mail.google.com</li>
-<li> 18:45 accounts.google.com</li>
-<li class='same'> 18:44 accounts.google.com</li>
+<li> 18:44 accounts.google.com</li>
 <li> 18:44 workspace.google.com</li>
 <li> 18:44 mail.google.com</li>
 <li> 18:44 gmail.com</li>
@@ -123583,29 +123591,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 12:26 www.tesco.com</li>
 <li> 12:26 www.google.com</li>
 <li> 12:26 docs.google.com</li>
-<li class='same'> 12:25 docs.google.com</li>
-<li class='same'> 12:23 docs.google.com</li>
-<li> 12:22 groceries.aldi.co.uk</li>
-<li> 12:22 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 11:41 web.whatsapp.com</li>
-<li> 11:40 www.facebook.com</li>
-<li class='same'> 11:37 www.facebook.com</li>
-<li> 11:16 bsky.app</li>
-<li class='same'> 11:15 bsky.app</li>
-<li> 11:15 docs.google.com</li>
-<li class='same'> 11:14 docs.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 09:49 www.reddit.com</li>
-<li> 09:48 docs.google.com</li>
-<li class='same'> 09:47 docs.google.com</li>
-<li> 09:46 bsky.app</li>
-<li> 09:43 docs.google.com</li>
-<li> 09:43 drive.google.com</li>
 </ul>
