@@ -71,20 +71,20 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5989)</li>
 <li>mail.google.com (5042)</li>
 <li>duckduckgo.com (4330)</li>
-<li>www.google.com (4026)</li>
+<li>www.google.com (4025)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>chatgpt.com (3088)</li>
-<li>docs.google.com (3041)</li>
+<li>docs.google.com (3038)</li>
 <li>www.linkedin.com (2584)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1833)</li>
 <li>calendar.google.com (1534)</li>
-<li>www.facebook.com (1437)</li>
+<li>www.facebook.com (1435)</li>
 <li>chat.openai.com (1405)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1103)</li>
+<li>bsky.app (1102)</li>
 <li>gmail.com (1044)</li>
 <li>web.whatsapp.com (984)</li>
 <li>feedly.com (902)</li>
@@ -123437,15 +123437,4 @@ With number of accesses/minutes in parentheses
 <li> 09:20 www.reddit.com</li>
 <li class='same'> 09:19 www.reddit.com</li>
 <li> 09:18 www.facebook.com</li>
-<li class='same'> 09:17 www.facebook.com</li>
-<li class='same'> 09:16 www.facebook.com</li>
-<li> 09:16 www.giantitp.com</li>
-<li> 09:15 docs.google.com</li>
-<li class='same'> 09:14 docs.google.com</li>
-<li> 09:14 www.tesco.com</li>
-<li> 09:13 docs.google.com</li>
-<li> 09:12 www.tesco.com</li>
-<li> 09:12 www.google.com</li>
-<li> 09:11 bsky.app</li>
-<li> 09:10 mainemapleproducers.com</li>
 </ul>
