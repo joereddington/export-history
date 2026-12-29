@@ -71,17 +71,17 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5994)</li>
 <li>mail.google.com (5042)</li>
 <li>duckduckgo.com (4330)</li>
-<li>www.google.com (4047)</li>
+<li>www.google.com (4044)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>docs.google.com (3099)</li>
-<li>chatgpt.com (3086)</li>
+<li>chatgpt.com (3088)</li>
+<li>docs.google.com (3085)</li>
 <li>www.linkedin.com (2586)</li>
 <li>moodle.royalholloway.ac.uk (2188)</li>
-<li>login.microsoftonline.com (1834)</li>
+<li>login.microsoftonline.com (1831)</li>
 <li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1446)</li>
-<li>chat.openai.com (1404)</li>
+<li>chat.openai.com (1405)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1115)</li>
@@ -104,7 +104,26 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Tuesday, 29/12/26</H3>
+
+<br>
+
+<ul><li> 09:40 www.goodreads.com</li>
+<li class='same'> 09:39 www.goodreads.com</li>
+<li> 09:38 libbyapp.com</li>
+<li> 09:38 www.goodreads.com</li>
+<li class='same'> 09:37 www.goodreads.com</li>
+<li> 09:37 chatgpt.com</li>
+<li class='same'> 09:36 chatgpt.com</li>
+<li> 09:36 chat.openai.com</li>
+<li> 09:36 www.goodreads.com</li>
+</ul>
+
 <H3>Monday, 28/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -11639,7 +11658,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 16:14 rhul.sharepoint.com</li>
 <li> 16:13 chatgpt.com</li>
 <li> 16:13 chat.openai.com</li>
-<li> 16:12 login.microsoftonline.com</li>
 <li> 16:12 device.login.microsoftonline.com</li>
 <li> 16:12 rhul.sharepoint.com</li>
 <li> 16:09 dashboards.rhul.ac.uk</li>
@@ -11662,7 +11680,6 @@ With number of accesses/minutes in parentheses
 <li> 14:06 chat.openai.com</li>
 <li> 14:06 duckduckgo.com</li>
 <li> 14:06 learningonscreen.ac.uk</li>
-<li class='same'> 14:05 learningonscreen.ac.uk</li>
 <li> 14:05 login.learningonscreen.ac.uk</li>
 <li> 14:05 learningonscreen.ac.uk</li>
 <li> 14:05 connect.openathens.net</li>
@@ -11678,8 +11695,7 @@ With number of accesses/minutes in parentheses
 <li> 14:01 facebook.com</li>
 <li> 13:59 www.linkedin.com</li>
 <li class='same'> 13:33 www.linkedin.com</li>
-<li> 13:33 lnkd.in</li>
-<li> 13:26 www.linkedin.com</li>
+<li class='same'> 13:26 www.linkedin.com</li>
 <li> 13:16 knowyourmeme.com</li>
 <li> 12:57 chatgpt.com</li>
 <li> 12:56 www.linkedin.com</li>
@@ -11714,7 +11730,6 @@ With number of accesses/minutes in parentheses
 <li> 10:34 calendar.google.com</li>
 <li class='same'> 10:30 calendar.google.com</li>
 <li> 10:29 rhul-my.sharepoint.com</li>
-<li> 10:29 login.microsoftonline.com</li>
 <li> 10:29 device.login.microsoftonline.com</li>
 <li> 10:29 rhul-my.sharepoint.com</li>
 <li> 10:27 webtimetables.royalholloway.ac.uk</li>
@@ -11730,7 +11745,6 @@ With number of accesses/minutes in parentheses
 <li> 10:16 device.login.microsoftonline.com</li>
 <li> 10:16 rhul-my.sharepoint.com</li>
 <li> 10:16 outlook.office365.com</li>
-<li> 10:16 login.microsoftonline.com</li>
 <li> 10:16 device.login.microsoftonline.com</li>
 <li> 10:16 outlook.office365.com</li>
 <li> 10:16 mail.rhul.ac.uk</li>
@@ -11801,7 +11815,6 @@ With number of accesses/minutes in parentheses
 <li> 14:29 www.linkedin.com</li>
 <li> 14:18 www.top10vpn.com</li>
 <li> 14:18 cmdns.dns-oarc.net</li>
-<li> 14:18 cmdns.dev.dns-oarc.net</li>
 <li> 14:18 duckduckgo.com</li>
 <li> 13:57 intranet.royalholloway.ac.uk</li>
 <li> 13:55 casper.cs.rhul.ac.uk</li>
@@ -11860,7 +11873,6 @@ With number of accesses/minutes in parentheses
 <li> 09:15 dashboards.rhul.ac.uk</li>
 <li> 09:15 fyp.cs.rhul.ac.uk</li>
 <li> 09:01 rallly.co</li>
-<li> 09:01 eur03.safelinks.protection.outlook.com</li>
 <li> 09:01 app.rallly.co</li>
 <li> 09:01 calendar.google.com</li>
 <li> 08:59 webtimetables.royalholloway.ac.uk</li>
@@ -11875,7 +11887,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 08:34 www.facebook.com</li>
 <li> 08:34 facebook.com</li>
 <li> 08:34 calendar.google.com</li>
-<li> 08:32 intranet.royalholloway.ac.uk</li>
 <li> 08:30 chatgpt.com</li>
 <li> 08:30 chat.openai.com</li>
 <li> 08:30 www.royalholloway.ac.uk</li>
@@ -11934,7 +11945,6 @@ With number of accesses/minutes in parentheses
 <li> 21:08 webtimetables.royalholloway.ac.uk</li>
 <li> 21:07 casper.cs.rhul.ac.uk</li>
 <li class='same'> 21:05 casper.cs.rhul.ac.uk</li>
-<li> 21:04 uk.gomotionapp.com</li>
 <li> 21:03 192.168.178.1</li>
 <li> 21:03 chatgpt.com</li>
 </ul>
@@ -12038,8 +12048,7 @@ With number of accesses/minutes in parentheses
 <li class='same'> 18:12 reductress.com</li>
 <li class='same'> 18:11 reductress.com</li>
 <li> 18:10 vimeo.com</li>
-<li> 18:10 pscopenmeetresults.co.uk</li>
-<li class='same'> 18:09 pscopenmeetresults.co.uk</li>
+<li> 18:09 pscopenmeetresults.co.uk</li>
 </ul>
 
 <br>
@@ -12058,8 +12067,6 @@ With number of accesses/minutes in parentheses
 <li> 16:57 chat.openai.com</li>
 <li> 16:57 192.168.178.1</li>
 <li> 16:52 www.natesilver.net</li>
-<li> 16:51 www.google.com</li>
-<li> 16:51 accounts.google.com</li>
 <li> 16:51 www.google.com</li>
 <li> 16:45 www.diy.com</li>
 <li class='same'> 16:30 www.diy.com</li>
@@ -123583,22 +123590,4 @@ With number of accesses/minutes in parentheses
 <li> 09:43 drive.google.com</li>
 <li> 09:41 docs.google.com</li>
 <li class='same'> 09:40 docs.google.com</li>
-<li class='same'> 09:39 docs.google.com</li>
-<li class='same'> 09:38 docs.google.com</li>
-<li class='same'> 09:37 docs.google.com</li>
-<li class='same'> 09:36 docs.google.com</li>
-<li class='same'> 09:34 docs.google.com</li>
-<li> 09:29 www.google.com</li>
-<li> 09:19 docs.google.com</li>
-<li class='same'> 09:12 docs.google.com</li>
-<li class='same'> 09:09 docs.google.com</li>
-<li class='same'> 09:08 docs.google.com</li>
-<li class='same'> 09:07 docs.google.com</li>
-<li class='same'> 09:06 docs.google.com</li>
-<li class='same'> 09:05 docs.google.com</li>
-<li class='same'> 09:00 docs.google.com</li>
-<li class='same'> 08:59 docs.google.com</li>
-<li> 08:58 www.vidrate.com</li>
-<li> 08:58 www.google.com</li>
-<li> 08:57 www.tesco.com</li>
 </ul>
