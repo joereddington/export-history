@@ -68,18 +68,18 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5987)</li>
-<li>mail.google.com (5057)</li>
+<ol><li>www.reddit.com (5986)</li>
+<li>mail.google.com (5058)</li>
 <li>duckduckgo.com (4336)</li>
-<li>www.google.com (4018)</li>
+<li>www.google.com (4016)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>chatgpt.com (3091)</li>
+<li>chatgpt.com (3092)</li>
 <li>docs.google.com (3027)</li>
-<li>www.linkedin.com (2584)</li>
+<li>www.linkedin.com (2586)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1829)</li>
-<li>calendar.google.com (1535)</li>
+<li>calendar.google.com (1536)</li>
 <li>www.facebook.com (1429)</li>
 <li>chat.openai.com (1407)</li>
 <li>www.amazon.co.uk (1319)</li>
@@ -108,7 +108,16 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:59 mail.google.com</li>
+<ul><li> 11:08 www.linkedin.com</li>
+<li class='same'> 11:07 www.linkedin.com</li>
+<li> 11:07 <a href="https://joereddington.com/todo.txt/">Joe’s Todo List</a></li>
+<li> 11:06 mail.google.com</li>
+<li> 11:02 calendar.google.com</li>
+<li> 11:02 www.disneylandparis.com</li>
+<li> 11:02 waitingroom.disneylandparis.com</li>
+<li> 11:02 chatgpt.com</li>
+<li> 11:00 <a href="https://joereddington.com/todo.txt/">Joe’s Todo List</a></li>
+<li> 10:59 mail.google.com</li>
 <li> 10:55 <a href="https://en.wikipedia.org/wiki/Shannen_Doherty">Shannen Doherty - Wikipedia</a></li>
 <li> 10:55 mail.google.com</li>
 <li> 10:53 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
@@ -123442,11 +123451,4 @@ With number of accesses/minutes in parentheses
 <ul><li> 18:50 tvtropes.org</li>
 <li class='same'> 18:49 tvtropes.org</li>
 <li class='same'> 18:47 tvtropes.org</li>
-<li> 18:47 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 14:23 www.reddit.com</li>
-<li> 14:21 www.google.com</li>
 </ul>
