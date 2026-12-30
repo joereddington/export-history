@@ -69,24 +69,24 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5987)</li>
-<li>mail.google.com (5042)</li>
-<li>duckduckgo.com (4330)</li>
-<li>www.google.com (4023)</li>
+<li>mail.google.com (5049)</li>
+<li>duckduckgo.com (4333)</li>
+<li>www.google.com (4020)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>chatgpt.com (3090)</li>
-<li>docs.google.com (3032)</li>
-<li>www.linkedin.com (2584)</li>
+<li>chatgpt.com (3091)</li>
+<li>docs.google.com (3031)</li>
+<li>www.linkedin.com (2587)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
-<li>login.microsoftonline.com (1833)</li>
-<li>calendar.google.com (1534)</li>
-<li>www.facebook.com (1434)</li>
-<li>chat.openai.com (1406)</li>
+<li>login.microsoftonline.com (1831)</li>
+<li>calendar.google.com (1535)</li>
+<li>www.facebook.com (1433)</li>
+<li>chat.openai.com (1407)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1101)</li>
-<li>gmail.com (1044)</li>
-<li>web.whatsapp.com (984)</li>
+<li>bsky.app (1100)</li>
+<li>gmail.com (1046)</li>
+<li>web.whatsapp.com (983)</li>
 <li>feedly.com (902)</li>
 <li>tvtropes.org (836)</li>
 <li>mail.rhul.ac.uk (800)</li>
@@ -108,7 +108,44 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 09:57 chatgpt.com</li>
+<ul><li> 10:29 ads.google.com</li>
+<li> 10:29 accounts.google.com</li>
+<li> 10:29 search.google.com</li>
+<li> 10:29 mail.google.com</li>
+<li class='same'> 10:28 mail.google.com</li>
+<li> 10:28 calendar.google.com</li>
+<li> 10:28 mail.google.com</li>
+<li class='same'> 10:27 mail.google.com</li>
+<li class='same'> 10:26 mail.google.com</li>
+<li> 10:26 mail-unsubscribe-cn.ismartlife.me</li>
+<li> 10:26 1254153901-hk.callback.missionses.com</li>
+<li> 10:25 mail.google.com</li>
+<li> 10:25 gmail.com</li>
+<li> 10:25 www.linkedin.com</li>
+<li class='same'> 10:24 www.linkedin.com</li>
+<li class='same'> 10:23 www.linkedin.com</li>
+<li> 10:19 docs.google.com</li>
+<li> 10:19 duckduckgo.com</li>
+<li> 10:17 chatgpt.com</li>
+<li> 10:17 chat.openai.com</li>
+<li> 10:14 www.instagram.com</li>
+<li class='same'> 10:13 www.instagram.com</li>
+<li class='same'> 10:12 www.instagram.com</li>
+<li> 10:10 mail.google.com</li>
+<li> 10:10 gmail.com</li>
+<li> 10:10 v2.bricklink.com</li>
+<li> 10:10 identity.lego.com</li>
+<li> 10:10 auth.preview.v2.bricklink.com</li>
+<li> 10:10 identity.lego.com</li>
+<li> 10:10 auth.preview.v2.bricklink.com</li>
+<li> 10:10 v2.bricklink.com</li>
+<li> 10:10 identity.lego.com</li>
+<li> 10:09 www.goodreads.com</li>
+<li> 10:09 docs.google.com</li>
+<li> 10:06 duckduckgo.com</li>
+<li class='same'> 10:05 duckduckgo.com</li>
+<li> 09:57 learningonscreen.ac.uk</li>
+<li> 09:57 chatgpt.com</li>
 <li class='same'> 09:56 chatgpt.com</li>
 <li> 09:56 chat.openai.com</li>
 <li> 09:56 learningonscreen.ac.uk</li>
@@ -11532,7 +11569,6 @@ With number of accesses/minutes in parentheses
 <li> 12:55 ads.google.com</li>
 <li> 12:55 accounts.google.com</li>
 <li> 12:55 ads.google.com</li>
-<li class='same'> 12:52 ads.google.com</li>
 <li> 12:51 chatgpt.com</li>
 <li class='same'> 12:48 chatgpt.com</li>
 <li> 12:48 chat.openai.com</li>
@@ -11547,8 +11583,7 @@ With number of accesses/minutes in parentheses
 <li> 12:14 reddit.com</li>
 <li> 12:14 libbyapp.com</li>
 <li> 12:14 reddit.com</li>
-<li> 12:11 www.google.com</li>
-<li class='same'> 12:10 www.google.com</li>
+<li> 12:10 www.google.com</li>
 <li> 12:10 maps.google.com</li>
 <li> 12:10 duckduckgo.com</li>
 <li class='same'> 12:09 duckduckgo.com</li>
@@ -11561,7 +11596,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 11:33 chatgpt.com</li>
 <li> 11:19 teams.microsoft.com</li>
 <li> 11:15 rhul-my.sharepoint.com</li>
-<li> 11:15 login.microsoftonline.com</li>
 <li> 11:15 device.login.microsoftonline.com</li>
 <li> 11:15 rhul-my.sharepoint.com</li>
 <li> 11:15 feedly.com</li>
@@ -11600,7 +11634,6 @@ With number of accesses/minutes in parentheses
 <li> 06:50 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 06:50 eis-prod.ec.royalholloway.ac.uk</li>
 <li> 06:50 device.login.microsoftonline.com</li>
-<li> 06:50 login.microsoftonline.com</li>
 <li> 06:50 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 06:43 feedly.com</li>
 <li> 06:43 fast.com</li>
@@ -123427,23 +123460,4 @@ With number of accesses/minutes in parentheses
 <ul><li> 11:21 www.facebook.com</li>
 <li class='same'> 11:19 www.facebook.com</li>
 <li> 11:18 bsky.app</li>
-<li class='same'> 11:17 bsky.app</li>
-<li> 11:17 docs.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 09:54 web.whatsapp.com</li>
-<li> 09:54 <a href="https://www.youtube.com/watch?v=zA2PfKRcm0g">Dining Etiquette: how to master the basic table manners - YouTube</a></li>
-<li> 09:54 <a href="https://www.youtube.com/feed/you">(1) YouTube</a></li>
-<li> 09:54 <a href="https://www.youtube.com/signin?action_handle_signin=true&amp;authuser=0&amp;pageid=106347815496716807934&amp;next=https%3A%2F%2Fwww.youtube.com%2F&amp;feature=masthead_switcher&amp;skip_identity_prompt=true"></a></li>
-<li> 09:54 <a href="https://www.youtube.com/">(207) YouTube</a></li>
-<li> 09:50 www.google.com</li>
-<li> 09:49 www.facebook.com</li>
-<li> 09:46 docs.google.com</li>
-<li> 09:31 www.tesco.com</li>
-<li> 09:30 www.healthline.com</li>
-<li> 09:30 www.google.com</li>
-<li> 09:29 docs.google.com</li>
-<li> 09:29 www.tesco.com</li>
 </ul>
