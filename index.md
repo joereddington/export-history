@@ -69,25 +69,25 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5987)</li>
-<li>mail.google.com (5049)</li>
-<li>duckduckgo.com (4333)</li>
-<li>www.google.com (4020)</li>
+<li>mail.google.com (5057)</li>
+<li>duckduckgo.com (4336)</li>
+<li>www.google.com (4018)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>chatgpt.com (3091)</li>
-<li>docs.google.com (3031)</li>
-<li>www.linkedin.com (2587)</li>
+<li>docs.google.com (3027)</li>
+<li>www.linkedin.com (2584)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
-<li>login.microsoftonline.com (1831)</li>
+<li>login.microsoftonline.com (1829)</li>
 <li>calendar.google.com (1535)</li>
-<li>www.facebook.com (1433)</li>
+<li>www.facebook.com (1429)</li>
 <li>chat.openai.com (1407)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1100)</li>
+<li>bsky.app (1097)</li>
 <li>gmail.com (1046)</li>
 <li>web.whatsapp.com (983)</li>
-<li>feedly.com (902)</li>
+<li>feedly.com (903)</li>
 <li>tvtropes.org (836)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
@@ -108,7 +108,35 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:29 ads.google.com</li>
+<ul><li> 10:59 mail.google.com</li>
+<li> 10:55 <a href="https://en.wikipedia.org/wiki/Shannen_Doherty">Shannen Doherty - Wikipedia</a></li>
+<li> 10:55 mail.google.com</li>
+<li> 10:53 <a href="https://en.wikipedia.org/wiki/Main_Page">Wikipedia, the free encyclopedia</a></li>
+<li> 10:51 www.google.co.uk</li>
+<li> 10:51 maps.google.co.uk</li>
+<li> 10:51 duckduckgo.com</li>
+<li> 10:49 electionmaps.uk</li>
+<li> 10:49 www.pollcheck.co.uk</li>
+<li> 10:49 duckduckgo.com</li>
+<li> 10:48 mail.google.com</li>
+<li> 10:48 <a href="https://en.wikipedia.org/wiki/2026_Wakefield_Council_election#Wakefield_West">2026 Wakefield Council election - Wikipedia</a></li>
+<li> 10:47 <a href="https://en.wikipedia.org/wiki/2022_Wakefield_Metropolitan_District_Council_election">2022 Wakefield Metropolitan District Council election - Wikipedia</a></li>
+<li> 10:47 <a href="https://en.wikipedia.org/wiki/2022_Wakefield_Metropolitan_District_Council_election?wprov=srpw1_6">2022 Wakefield Metropolitan District Council election - Wikipedia</a></li>
+<li> 10:47 <a href="https://en.wikipedia.org/w/index.php?search=%22kevin+swift%22&amp;title=Special%3ASearch&amp;ns0=1&amp;searchToken=1qhfqrohe99slmysqvl42xrw3">&quot;kevin swift&quot; - Search results - Wikipedia</a></li>
+<li> 10:47 <a href="https://en.wikipedia.org/w/index.php?search=%22kevin+swift%22&amp;title=Special:Search&amp;ns0=1">&quot;kevin swift&quot; - Search results - Wikipedia</a></li>
+<li> 10:47 <a href="https://en.wikipedia.org/w/index.php?search=%22kevin+swift%22&amp;title=Special%3ASearch">&quot;kevin swift&quot; - Search results - Wikipedia</a></li>
+<li> 10:47 <a href="https://en.wikipedia.org/w/index.php?search=%22kevin+swift%22&amp;title=Special%3ASearch&amp;wprov=acrw1_-1">&quot;kevin swift&quot; - Search results - Wikipedia</a></li>
+<li> 10:46 <a href="https://en.wikipedia.org/wiki/2026_Wakefield_Council_election">2026 Wakefield Council election - Wikipedia</a></li>
+<li> 10:46 duckduckgo.com</li>
+<li> 10:46 mail.google.com</li>
+<li class='same'> 10:45 mail.google.com</li>
+<li> 10:44 ads.google.com</li>
+<li> 10:34 feedly.com</li>
+<li> 10:34 www.giantitp.com</li>
+<li> 10:33 mail.google.com</li>
+<li class='same'> 10:32 mail.google.com</li>
+<li class='same'> 10:31 mail.google.com</li>
+<li> 10:29 ads.google.com</li>
 <li> 10:29 accounts.google.com</li>
 <li> 10:29 search.google.com</li>
 <li> 10:29 mail.google.com</li>
@@ -11375,7 +11403,6 @@ With number of accesses/minutes in parentheses
 <li> 21:09 chatgpt.com</li>
 <li class='same'> 21:08 chatgpt.com</li>
 <li> 21:05 rhul-my.sharepoint.com</li>
-<li> 21:05 login.microsoftonline.com</li>
 <li> 21:05 device.login.microsoftonline.com</li>
 <li> 21:05 rhul-my.sharepoint.com</li>
 <li class='same'> 21:03 rhul-my.sharepoint.com</li>
@@ -11477,7 +11504,6 @@ With number of accesses/minutes in parentheses
 <li> 16:14 login.microsoftonline.com</li>
 <li> 16:14 forms.cloud.microsoft</li>
 <li> 16:13 outlook.office365.com</li>
-<li> 16:13 login.microsoftonline.com</li>
 <li> 16:13 device.login.microsoftonline.com</li>
 <li> 16:13 outlook.office365.com</li>
 <li> 16:13 mail.rhul.ac.uk</li>
@@ -11495,7 +11521,6 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 14:47 calendar.google.com</li>
-<li> 14:43 intranet.royalholloway.ac.uk</li>
 <li> 14:38 github.com</li>
 </ul>
 
@@ -11503,8 +11528,7 @@ With number of accesses/minutes in parentheses
 
 <ul><li> 14:02 fyp.cs.rhul.ac.uk</li>
 <li class='same'> 14:01 fyp.cs.rhul.ac.uk</li>
-<li> 13:54 accounts.google.com</li>
-<li class='same'> 13:53 accounts.google.com</li>
+<li> 13:53 accounts.google.com</li>
 <li> 13:53 ads.google.com</li>
 <li> 13:52 chatgpt.com</li>
 <li> 13:46 duckduckgo.com</li>
@@ -11519,8 +11543,6 @@ With number of accesses/minutes in parentheses
 <li> 13:41 accounts.google.com</li>
 <li> 13:41 ads.google.com</li>
 <li> 13:41 accounts.google.com</li>
-<li> 13:41 ads.google.com</li>
-<li class='same'> 13:40 ads.google.com</li>
 <li> 13:40 www.reddit.com</li>
 <li class='same'> 13:39 www.reddit.com</li>
 <li class='same'> 13:38 www.reddit.com</li>
@@ -11540,8 +11562,7 @@ With number of accesses/minutes in parentheses
 <li> 13:32 accounts.google.com</li>
 <li> 13:32 ads.google.com</li>
 <li> 13:32 accounts.google.com</li>
-<li> 13:28 ieeexplore.ieee.org</li>
-<li class='same'> 13:27 ieeexplore.ieee.org</li>
+<li> 13:27 ieeexplore.ieee.org</li>
 <li> 13:22 dashboards.rhul.ac.uk</li>
 <li> 13:22 www.reddit.com</li>
 <li> 13:21 chatgpt.com</li>
@@ -123428,36 +123449,4 @@ With number of accesses/minutes in parentheses
 
 <ul><li> 14:23 www.reddit.com</li>
 <li> 14:21 www.google.com</li>
-<li> 14:20 bookings.freshcarvaleting.com</li>
-<li> 14:19 www.linkedin.com</li>
-<li class='same'> 14:18 www.linkedin.com</li>
-<li class='same'> 14:17 www.linkedin.com</li>
-<li> 14:17 docs.google.com</li>
-<li class='same'> 14:16 docs.google.com</li>
-<li> 14:16 www.tesco.com</li>
-<li class='same'> 14:15 www.tesco.com</li>
-<li class='same'> 14:14 www.tesco.com</li>
-<li> 14:13 bsky.app</li>
-<li> 14:13 www.tesco.com</li>
-<li class='same'> 14:12 www.tesco.com</li>
-<li> 14:12 docs.google.com</li>
-<li> 14:12 www.tesco.com</li>
-<li class='same'> 14:11 www.tesco.com</li>
-<li> 14:11 www.google.com</li>
-<li class='same'> 14:08 www.google.com</li>
-<li> 14:07 docs.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 13:30 www.facebook.com</li>
-<li class='same'> 13:29 www.facebook.com</li>
-<li> 13:29 bsky.app</li>
-</ul>
-
-<br>
-
-<ul><li> 11:21 www.facebook.com</li>
-<li class='same'> 11:19 www.facebook.com</li>
-<li> 11:18 bsky.app</li>
 </ul>
