@@ -69,14 +69,14 @@ ul>li::after {
 With number of accesses/minutes in parentheses
 
 <ol><li>www.reddit.com (5986)</li>
-<li>mail.google.com (5058)</li>
+<li>mail.google.com (5059)</li>
 <li>duckduckgo.com (4336)</li>
 <li>www.google.com (4016)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>chatgpt.com (3092)</li>
 <li>docs.google.com (3027)</li>
-<li>www.linkedin.com (2586)</li>
+<li>www.linkedin.com (2587)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1829)</li>
 <li>calendar.google.com (1536)</li>
@@ -87,8 +87,8 @@ With number of accesses/minutes in parentheses
 <li>bsky.app (1097)</li>
 <li>gmail.com (1046)</li>
 <li>web.whatsapp.com (983)</li>
-<li>feedly.com (903)</li>
-<li>tvtropes.org (836)</li>
+<li>feedly.com (904)</li>
+<li>tvtropes.org (834)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (739)</li>
@@ -105,6 +105,20 @@ With number of accesses/minutes in parentheses
 <ul></ul>
 
 <H3>Wednesday, 30/12/26</H3>
+
+<br>
+
+<ul><li> 17:58 feedly.com</li>
+<li> 17:53 ads.google.com</li>
+<li class='same'> 17:52 ads.google.com</li>
+<li> 17:49 www.linkedin.com</li>
+<li> 17:49 <a href="https://joereddington.com/todo.txt/">Joe’s Todo List</a></li>
+<li> 17:49 mail.google.com</li>
+<li> 17:48 www.goodreads.com</li>
+<li class='same'> 17:47 www.goodreads.com</li>
+<li class='same'> 17:46 www.goodreads.com</li>
+<li class='same'> 17:43 www.goodreads.com</li>
+</ul>
 
 <br>
 
@@ -123449,6 +123463,4 @@ With number of accesses/minutes in parentheses
 <br>
 
 <ul><li> 18:50 tvtropes.org</li>
-<li class='same'> 18:49 tvtropes.org</li>
-<li class='same'> 18:47 tvtropes.org</li>
 </ul>
