@@ -74,14 +74,14 @@ With number of accesses/minutes in parentheses
 <li>www.google.com (4023)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>chatgpt.com (3088)</li>
+<li>chatgpt.com (3090)</li>
 <li>docs.google.com (3032)</li>
 <li>www.linkedin.com (2584)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1833)</li>
 <li>calendar.google.com (1534)</li>
 <li>www.facebook.com (1434)</li>
-<li>chat.openai.com (1405)</li>
+<li>chat.openai.com (1406)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
 <li>bsky.app (1101)</li>
@@ -104,7 +104,25 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Wednesday, 30/12/26</H3>
+
+<br>
+
+<ul><li> 09:57 chatgpt.com</li>
+<li class='same'> 09:56 chatgpt.com</li>
+<li> 09:56 chat.openai.com</li>
+<li> 09:56 learningonscreen.ac.uk</li>
+<li> 09:56 adblockplus.org</li>
+<li> 09:55 learningonscreen.ac.uk</li>
+<li> 09:55 auth.learningonscreen.ac.uk</li>
+<li> 09:55 learningonscreen.ac.uk</li>
+</ul>
+
 <H3>Tuesday, 29/12/26</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
