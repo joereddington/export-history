@@ -68,27 +68,27 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5986)</li>
-<li>mail.google.com (5059)</li>
-<li>duckduckgo.com (4336)</li>
-<li>www.google.com (4016)</li>
+<ol><li>www.reddit.com (5984)</li>
+<li>mail.google.com (5065)</li>
+<li>duckduckgo.com (4347)</li>
+<li>www.google.com (3991)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>chatgpt.com (3092)</li>
-<li>docs.google.com (3027)</li>
-<li>www.linkedin.com (2587)</li>
+<li>docs.google.com (3001)</li>
+<li>www.linkedin.com (2589)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1829)</li>
 <li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1429)</li>
-<li>chat.openai.com (1407)</li>
+<li>www.facebook.com (1422)</li>
+<li>chat.openai.com (1406)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1097)</li>
-<li>gmail.com (1046)</li>
-<li>web.whatsapp.com (983)</li>
+<li>bsky.app (1087)</li>
+<li>gmail.com (1048)</li>
+<li>web.whatsapp.com (982)</li>
 <li>feedly.com (904)</li>
-<li>tvtropes.org (834)</li>
+<li>tvtropes.org (832)</li>
 <li>mail.rhul.ac.uk (800)</li>
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (739)</li>
@@ -104,11 +104,115 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Thursday, 31/12/26</H3>
+
+<br>
+
+<ul><li> 18:55 learningonscreen.ac.uk</li>
+<li> 18:54 login.learningonscreen.ac.uk</li>
+<li> 18:54 auth.learningonscreen.ac.uk</li>
+<li> 18:54 login.openathens.net</li>
+<li> 18:54 login.microsoftonline.com</li>
+<li> 18:54 device.login.microsoftonline.com</li>
+<li> 18:54 connect.openathens.net</li>
+<li> 18:54 login.openathens.net</li>
+<li> 18:54 login.microsoftonline.com</li>
+<li> 18:54 connect.openathens.net</li>
+<li> 18:54 auth.learningonscreen.ac.uk</li>
+<li> 18:54 connect.openathens.net</li>
+<li> 18:54 login.learningonscreen.ac.uk</li>
+<li> 18:54 learningonscreen.ac.uk</li>
+<li> 18:54 auth.learningonscreen.ac.uk</li>
+<li> 18:54 learningonscreen.ac.uk</li>
+<li> 18:54 auth.learningonscreen.ac.uk</li>
+<li> 18:51 www.goodreads.com</li>
+</ul>
+
 <H3>Wednesday, 30/12/26</H3>
 
 <br>
 
-<ul><li> 17:58 feedly.com</li>
+<ul></ul>
+
+<br>
+
+<ul><li> 21:13 www.linkedin.com</li>
+<li> 21:12 duckduckgo.com</li>
+<li class='same'> 21:11 duckduckgo.com</li>
+<li> 21:11 www.natesilver.net</li>
+<li> 21:11 t.co</li>
+<li> 21:10 x.com</li>
+<li> 21:09 www.linkedin.com</li>
+<li> 21:09 mail.google.com</li>
+<li> 21:07 tianascloset.com</li>
+<li> 21:05 www.doiturselfforfree.com</li>
+<li class='same'> 21:04 www.doiturselfforfree.com</li>
+<li> 21:04 lovesewing.com</li>
+<li> 21:04 duckduckgo.com</li>
+<li> 21:04 www.allfreesewing.com</li>
+<li class='same'> 21:03 www.allfreesewing.com</li>
+<li class='same'> 21:02 www.allfreesewing.com</li>
+<li> 21:02 blog.moodfabrics.com</li>
+<li> 21:02 duckduckgo.com</li>
+<li> 21:02 www.makerverse.com</li>
+<li> 21:01 duckduckgo.com</li>
+<li> 21:01 www.thingiverse.com</li>
+<li> 21:01 duckduckgo.com</li>
+<li class='same'> 21:00 duckduckgo.com</li>
+<li> 21:00 thefoldline.com</li>
+<li class='same'> 20:59 thefoldline.com</li>
+<li> 20:59 shop.app</li>
+<li> 20:59 thefoldline.com</li>
+<li> 20:58 tianascloset.com</li>
+<li> 20:58 freesewing.eu</li>
+<li class='same'> 20:57 freesewing.eu</li>
+<li class='same'> 20:35 freesewing.eu</li>
+<li> 20:35 www.google.com</li>
+<li> 20:35 freesewing.eu</li>
+<li> 20:35 mail.google.com</li>
+<li class='same'> 20:34 mail.google.com</li>
+<li> 20:34 gmail.com</li>
+<li> 20:34 mail.google.com</li>
+<li> 20:34 freesewing.eu</li>
+<li class='same'> 20:33 freesewing.eu</li>
+<li> 20:33 freesewing.org</li>
+<li> 20:33 freesewing.eu</li>
+<li> 20:33 lifesewsavory.com</li>
+<li class='same'> 20:32 lifesewsavory.com</li>
+<li> 20:32 blog.moodfabrics.com</li>
+<li class='same'> 20:31 blog.moodfabrics.com</li>
+<li> 20:31 www.moodfabrics.com</li>
+<li> 20:31 freesewing.eu</li>
+<li> 20:31 mail.google.com</li>
+<li> 20:31 gmail.com</li>
+<li> 20:25 www.facebook.com</li>
+<li> 20:25 facebook.com</li>
+<li> 20:25 mail.google.com</li>
+<li> 20:24 freesewing.eu</li>
+<li class='same'> 20:23 freesewing.eu</li>
+<li class='same'> 20:22 freesewing.eu</li>
+<li> 20:22 freesewing.org</li>
+<li> 20:22 duckduckgo.com</li>
+<li> 20:21 gooddiyplans.com</li>
+<li> 20:21 duckduckgo.com</li>
+<li> 20:21 gooddiyplans.com</li>
+<li> 20:21 duckduckgo.com</li>
+</ul>
+
+<br>
+
+<ul><li> 18:18 www.google.com</li>
+<li> 18:17 theawkwardstore.com</li>
+<li> 18:17 www.google.com</li>
+<li> 18:15 cpb-us-e1.wpmucdn.com</li>
+<li> 18:15 www.comic-rocket.com</li>
+<li> 18:14 www.facebook.com</li>
+<li> 18:14 www.google.com</li>
+<li> 18:14 chatgpt.com</li>
+<li class='same'> 18:13 chatgpt.com</li>
+<li> 18:13 chat.openai.com</li>
+<li> 18:13 duckduckgo.com</li>
+<li> 17:58 feedly.com</li>
 <li> 17:53 ads.google.com</li>
 <li class='same'> 17:52 ads.google.com</li>
 <li> 17:49 www.linkedin.com</li>
@@ -11253,7 +11357,6 @@ With number of accesses/minutes in parentheses
 <li> 16:30 <a href="https://en.wikipedia.org/wiki/List_of_Java_keywords">List of Java keywords - Wikipedia</a></li>
 <li> 16:30 duckduckgo.com</li>
 <li> 16:29 www.reddit.com</li>
-<li> 16:29 click.redditmail.com</li>
 <li> 16:14 localhost:8443</li>
 <li> 16:14 forms.cloud.microsoft</li>
 <li class='same'> 16:13 forms.cloud.microsoft</li>
@@ -11274,7 +11377,6 @@ With number of accesses/minutes in parentheses
 <ul><li> 15:05 dashboards.rhul.ac.uk</li>
 <li> 15:03 login.microsoftonline.com</li>
 <li> 15:03 forms.cloud.microsoft</li>
-<li> 15:03 login.microsoftonline.com</li>
 <li> 15:03 device.login.microsoftonline.com</li>
 <li> 15:03 login.microsoftonline.com</li>
 <li> 15:03 forms.cloud.microsoft</li>
@@ -11318,7 +11420,6 @@ With number of accesses/minutes in parentheses
 <li> 11:06 www.reddit.com</li>
 <li class='same'> 10:42 www.reddit.com</li>
 <li class='same'> 10:39 www.reddit.com</li>
-<li> 10:39 click.redditmail.com</li>
 <li> 10:30 duckduckgo.com</li>
 <li> 10:09 localhost:8443</li>
 <li> 10:08 forms.cloud.microsoft</li>
@@ -11357,8 +11458,7 @@ With number of accesses/minutes in parentheses
 <li> 08:21 login.microsoftonline.com</li>
 <li> 08:21 forms.cloud.microsoft</li>
 <li> 08:15 x.com</li>
-<li> 08:15 www.google.com</li>
-<li class='same'> 08:14 www.google.com</li>
+<li> 08:14 www.google.com</li>
 <li> 08:14 duckduckgo.com</li>
 <li> 08:14 www.reddit.com</li>
 <li class='same'> 08:13 www.reddit.com</li>
@@ -11380,7 +11480,6 @@ With number of accesses/minutes in parentheses
 <li> 07:18 calendar.google.com</li>
 <li> 07:15 rhul.sharepoint.com</li>
 <li> 07:15 device.login.microsoftonline.com</li>
-<li> 07:15 login.microsoftonline.com</li>
 <li> 07:14 rhul.sharepoint.com</li>
 <li> 07:12 moodle.royalholloway.ac.uk</li>
 <li> 07:12 login.microsoftonline.com</li>
@@ -123298,169 +123397,4 @@ With number of accesses/minutes in parentheses
 <li> 14:47 <a href="https://www.youtube.com/results?search_query=renaissance+protein">(62) renaissance protein - YouTube</a></li>
 <li> 14:47 <a href="https://www.youtube.com/">(207) YouTube</a></li>
 <li> 14:47 docs.google.com</li>
-<li class='same'> 14:46 docs.google.com</li>
-<li> 14:33 www.facebook.com</li>
-<li class='same'> 14:32 www.facebook.com</li>
-<li class='same'> 14:31 www.facebook.com</li>
-<li class='same'> 14:29 www.facebook.com</li>
-<li> 14:27 www.onlinebanking.natwest.com</li>
-<li> 14:27 www.natwest.com</li>
-<li> 14:25 web.whatsapp.com</li>
-<li> 14:24 www.facebook.com</li>
-<li> 14:23 bsky.app</li>
-<li> 14:22 www.tesco.com</li>
-<li> 14:22 www.google.com</li>
-<li> 14:21 fdc.nal.usda.gov</li>
-<li class='same'> 14:20 fdc.nal.usda.gov</li>
-<li class='same'> 14:19 fdc.nal.usda.gov</li>
-<li class='same'> 14:18 fdc.nal.usda.gov</li>
-<li class='same'> 14:17 fdc.nal.usda.gov</li>
-<li> 14:17 www.google.com</li>
-<li> 14:17 docs.google.com</li>
-<li class='same'> 14:16 docs.google.com</li>
-<li class='same'> 14:15 docs.google.com</li>
-<li class='same'> 14:14 docs.google.com</li>
-<li> 14:12 www.tesco.com</li>
-<li> 14:11 chatgpt.com</li>
-<li> 14:11 chat.openai.com</li>
-<li> 14:10 docs.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 13:06 www.google.com</li>
-<li class='same'> 13:05 www.google.com</li>
-<li> 12:49 jamilamusayeva.com</li>
-<li class='same'> 12:48 jamilamusayeva.com</li>
-<li> 12:47 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 10:32 bsky.app</li>
-<li> 10:30 www.google.com</li>
-<li> 10:30 www.diggypod.com</li>
-<li> 10:30 www.google.com</li>
-<li class='same'> 10:23 www.google.com</li>
-<li> 10:23 <a href="https://www.youtube.com/results?search_query=tau+mass+protons">(61) tau mass protons - YouTube</a></li>
-<li> 10:23 <a href="https://www.youtube.com/results?search_query=tau+mass">(61) tau mass - YouTube</a></li>
-<li> 10:22 <a href="https://www.youtube.com/">(207) YouTube</a></li>
-<li> 10:20 warhammer40k.fandom.com</li>
-<li class='same'> 10:18 warhammer40k.fandom.com</li>
-<li> 10:18 www.google.com</li>
-<li> 10:01 <a href="https://en.wikipedia.org/wiki/List_of_Proton_vehicles">List of Proton vehicles - Wikipedia</a></li>
-<li> 10:01 www.google.com</li>
-<li class='same'> 09:56 www.google.com</li>
-<li> 09:52 www.facebook.com</li>
-<li> 09:46 docs.google.com</li>
-<li> 09:42 www.facebook.com</li>
-<li> 09:40 www.google.com</li>
-<li class='same'> 09:39 www.google.com</li>
-<li> 09:32 tvtropes.org</li>
-<li> 09:32 www.google.com</li>
-<li> 09:29 <a href="https://en.wikipedia.org/wiki/Walther_Bothe">Walther Bothe - Wikipedia</a></li>
-<li> 09:26 <a href="https://en.wikipedia.org/wiki/Max_Planck">Max Planck - Wikipedia</a></li>
-<li> 09:26 <a href="https://en.wikipedia.org/wiki/Planck_constant">Planck constant - Wikipedia</a></li>
-<li> 09:26 www.google.com</li>
-<li> 09:23 chatgpt.com</li>
-<li> 09:23 chat.openai.com</li>
-<li> 09:20 <a href="https://en.wikipedia.org/wiki/Hayden_Christensen">Hayden Christensen - Wikipedia</a></li>
-<li> 09:18 <a href="https://en.wikipedia.org/wiki/Darth_Vader">Darth Vader - Wikipedia</a></li>
-<li> 09:18 www.google.com</li>
-<li> 09:18 starwars.fandom.com</li>
-<li class='same'> 09:17 starwars.fandom.com</li>
-<li> 09:17 www.google.com</li>
-<li> 09:07 docs.google.com</li>
-<li> 09:07 drive.google.com</li>
-<li> 08:57 <a href="https://www.youtube.com/">(207) YouTube</a></li>
-<li> 08:57 <a href="https://www.youtube.com/?themeRefresh=1">YouTube</a></li>
-<li> 08:57 docs.google.com</li>
-<li class='same'> 08:48 docs.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 08:02 www.reddit.com</li>
-<li> 08:02 www.google.com</li>
-<li> 08:01 www.giantitp.com</li>
-<li> 08:01 bsky.app</li>
-<li> 08:00 www.facebook.com</li>
-<li> 07:59 www.everyoneactive.com</li>
-<li> 07:59 www.google.com</li>
-<li> 07:44 docs.google.com</li>
-<li class='same'> 07:43 docs.google.com</li>
-<li class='same'> 07:42 docs.google.com</li>
-<li> 07:38 www.tesco.com</li>
-<li class='same'> 07:37 www.tesco.com</li>
-<li> 07:26 <a href="https://www.youtube.com/watch?v=d8WCTEQACAk">(61) Everything GREAT About Sonic the Hedgehog 2! - YouTube</a></li>
-<li> 07:25 <a href="https://www.youtube.com/signin?action_handle_signin=true&amp;authuser=0&amp;next=https%3A%2F%2Fwww.youtube.com%2F&amp;feature=masthead_switcher&amp;skip_identity_prompt=true"></a></li>
-<li> 07:25 <a href="https://www.youtube.com/">(207) YouTube</a></li>
-<li> 07:25 <a href="https://www.youtube.com/?themeRefresh=1">YouTube</a></li>
-<li> 07:25 <a href="https://www.youtube.com/">(207) YouTube</a></li>
-<li> 07:25 bsky.app</li>
-<li class='same'> 07:23 bsky.app</li>
-<li> 07:21 docs.google.com</li>
-<li class='same'> 07:20 docs.google.com</li>
-<li> 07:20 www.google.com</li>
-<li> 07:19 docs.google.com</li>
-<li class='same'> 07:18 docs.google.com</li>
-<li> 07:18 drive.google.com</li>
-<li> 07:17 www.tesco.com</li>
-<li class='same'> 07:16 www.tesco.com</li>
-<li> 07:15 www.google.com</li>
-<li> 07:15 www.tesco.com</li>
-<li class='same'> 07:14 www.tesco.com</li>
-<li> 07:13 cafely.com</li>
-<li> 07:12 www.caffeineinformer.com</li>
-<li> 07:12 www.google.com</li>
-<li> 07:12 docs.google.com</li>
-<li> 07:11 www.tesco.com</li>
-<li> 07:11 docs.google.com</li>
-<li class='same'> 07:10 docs.google.com</li>
-<li class='same'> 07:09 docs.google.com</li>
-<li> 07:07 fdc.nal.usda.gov</li>
-<li class='same'> 07:05 fdc.nal.usda.gov</li>
-<li class='same'> 07:04 fdc.nal.usda.gov</li>
-<li class='same'> 07:02 fdc.nal.usda.gov</li>
-<li> 07:02 www.google.com</li>
-<li> 07:02 bsky.app</li>
-<li class='same'> 07:01 bsky.app</li>
-<li class='same'> 07:00 bsky.app</li>
-<li class='same'> 06:56 bsky.app</li>
-<li> 06:54 <a href="https://en.wikipedia.org/wiki/Diesel_(company)">Diesel (company) - Wikipedia</a></li>
-<li> 06:54 www.google.com</li>
-<li> 06:54 www.galaxychocolate.co.uk</li>
-<li> 06:54 www.google.com</li>
-<li> 06:53 www.tesco.com</li>
-<li> 06:53 docs.google.com</li>
-<li class='same'> 06:52 docs.google.com</li>
-</ul>
-
-<H3>Tuesday, 31/12/24</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li class='same'> 21:30 docs.google.com</li>
-<li> 21:13 www.google.com</li>
-<li> 21:13 www.reddit.com</li>
-<li> 21:01 www.facebook.com</li>
-<li> 21:01 bsky.app</li>
-<li> 21:00 docs.google.com</li>
-<li class='same'> 20:59 docs.google.com</li>
-<li> 20:59 www.tesco.com</li>
-<li class='same'> 20:58 www.tesco.com</li>
-<li> 20:58 www.google.com</li>
-<li> 20:57 lovingitvegan.com</li>
-<li> 20:57 proteinchefs.com</li>
-<li> 20:57 www.mynetdiary.com</li>
-<li> 20:57 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 18:50 tvtropes.org</li>
 </ul>
