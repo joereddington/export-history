@@ -71,20 +71,20 @@ With number of accesses/minutes in parentheses
 <ol><li>www.reddit.com (5984)</li>
 <li>mail.google.com (5065)</li>
 <li>duckduckgo.com (4347)</li>
-<li>www.google.com (3991)</li>
+<li>www.google.com (3987)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>chatgpt.com (3092)</li>
-<li>docs.google.com (3001)</li>
+<li>docs.google.com (3000)</li>
 <li>www.linkedin.com (2589)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
-<li>login.microsoftonline.com (1829)</li>
+<li>login.microsoftonline.com (1827)</li>
 <li>calendar.google.com (1536)</li>
-<li>www.facebook.com (1422)</li>
 <li>chat.openai.com (1406)</li>
+<li>www.facebook.com (1405)</li>
 <li>www.amazon.co.uk (1319)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1087)</li>
+<li>bsky.app (1086)</li>
 <li>gmail.com (1048)</li>
 <li>web.whatsapp.com (982)</li>
 <li>feedly.com (904)</li>
@@ -93,7 +93,7 @@ With number of accesses/minutes in parentheses
 <li>rhul-my.sharepoint.com (761)</li>
 <li>rhul.sharepoint.com (739)</li>
 <li>forms.office.com (721)</li>
-<li>fritz.box (599)</li>
+<li>fritz.box (600)</li>
 <li>m365.cloud.microsoft (563)</li>
 <li>adfs.herts.ac.uk (455)</li>
 <li>localhost:8443 (440)</li>
@@ -104,7 +104,39 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Friday, 01/01/27</H3>
+
+<br>
+
+<ul><li> 10:27 docs.google.com</li>
+<li class='same'> 10:17 docs.google.com</li>
+<li class='same'> 10:16 docs.google.com</li>
+<li class='same'> 10:15 docs.google.com</li>
+<li class='same'> 10:13 docs.google.com</li>
+<li class='same'> 10:12 docs.google.com</li>
+<li class='same'> 10:11 docs.google.com</li>
+<li class='same'> 10:10 docs.google.com</li>
+<li class='same'> 10:08 docs.google.com</li>
+<li> 10:08 fast.com</li>
+</ul>
+
 <H3>Thursday, 31/12/26</H3>
+
+<br>
+
+<ul></ul>
+
+<br>
+
+<ul><li> 21:41 learningonscreen.ac.uk</li>
+<li> 21:39 www.goodreads.com</li>
+<li> 21:35 learningonscreen.ac.uk</li>
+<li> 21:35 auth.learningonscreen.ac.uk</li>
+<li> 21:35 192.168.178.1</li>
+<li class='same'> 21:34 192.168.178.1</li>
+<li> 21:34 fritz.box</li>
+<li> 21:34 firefox-portal-detection.com</li>
+</ul>
 
 <br>
 
@@ -11098,12 +11130,10 @@ With number of accesses/minutes in parentheses
 <li class='same'> 21:19 www.reddit.com</li>
 <li> 21:19 www.google.com</li>
 <li> 21:18 x.com</li>
-<li> 21:18 www.google.com</li>
-<li class='same'> 21:17 www.google.com</li>
+<li> 21:17 www.google.com</li>
 <li class='same'> 21:16 www.google.com</li>
 <li> 21:16 www.herts.police.uk</li>
-<li> 21:16 www.google.com</li>
-<li class='same'> 21:15 www.google.com</li>
+<li> 21:15 www.google.com</li>
 <li class='same'> 21:14 www.google.com</li>
 <li class='same'> 21:13 www.google.com</li>
 <li> 21:13 www.reddit.com</li>
@@ -11145,7 +11175,6 @@ With number of accesses/minutes in parentheses
 <li> 18:07 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 18:07 eis-prod.ec.royalholloway.ac.uk</li>
 <li> 18:07 device.login.microsoftonline.com</li>
-<li> 18:07 login.microsoftonline.com</li>
 <li> 18:07 generalssb-prod.ec.royalholloway.ac.uk</li>
 <li> 17:40 localhost:8443</li>
 <li> 17:36 www.reddit.com</li>
@@ -11157,15 +11186,13 @@ With number of accesses/minutes in parentheses
 <li class='same'> 17:23 www.reddit.com</li>
 <li> 17:22 www.linkedin.com</li>
 <li> 17:22 moodle.royalholloway.ac.uk</li>
-<li> 17:22 eur03.safelinks.protection.outlook.com</li>
 <li> 17:19 duckduckgo.com</li>
 <li> 17:18 www.linkedin.com</li>
 <li> 17:14 dashboards.rhul.ac.uk</li>
 <li> 17:13 mydigitalpublication.com</li>
 <li> 17:12 scholar.google.com</li>
 <li> 17:12 duckduckgo.com</li>
-<li> 16:56 dashboards.rhul.ac.uk</li>
-<li class='same'> 16:55 dashboards.rhul.ac.uk</li>
+<li> 16:55 dashboards.rhul.ac.uk</li>
 <li> 16:44 casper.cs.rhul.ac.uk</li>
 <li> 16:35 chatgpt.com</li>
 <li> 16:35 chat.openai.com</li>
@@ -11214,8 +11241,7 @@ With number of accesses/minutes in parentheses
 <li> 11:15 login.microsoftonline.com</li>
 <li> 11:15 forms.cloud.microsoft</li>
 <li> 11:15 device.login.microsoftonline.com</li>
-<li> 11:15 login.microsoftonline.com</li>
-<li class='same'> 11:14 login.microsoftonline.com</li>
+<li> 11:14 login.microsoftonline.com</li>
 <li> 11:14 forms.cloud.microsoft</li>
 <li> 10:50 webtimetables.royalholloway.ac.uk</li>
 <li> 10:27 www.linkedin.com</li>
@@ -11255,7 +11281,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 08:17 www.reddit.com</li>
 <li class='same'> 08:16 www.reddit.com</li>
 <li class='same'> 08:15 www.reddit.com</li>
-<li> 08:14 hasc.washington.edu</li>
 <li> 08:13 www.shrm.org</li>
 <li> 08:06 www.reddit.com</li>
 <li> 08:02 www.linkedin.com</li>
@@ -123335,66 +123360,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 20:33 www.facebook.com</li>
 <li class='same'> 20:32 www.facebook.com</li>
 <li class='same'> 20:31 www.facebook.com</li>
-<li class='same'> 20:30 www.facebook.com</li>
-<li class='same'> 20:29 www.facebook.com</li>
-<li class='same'> 20:28 www.facebook.com</li>
-<li class='same'> 20:27 www.facebook.com</li>
-<li class='same'> 20:26 www.facebook.com</li>
-<li class='same'> 20:24 www.facebook.com</li>
-<li class='same'> 20:23 www.facebook.com</li>
-<li class='same'> 20:22 www.facebook.com</li>
-<li class='same'> 20:21 www.facebook.com</li>
-<li class='same'> 20:20 www.facebook.com</li>
-<li class='same'> 20:19 www.facebook.com</li>
-<li class='same'> 20:18 www.facebook.com</li>
-<li class='same'> 20:17 www.facebook.com</li>
-<li class='same'> 20:16 www.facebook.com</li>
-<li class='same'> 20:15 www.facebook.com</li>
-<li class='same'> 20:14 www.facebook.com</li>
-<li class='same'> 20:12 www.facebook.com</li>
-<li> 20:11 <a href="https://www.youtube.com/watch?v=Te_L7fuB8Ao">(64) 10 Reasons Why Going Vegan Is A Good Idea - YouTube</a></li>
-<li> 20:11 <a href="https://www.youtube.com/watch?v=Te_L7fuB8Ao&amp;themeRefresh=1">10 Reasons Why Going Vegan Is A Good Idea - YouTube</a></li>
-<li> 20:10 www.giantitp.com</li>
-<li> 20:07 bsky.app</li>
-<li> 20:05 docs.google.com</li>
-<li class='same'> 20:03 docs.google.com</li>
-<li class='same'> 20:02 docs.google.com</li>
-<li> 20:02 www.tesco.com</li>
-<li> 20:01 docs.google.com</li>
-<li class='same'> 20:00 docs.google.com</li>
-<li class='same'> 19:59 docs.google.com</li>
-<li> 19:58 www.tesco.com</li>
-<li class='same'> 19:56 www.tesco.com</li>
-<li class='same'> 19:55 www.tesco.com</li>
-<li class='same'> 19:54 www.tesco.com</li>
-<li class='same'> 19:52 www.tesco.com</li>
-<li> 19:52 docs.google.com</li>
-<li class='same'> 19:51 docs.google.com</li>
-<li class='same'> 19:50 docs.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 18:24 www.google.com</li>
-<li> 18:24 weather.metoffice.gov.uk</li>
-</ul>
-
-<br>
-
-<ul><li class='same'> 17:17 weather.metoffice.gov.uk</li>
-<li class='same'> 17:16 weather.metoffice.gov.uk</li>
-<li> 17:16 www.google.com</li>
-</ul>
-
-<br>
-
-<ul><li> 15:01 <a href="https://www.youtube.com/watch?v=iHVdvny9kbs">(63) A Vegan Diet is Bad For Gains - YouTube</a></li>
-<li> 15:01 <a href="https://www.youtube.com/watch?v=iHVdvny9kbs&amp;pp=ygUZcmVuYWlzc2FuY2UgcHJvdGVpbiB2ZWdhbg%3D%3D">(62) renaissance protein vegan - YouTube</a></li>
-<li> 15:01 <a href="https://www.youtube.com/results?search_query=renaissance+protein+vegan">(62) renaissance protein vegan - YouTube</a></li>
-<li> 14:54 <a href="https://www.youtube.com/watch?v=iHVdvny9kbs">(63) A Vegan Diet is Bad For Gains - YouTube</a></li>
-<li> 14:54 <a href="https://www.youtube.com/results?search_query=renaissance+protein+vegan">(62) renaissance protein vegan - YouTube</a></li>
-<li> 14:47 <a href="https://www.youtube.com/watch?v=nkIKesKHIIE">(62) The Protein Lie: Why You Don&#x27;t Need As Much As You Think - YouTube</a></li>
-<li> 14:47 <a href="https://www.youtube.com/results?search_query=renaissance+protein">(62) renaissance protein - YouTube</a></li>
-<li> 14:47 <a href="https://www.youtube.com/">(207) YouTube</a></li>
-<li> 14:47 docs.google.com</li>
 </ul>
