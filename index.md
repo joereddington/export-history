@@ -68,25 +68,25 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5984)</li>
+<ol><li>www.reddit.com (5979)</li>
 <li>mail.google.com (5065)</li>
 <li>duckduckgo.com (4347)</li>
-<li>www.google.com (3987)</li>
+<li>www.google.com (3980)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
 <li>chatgpt.com (3092)</li>
-<li>docs.google.com (3000)</li>
+<li>docs.google.com (2991)</li>
 <li>www.linkedin.com (2589)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1827)</li>
-<li>calendar.google.com (1536)</li>
+<li>calendar.google.com (1531)</li>
 <li>chat.openai.com (1406)</li>
-<li>www.facebook.com (1405)</li>
-<li>www.amazon.co.uk (1319)</li>
+<li>www.facebook.com (1380)</li>
+<li>www.amazon.co.uk (1313)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1086)</li>
+<li>bsky.app (1079)</li>
 <li>gmail.com (1048)</li>
-<li>web.whatsapp.com (982)</li>
+<li>web.whatsapp.com (981)</li>
 <li>feedly.com (904)</li>
 <li>tvtropes.org (832)</li>
 <li>mail.rhul.ac.uk (800)</li>
@@ -108,7 +108,18 @@ With number of accesses/minutes in parentheses
 
 <br>
 
-<ul><li> 10:27 docs.google.com</li>
+<ul><li> 17:21 learningonscreen.ac.uk</li>
+<li> 17:21 auth.learningonscreen.ac.uk</li>
+</ul>
+
+<br>
+
+<ul><li> 10:34 docs.google.com</li>
+<li class='same'> 10:33 docs.google.com</li>
+<li class='same'> 10:32 docs.google.com</li>
+<li class='same'> 10:29 docs.google.com</li>
+<li class='same'> 10:28 docs.google.com</li>
+<li class='same'> 10:27 docs.google.com</li>
 <li class='same'> 10:17 docs.google.com</li>
 <li class='same'> 10:16 docs.google.com</li>
 <li class='same'> 10:15 docs.google.com</li>
@@ -123263,101 +123274,4 @@ With number of accesses/minutes in parentheses
 <li class='same'> 09:54 www.reddit.com</li>
 <li> 09:43 <a href="https://www.youtube.com/">(207) YouTube</a></li>
 <li> 09:43 web.whatsapp.com</li>
-<li> 09:43 <a href="https://www.youtube.com/?themeRefresh=1">YouTube</a></li>
-<li> 09:43 <a href="https://www.youtube.com/">(207) YouTube</a></li>
-<li> 09:42 docs.google.com</li>
-<li> 09:39 bsky.app</li>
-<li> 09:38 docs.google.com</li>
-<li class='same'> 09:33 docs.google.com</li>
-<li class='same'> 09:32 docs.google.com</li>
-<li> 09:28 fdc.nal.usda.gov</li>
-<li> 09:27 www.google.com</li>
-<li> 09:27 www.tesco.com</li>
-<li> 09:26 docs.google.com</li>
-<li> 09:26 potatogoodness.com</li>
-<li> 09:25 www.google.com</li>
-<li> 09:24 www.myfooddata.com</li>
-<li> 09:24 www.google.com</li>
-<li> 09:24 www.wilcoxgoodness.co.nz</li>
-<li> 09:24 www.nutritionix.com</li>
-<li> 09:23 www.google.com</li>
-<li> 09:21 docs.google.com</li>
-<li> 09:10 bsky.app</li>
-<li class='same'> 09:07 bsky.app</li>
-<li> 09:05 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 09:05 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 09:05 www.facebook.com</li>
-<li class='same'> 09:04 www.facebook.com</li>
-<li> 08:55 docs.google.com</li>
-<li> 08:54 www.reddit.com</li>
-<li class='same'> 08:52 www.reddit.com</li>
-<li class='same'> 08:49 www.reddit.com</li>
-<li> 08:49 www.google.com</li>
-<li> 08:48 www.reddit.com</li>
-<li> 08:48 reddit.com</li>
-<li> 08:48 docs.google.com</li>
-<li class='same'> 08:44 docs.google.com</li>
-<li class='same'> 08:43 docs.google.com</li>
-<li class='same'> 08:42 docs.google.com</li>
-</ul>
-
-<H3>Wednesday, 01/01/25</H3>
-
-<br>
-
-<ul></ul>
-
-<br>
-
-<ul><li> 21:23 www.amazon.co.uk</li>
-<li> 21:22 docs.google.com</li>
-<li class='same'> 21:21 docs.google.com</li>
-<li> 21:21 www.amazon.co.uk</li>
-<li class='same'> 21:20 www.amazon.co.uk</li>
-<li> 21:19 docs.google.com</li>
-<li> 21:19 www.amazon.co.uk</li>
-<li class='same'> 21:18 www.amazon.co.uk</li>
-<li class='same'> 21:17 www.amazon.co.uk</li>
-<li> 21:12 bsky.app</li>
-<li class='same'> 21:10 bsky.app</li>
-<li class='same'> 21:08 bsky.app</li>
-<li> 21:08 www.facebook.com</li>
-<li> 21:06 calendar.google.com</li>
-<li> 21:01 www.google.co.uk</li>
-<li> 21:01 www.google.com</li>
-<li> 21:00 calendar.google.com</li>
-<li class='same'> 20:59 calendar.google.com</li>
-<li> 20:59 web.whatsapp.com</li>
-<li> 20:59 calendar.google.com</li>
-<li class='same'> 20:58 calendar.google.com</li>
-<li> 20:58 www.facebook.com</li>
-<li> 20:58 www.giantitp.com</li>
-<li> 20:56 help.libbyapp.com</li>
-<li> 20:55 www.reddit.com</li>
-<li> 20:55 www.google.com</li>
-<li> 20:55 <a href="https://www.youtube.com/results?search_query=libby+notes+">(64) libby notes - YouTube</a></li>
-<li> 20:55 <a href="https://www.youtube.com/">(207) YouTube</a></li>
-<li> 20:55 libbyapp.com</li>
-<li> 20:53 bsky.app</li>
-<li> 20:52 www.facebook.com</li>
-<li class='same'> 20:50 www.facebook.com</li>
-<li class='same'> 20:49 www.facebook.com</li>
-<li class='same'> 20:48 www.facebook.com</li>
-<li class='same'> 20:47 www.facebook.com</li>
-<li class='same'> 20:46 www.facebook.com</li>
-<li class='same'> 20:45 www.facebook.com</li>
-<li class='same'> 20:44 www.facebook.com</li>
-<li class='same'> 20:43 www.facebook.com</li>
-<li class='same'> 20:42 www.facebook.com</li>
-<li class='same'> 20:41 www.facebook.com</li>
-<li class='same'> 20:40 www.facebook.com</li>
-<li class='same'> 20:39 www.facebook.com</li>
-<li class='same'> 20:38 www.facebook.com</li>
-<li class='same'> 20:37 www.facebook.com</li>
-<li class='same'> 20:36 www.facebook.com</li>
-<li class='same'> 20:35 www.facebook.com</li>
-<li class='same'> 20:34 www.facebook.com</li>
-<li class='same'> 20:33 www.facebook.com</li>
-<li class='same'> 20:32 www.facebook.com</li>
-<li class='same'> 20:31 www.facebook.com</li>
 </ul>
