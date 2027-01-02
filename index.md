@@ -68,25 +68,25 @@ ul>li::after {
 <h3> Most common sites</h3>
 With number of accesses/minutes in parentheses
 
-<ol><li>www.reddit.com (5979)</li>
+<ol><li>www.reddit.com (5975)</li>
 <li>mail.google.com (5065)</li>
-<li>duckduckgo.com (4347)</li>
-<li>www.google.com (3980)</li>
+<li>duckduckgo.com (4352)</li>
+<li>www.google.com (3977)</li>
 <li>outlook.office.com (3613)</li>
 <li>outlook.office365.com (3466)</li>
-<li>chatgpt.com (3092)</li>
-<li>docs.google.com (2991)</li>
-<li>www.linkedin.com (2589)</li>
+<li>chatgpt.com (3093)</li>
+<li>docs.google.com (2992)</li>
+<li>www.linkedin.com (2590)</li>
 <li>moodle.royalholloway.ac.uk (2187)</li>
 <li>login.microsoftonline.com (1827)</li>
 <li>calendar.google.com (1531)</li>
-<li>chat.openai.com (1406)</li>
-<li>www.facebook.com (1380)</li>
-<li>www.amazon.co.uk (1313)</li>
+<li>chat.openai.com (1407)</li>
+<li>www.facebook.com (1379)</li>
+<li>www.amazon.co.uk (1315)</li>
 <li>herts.instructure.com (1230)</li>
-<li>bsky.app (1079)</li>
+<li>bsky.app (1078)</li>
 <li>gmail.com (1048)</li>
-<li>web.whatsapp.com (981)</li>
+<li>web.whatsapp.com (980)</li>
 <li>feedly.com (904)</li>
 <li>tvtropes.org (832)</li>
 <li>mail.rhul.ac.uk (800)</li>
@@ -104,7 +104,52 @@ With number of accesses/minutes in parentheses
 
 <ul></ul>
 
+<H3>Saturday, 02/01/27</H3>
+
+<br>
+
+<ul><li> 11:29 <a href="https://en.wikipedia.org/w/index.php?title=Special:Watchlist&amp;watchlistactivity=unseen&amp;hidecategorization=1&amp;hideWikibase=1&amp;urlversion=2">Watchlist - Wikipedia</a></li>
+<li> 11:29 <a href="https://en.wikipedia.org/wiki/Special:Watchlist">Wikipedia, the free encyclopedia</a></li>
+<li> 11:27 <a href="https://en.wikipedia.org/wiki/Baluster">Baluster - Wikipedia</a></li>
+<li> 11:27 duckduckgo.com</li>
+<li> 11:25 historicengland.org.uk</li>
+<li> 11:25 historicengland.org</li>
+<li> 11:25 historicengland.org.uk</li>
+<li> 11:22 www.linkedin.com</li>
+<li> 11:21 www.downholme.com</li>
+<li> 11:21 docs.google.com</li>
+<li> 11:21 drive.google.com</li>
+<li> 11:17 www.amazon.co.uk</li>
+<li class='same'> 11:16 www.amazon.co.uk</li>
+<li> 11:15 www.ebay.co.uk</li>
+<li class='same'> 11:14 www.ebay.co.uk</li>
+<li class='same'> 11:13 www.ebay.co.uk</li>
+<li class='same'> 11:12 www.ebay.co.uk</li>
+<li class='same'> 11:11 www.ebay.co.uk</li>
+<li> 11:10 chatgpt.com</li>
+<li> 11:10 chat.openai.com</li>
+<li> 11:09 www.ebay.co.uk</li>
+<li class='same'> 11:08 www.ebay.co.uk</li>
+<li> 11:05 chatgpt.com</li>
+<li> 11:05 chat.openai.com</li>
+<li> 11:02 appleid.apple.com</li>
+<li> 11:02 www.vinted.co.uk</li>
+<li> 11:02 duckduckgo.com</li>
+<li> 11:01 www.panaprium.com</li>
+<li> 11:01 duckduckgo.com</li>
+<li> 11:00 www.downholme.com</li>
+<li> 11:00 shop.app</li>
+<li> 11:00 www.downholme.com</li>
+<li> 11:00 duckduckgo.com</li>
+<li> 11:00 getvegan.com</li>
+<li> 11:00 duckduckgo.com</li>
+</ul>
+
 <H3>Friday, 01/01/27</H3>
+
+<br>
+
+<ul></ul>
 
 <br>
 
@@ -11051,7 +11096,6 @@ With number of accesses/minutes in parentheses
 <li> 14:28 mail.google.com</li>
 <li class='same'> 14:27 mail.google.com</li>
 <li> 14:27 www.linkedin.com</li>
-<li> 14:27 www.google.com</li>
 <li> 14:27 mail.google.com</li>
 <li> 14:25 <a href="https://en.wikipedia.org/wiki/Polyomino#Free,_one-sided,_and_fixed_polyominoes">Polyomino - Wikipedia</a></li>
 <li> 14:25 <a href="https://en.wikipedia.org/wiki/Free_polyomino">Polyomino - Wikipedia</a></li>
@@ -11094,7 +11138,6 @@ With number of accesses/minutes in parentheses
 <li class='same'> 11:08 www.natesilver.net</li>
 <li> 11:08 www.google.com</li>
 <li> 11:07 <a href="https://www.bbc.co.uk/news">Home - BBC News</a></li>
-<li> 11:06 www.microsoftcasualgames.bing.com</li>
 <li> 10:52 www.crowdfunder.co.uk</li>
 </ul>
 
@@ -123258,25 +123301,4 @@ With number of accesses/minutes in parentheses
 <li> 10:50 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
 <li> 10:50 0.0.0.0:8000</li>
 <li> 10:49 <a href="https://joereddington.com/2024/01/02/hellomynameis.html">Hello, My name is Joe! | Joe Reddington</a></li>
-<li> 10:48 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 10:48 chatgpt.com</li>
-<li> 10:48 chat.openai.com</li>
-<li> 10:48 <a href="https://joereddington.com/2024/12/26/20-000-pages-in-2024.html">20,000 pages in 2024 | Joe Reddington</a></li>
-<li> 10:48 <a href="https://joereddington.com/all_posts.html">All posts | Joe Reddington</a></li>
-<li> 10:48 <a href="https://joereddington.com/">Joe Reddington | Things I make.</a></li>
-<li> 10:46 www.reddit.com</li>
-<li> 10:46 www.google.com</li>
-<li> 10:44 www.health.harvard.edu</li>
-<li> 10:43 www.google.com</li>
-<li> 10:39 bsky.app</li>
-<li> 10:37 www.facebook.com</li>
-</ul>
-
-<br>
-
-<ul><li> 09:56 www.reddit.com</li>
-<li class='same'> 09:55 www.reddit.com</li>
-<li class='same'> 09:54 www.reddit.com</li>
-<li> 09:43 <a href="https://www.youtube.com/">(207) YouTube</a></li>
-<li> 09:43 web.whatsapp.com</li>
 </ul>
